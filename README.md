@@ -3,7 +3,8 @@
 **A futsal team-management app built for real match days: live stats from the bench on an iPad,
 offline-first, plus the team's discipline points, call-ups and an in-house fantasy league.**
 
-**▶ [Try the live demo](https://sorianoom.github.io/futsal-stats/)** — a fictional team, no sign-up; changes are not saved.
+**▶ [Try the live demo](https://sorianoom.github.io/futsal-stats/)** — enter as the coach or as a player, on a laptop or your phone.
+A fictional team with a whole season played; no sign-up, and changes are not saved.
 
 I built it for my own futsal team (Spanish regional league), where the coaching staff uses it during
 matches and the week's trainings. Everything is designed around one constraint: the assistant coach
@@ -21,7 +22,7 @@ losing anything.
 | **Discipline points** | The team's internal rulebook turned into code: weekly balance, light/serious infractions, automatic escalations and proposed sanctions that the head coach confirms. |
 | **Call-ups** | Weekly ranking from the points, goalkeeper/field slots, starters to be decided. |
 | **Trainings** | Sessions, attendance and lateness, which feed the points automatically. |
-| **Fantasy league** | Players and coaches build squads from their real teammates; scores come from the match stats; market, bids and release clauses. |
+| **Fantasy league** | Players and coaches build squads from their real teammates; points come straight from the match stats; daily market with sealed bids, release clauses, player values that move with form, standings per round. Mobile-first. |
 | **Accounts** | Head coach, assistant coach, player and fantasy roles; single-use invitations, no open sign-up. |
 
 <table>
@@ -37,9 +38,34 @@ losing anything.
     <td><img src="docs/screenshots/callup.png" alt="Weekly call-up"></td>
     <td><img src="docs/screenshots/points.png" alt="Discipline points"></td>
   </tr>
+  <tr>
+    <td><img src="docs/screenshots/trainings.png" alt="Trainings and attendance"></td>
+    <td><img src="docs/screenshots/live-match.png" alt="Live match"></td>
+  </tr>
 </table>
 
-*Screenshots use the fictional demo team from `backend/scripts/demo_data.py`, not real players.*
+### The fantasy league, on a phone
+
+Every player of the team has an account and plays a fantasy league built on top of the real
+matches: they pick a goalkeeper and four field players from their own teammates, choose a captain
+(×2), and score what those teammates actually did on the court.
+
+![Fantasy league on a phone: lineup, round breakdown, market and standings](docs/screenshots/fantasy-mobile.png)
+
+- **Points from real stats.** A player's fantasy score is his match rating without the 1–10 cap:
+  goals, assists, steals, saves, cards, and +0.3 for every 10 minutes on court without conceding.
+  Tapping a player shows the breakdown, frozen when the round closes.
+- **An economy.** Everyone starts with 20 M; values move after each round (±0.2 M per point
+  around 6), each point pays 0.1 M, and a negative balance at kick-off scores zero.
+- **Market and clauses.** Every midnight the bank lists random players; bids are sealed and
+  resolved at 00:00. Managers can sell to each other or to the bank (70 %), and pay a rival's
+  release clause to take a player at once.
+- **Lineups lock when the coach starts the match** from the live panel, so nobody can change
+  after kick-off, even offline.
+
+Full rules (in Spanish): [`docs/fantasy.md`](docs/fantasy.md).
+
+*All screenshots come from the public demo: a fictional team, not real players.*
 
 ## Architecture
 
@@ -92,9 +118,21 @@ IndexedDB, service worker, Vitest.
 ## Public demo
 
 The [demo](https://sorianoom.github.io/futsal-stats/) is the real frontend built with `NEXT_PUBLIC_DEMO=1`
-and served by GitHub Pages: instead of calling the API it replays responses recorded from a local
-stack with the fictional team (`scripts/record_demo_snapshot.py`), shifting their dates to the current
-week. Writes are not saved, except the live match, which lives on the device as it does offline.
+and served by GitHub Pages, with no server or database behind it:
+
+1. **A season is simulated against the real backend.** `backend/scripts/demo_data.py` creates a
+   fictional squad of 12, eight fantasy managers plus two staff accounts, and then moves the app's
+   clock forward day by day for eight weeks: trainings with attendance, eight matches played
+   event by event (rolling subs every 2:30, shots, steals, saves, cards), MVPs, and every day of
+   the fantasy league (market, bids, sales, lineups, settled rounds). It uses the same API the
+   app uses, so every number obeys the real rules.
+2. **Two personas are recorded.** `scripts/record_demo_snapshot.py` opens every screen and tab as
+   the head coach and as a player in a headless browser and stores each API response.
+3. **The static build replays them** (`frontend/src/lib/api/demo.ts`), shifting dates by whole
+   weeks so the next match is always next. Writes are refused with a notice, except the live
+   match, which runs on the device as it does offline.
+
+A GitHub Actions workflow rebuilds and publishes the demo on every push to the frontend.
 
 ## Run it locally with demo data
 
@@ -111,9 +149,8 @@ export JWT_SECRET=$(python -c "import secrets; print(secrets.token_urlsafe(48))"
 export COOKIE_SECURE=false
 uv run alembic upgrade head
 uv run python -m app.db.seed                                   # infraction catalog
-uv run python -m app.cli create-user coach@example.com --role head_coach
+uv run python -m scripts.demo_data                             # simulated season (localhost only)
 uv run uvicorn app.main:app --port 8000 &
-uv run python scripts/demo_data.py --email coach@example.com --password '<your password>'
 
 # 3. Frontend (http://localhost:3000)
 cd ../frontend
@@ -121,9 +158,9 @@ corepack enable && yarn install
 NEXT_PUBLIC_API_URL=http://localhost:8000 yarn dev
 ```
 
-The demo script creates a fictional squad, eight weeks of trainings, four played matches and a
-few infractions through the real API, and leaves one match of today with the first half in play so
-you can try the live panel. It refuses to run against anything that is not `localhost`.
+The demo script prints the accounts it creates (coach, assistant coach and players, all with the
+same password). It leaves today's match with the first half in play so you can try the live panel,
+and it refuses to run against anything that is not `localhost`.
 
 ## Project layout
 

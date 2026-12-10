@@ -1,6 +1,6 @@
-import { describe, expect, it } from "vitest";
+import { beforeEach, describe, expect, it } from "vitest";
 
-import { DEMO_READ_ONLY_MESSAGE, demoRequest, shiftDates, weekShift } from "./demo";
+import { DEMO_EMAILS, DEMO_READ_ONLY_MESSAGE, demoRequest, shiftDates, weekShift } from "./demo";
 
 describe("weekShift", () => {
   it("moves whole weeks so Mondays stay Mondays", () => {
@@ -23,7 +23,30 @@ describe("shiftDates", () => {
 });
 
 describe("demoRequest", () => {
+  beforeEach(() => sessionStorage.clear());
+
+  it("asks to pick a persona before anything else", async () => {
+    const result = await demoRequest("/auth/refresh", "POST", undefined);
+    expect(result.status).toBe(401);
+  });
+
+  it("logs in as the persona of the email and keeps it on refresh", async () => {
+    await demoRequest("/auth/login", "POST", { email: DEMO_EMAILS.player, password: "demo" });
+    expect((await demoRequest("/auth/refresh", "POST", undefined)).status).toBe(200);
+    const me = await demoRequest("/auth/me", "GET", undefined);
+    expect((me.envelope.data as { role: string }).role).toBe("player");
+    await demoRequest("/auth/logout", "POST", undefined);
+    expect((await demoRequest("/auth/refresh", "POST", undefined)).status).toBe(401);
+  });
+
+  it("serves the coach the whole app", async () => {
+    await demoRequest("/auth/login", "POST", { email: DEMO_EMAILS.coach, password: "demo" });
+    const players = await demoRequest("/players", "GET", undefined);
+    expect((players.envelope.data as unknown[]).length).toBeGreaterThan(10);
+  });
+
   it("accepts every item of a live-match sync", async () => {
+    await demoRequest("/auth/login", "POST", { email: DEMO_EMAILS.coach, password: "demo" });
     const result = await demoRequest("/matches/abc/sync", "POST", {
       events: [{ id: "e1" }],
       lineup_events: [{ id: "l1" }],
@@ -32,6 +55,7 @@ describe("demoRequest", () => {
   });
 
   it("refuses other writes with a clear message", async () => {
+    await demoRequest("/auth/login", "POST", { email: DEMO_EMAILS.coach, password: "demo" });
     const result = await demoRequest("/players", "POST", { name: "X" });
     expect(result.status).toBe(403);
     expect(result.envelope.error?.message).toBe(DEMO_READ_ONLY_MESSAGE);

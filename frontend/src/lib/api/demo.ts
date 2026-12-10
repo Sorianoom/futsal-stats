@@ -5,15 +5,29 @@
  * `scripts/record_demo_snapshot.py`). Sus fechas se desplazan semanas enteras hasta hoy, para que
  * el próximo partido siga siendo «próximo» y las semanas empiecen en lunes. Las escrituras no se
  * guardan: el partido en vivo se acepta (vive en el iPad) y el resto responde con un aviso.
+ *
+ * Hay dos personas: el entrenador (toda la app) y un jugador que juega al Fantasy. Se elige al
+ * entrar y se recuerda en la pestaña del navegador (`sessionStorage`).
  */
 
 export const DEMO = process.env.NEXT_PUBLIC_DEMO === "1";
 
 export const DEMO_READ_ONLY_MESSAGE = "Es una demo: los cambios no se guardan";
 
+export type DemoPersona = "coach" | "player";
+
+/** Correo con el que se grabó cada persona: el inicio de sesión de la demo lo usa para elegirla. */
+export const DEMO_EMAILS: Record<DemoPersona, string> = {
+  coach: "mister@example.com",
+  player: "ivan.robles@example.com",
+};
+export const DEMO_PASSWORD = "demo";
+
+const PERSONA_KEY = "futsal-demo-persona";
+
 interface Snapshot {
   captured_on: string;
-  responses: Record<string, unknown>;
+  personas: Record<DemoPersona, Record<string, unknown>>;
 }
 
 interface DemoResult {
@@ -53,15 +67,33 @@ export function shiftDates(text: string, days: number): string {
   });
 }
 
+function storedPersona(): DemoPersona | null {
+  if (typeof sessionStorage === "undefined") return null;
+  const value = sessionStorage.getItem(PERSONA_KEY);
+  return value === "coach" || value === "player" ? value : null;
+}
+
+function storePersona(persona: DemoPersona | null): void {
+  if (typeof sessionStorage === "undefined") return;
+  if (persona) sessionStorage.setItem(PERSONA_KEY, persona);
+  else sessionStorage.removeItem(PERSONA_KEY);
+}
+
+function personaFor(body: unknown): DemoPersona {
+  const email = (body as { email?: string } | null)?.email?.trim().toLowerCase();
+  return email === DEMO_EMAILS.player ? "player" : "coach";
+}
+
+function failure(status: number, code: string, message: string): DemoResult {
+  return { status, envelope: { success: false, data: null, error: { code, message } } };
+}
+
 function ok(data: unknown): DemoResult {
   return { status: 200, envelope: { success: true, data, error: null } };
 }
 
 function refused(): DemoResult {
-  return {
-    status: 403,
-    envelope: { success: false, data: null, error: { code: "demo", message: DEMO_READ_ONLY_MESSAGE } },
-  };
+  return failure(403, "demo", DEMO_READ_ONLY_MESSAGE);
 }
 
 function lookup(responses: Record<string, unknown>, key: string): unknown {
@@ -79,18 +111,23 @@ interface SyncBody {
 }
 
 export async function demoRequest(path: string, method: string, body: unknown): Promise<DemoResult> {
-  const { captured_on: capturedOn, responses } = await loadSnapshot();
+  const { captured_on: capturedOn, personas } = await loadSnapshot();
   const days = weekShift(capturedOn, new Date());
+
+  if (path === "/auth/login") storePersona(personaFor(body));
+  if (path === "/auth/logout") {
+    storePersona(null);
+    return ok(null);
+  }
+  const persona = storedPersona();
+  if (persona === null) return failure(401, "unauthorized", "Elige cómo entrar en la demo");
 
   if (method === "GET" || path === "/auth/login" || path === "/auth/refresh") {
     const key = `${method} ${shiftDates(path, -days)}`;
-    const data = lookup(responses, key);
-    if (data === undefined) {
-      return { status: 404, envelope: { success: false, data: null, error: { code: "demo", message: "Sin datos en la demo" } } };
-    }
+    const data = lookup(personas[persona], key);
+    if (data === undefined) return failure(404, "demo", "Sin datos en la demo");
     return ok(JSON.parse(shiftDates(JSON.stringify(data), days)));
   }
-  if (path === "/auth/logout") return ok(null);
   if (method === "POST" && /^\/matches\/[^/]+\/sync$/.test(path)) {
     const sync = (body ?? {}) as SyncBody;
     const ids = [...(sync.events ?? []), ...(sync.lineup_events ?? []), ...(sync.ratings ?? [])].map((i) => i.id);

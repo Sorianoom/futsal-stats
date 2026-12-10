@@ -4,10 +4,12 @@ import { useRouter } from "next/navigation";
 import { useEffect, useState, type FormEvent } from "react";
 
 import { useAuth } from "@/components/auth-provider";
+import { DemoLogin } from "@/components/demo-login";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { ApiError } from "@/lib/api/client";
+import { DEMO } from "@/lib/api/demo";
 
 const GENERIC_ERROR = "No se pudo iniciar sesión. Inténtalo de nuevo.";
 
@@ -25,10 +27,14 @@ export default function LoginPage() {
 
   async function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
+    await submit(email.trim(), password);
+  }
+
+  async function submit(address: string, secret: string) {
     setSubmitting(true);
     setError(null);
     try {
-      await login(email.trim(), password);
+      await login(address, secret);
       router.replace("/");
     } catch (failure) {
       setError(failure instanceof ApiError ? failure.message : GENERIC_ERROR);
@@ -82,9 +88,12 @@ export default function LoginPage() {
         <div className="w-full max-w-sm space-y-6">
           <div className="space-y-1">
             <h1 className="text-3xl font-extrabold tracking-tight">Entrar</h1>
-            <p className="text-muted-foreground">Accede con tu cuenta del equipo.</p>
+            <p className="text-muted-foreground">
+              {DEMO ? "Demo con un equipo ficticio. Elige cómo quieres verla." : "Accede con tu cuenta del equipo."}
+            </p>
           </div>
-          <form onSubmit={handleSubmit} className="flex flex-col gap-4">
+          {DEMO ? <DemoLogin onLogin={submit} /> : null}
+          <form onSubmit={handleSubmit} className={DEMO ? "hidden" : "flex flex-col gap-4"}>
             <div className="flex flex-col gap-2">
               <Label htmlFor="email" className="text-base">
                 Correo electrónico
