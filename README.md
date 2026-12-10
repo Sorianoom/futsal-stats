@@ -8,7 +8,7 @@ matches and the week's trainings. Everything is designed around one constraint: 
 has to log a substitution or a goal with one tap, in a sports hall with bad coverage, without
 losing anything.
 
-![Home](docs/screenshots/home.png)
+![Live match panel on an iPad: score, clock, players on court and bench](docs/screenshots/live-match.png)
 
 ## What it does
 
@@ -24,8 +24,12 @@ losing anything.
 
 <table>
   <tr>
+    <td><img src="docs/screenshots/home.png" alt="Home"></td>
     <td><img src="docs/screenshots/match.png" alt="Match result and minutes played"></td>
+  </tr>
+  <tr>
     <td><img src="docs/screenshots/stats.png" alt="Season stats"></td>
+    <td><img src="docs/screenshots/squad.png" alt="Squad"></td>
   </tr>
   <tr>
     <td><img src="docs/screenshots/callup.png" alt="Weekly call-up"></td>
@@ -109,7 +113,8 @@ NEXT_PUBLIC_API_URL=http://localhost:8000 yarn dev
 ```
 
 The demo script creates a fictional squad, eight weeks of trainings, four played matches and a
-few infractions through the real API. It refuses to run against anything that is not `localhost`.
+few infractions through the real API, and leaves one match of today with the first half in play so
+you can try the live panel. It refuses to run against anything that is not `localhost`.
 
 ## Project layout
 
@@ -131,3 +136,7 @@ the fantasy league's second phase.
 [GitHub](https://github.com/Sorianoom)
 
 Built with an AI-assisted workflow (Claude Code), with every change reviewed and tested.
+
+## License
+
+[MIT](LICENSE)

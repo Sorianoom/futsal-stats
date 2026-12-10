@@ -1,6 +1,6 @@
 # Plan: Futsal Stats
 
-Fuente de verdad del reglamento: `docs/regimen-interno.pdf`. Stack en `CLAUDE.md`.
+Fuente de verdad del reglamento: `docs/regimen-interno.pdf` (solo en local, no se publica: es interno del club; las reglas aplicadas están en `backend/app/domain/points/`). Stack en `CLAUDE.md`.
 
 ## Decisiones cerradas
 

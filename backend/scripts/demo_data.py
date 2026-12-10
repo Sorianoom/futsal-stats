@@ -215,6 +215,60 @@ def main() -> int:
             {"held_on": (today + timedelta(days=days)).isoformat(), "opponent": rival},
         )
     print(f"{len(MATCHES)} played matches, {len(UPCOMING)} upcoming")
+
+    # One match today with the first half in play, to try the live panel.
+    live = api.call(
+        "POST", "/matches", {"held_on": today.isoformat(), "opponent": "Genil Futsal B"}
+    )
+    keeper = next(p["id"] for p in squad if p["position"] == "goalkeeper")
+    outfield = [p["id"] for p in field_players]
+    on_court = [keeper, *outfield[:4]]
+    seq = iter(range(1, 100))
+
+    def ev(kind: str, t: int, player: str | None) -> dict[str, Any]:
+        return {
+            "id": str(uuid.uuid4()),
+            "seq": next(seq),
+            "kind": kind,
+            "part": 1,
+            "t": t,
+            "player_id": player,
+        }
+
+    lineup = [
+        {
+            "id": str(uuid.uuid4()),
+            "seq": next(seq),
+            "payload": {"type": "part_started", "part": 1, "starters": on_court},
+        }
+    ]
+    events = [
+        ev("shot", 40, on_court[1]),
+        ev("steal", 95, on_court[2]),
+        ev("goal", 130, on_court[3]),
+        ev("assist", 130, on_court[1]),
+        ev("save", 200, keeper),
+        ev("foul", 260, on_court[4]),
+    ]
+    lineup.append(
+        {
+            "id": str(uuid.uuid4()),
+            "seq": next(seq),
+            "payload": {
+                "type": "substituted",
+                "t": 300,
+                "player_out": on_court[4],
+                "player_in": outfield[5],
+            },
+        }
+    )
+    events += [
+        ev("shot", 340, outfield[5]),
+        ev("goal", 410, outfield[5]),
+        ev("rival_goal", 480, None),
+    ]
+    api.call("POST", f"/matches/{live['id']}/sync", {"events": events, "lineup_events": lineup})
+    print("1 match in play")
     return 0
 
 
