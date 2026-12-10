@@ -27,3 +27,6 @@ __pycache__/
 # Descargas de Universo RFAF (llevan datos personales de la cuenta)
 docs/Universo RFAF.html
 docs/Universo RFAF_files/
+
+# Generado por `next dev` (instrucciones para agentes de IA); se recrea solo
+frontend/AGENTS.md
