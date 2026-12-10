@@ -1,0 +1,7223 @@
+{
+ "captured_on": "2026-12-10",
+ "responses": {
+  "POST /auth/login": {
+   "access_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI4ZTE5NzljMy1jNGIyLTRkMmMtYTNhNy04NWEwZDdjN2E4NGQiLCJyb2xlIjoiaGVhZF9jb2FjaCIsInR5cGUiOiJhY2Nlc3MiLCJpc3MiOiJmdXRzYWwtc3RhdHMiLCJhdWQiOiJmdXRzYWwtc3RhdHMtYXBwIiwiaWF0IjoxNzk2OTAxMTY0LCJleHAiOjE3OTY5MDIwNjR9.Rx6Gp13MO1ys5vPLxLuqVbqTHnFBk_rMrMsIIOrbB_A",
+   "token_type": "bearer",
+   "expires_in": 900,
+   "user": {
+    "id": "8e1979c3-c4b2-4d2c-a3a7-85a0d7c7a84d",
+    "email": "mister@example.com",
+    "role": "head_coach",
+    "player_id": null,
+    "display_name": null
+   }
+  },
+  "GET /players": [
+   {
+    "id": "df83ba68-43af-443c-a0ad-83d213e983dc",
+    "name": "Álvaro Prieto",
+    "alias": null,
+    "dorsal": 1,
+    "position": "goalkeeper",
+    "status": "available",
+    "is_active": true,
+    "has_account": false,
+    "photo_url": null
+   },
+   {
+    "id": "b33720f9-bfe9-4b97-95eb-51b58406dad2",
+    "name": "Iván Robles",
+    "alias": null,
+    "dorsal": 4,
+    "position": "field",
+    "status": "available",
+    "is_active": true,
+    "has_account": false,
+    "photo_url": null
+   },
+   {
+    "id": "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c",
+    "name": "Daniel Ortega",
+    "alias": "Dani",
+    "dorsal": 5,
+    "position": "field",
+    "status": "available",
+    "is_active": true,
+    "has_account": false,
+    "photo_url": null
+   },
+   {
+    "id": "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7",
+    "name": "Pablo Navas",
+    "alias": null,
+    "dorsal": 6,
+    "position": "field",
+    "status": "available",
+    "is_active": true,
+    "has_account": false,
+    "photo_url": null
+   },
+   {
+    "id": "0ceff148-dd7f-4645-a989-3e013e96244a",
+    "name": "Javier Molina",
+    "alias": "Javi",
+    "dorsal": 7,
+    "position": "field",
+    "status": "available",
+    "is_active": true,
+    "has_account": false,
+    "photo_url": null
+   },
+   {
+    "id": "a892d1a1-5640-4179-9cee-52f7fa225f96",
+    "name": "Rubén Castillo",
+    "alias": null,
+    "dorsal": 8,
+    "position": "field",
+    "status": "available",
+    "is_active": true,
+    "has_account": false,
+    "photo_url": null
+   },
+   {
+    "id": "610c153a-a751-488a-91aa-36db71d568dc",
+    "name": "Hugo Serrano",
+    "alias": null,
+    "dorsal": 9,
+    "position": "field",
+    "status": "available",
+    "is_active": true,
+    "has_account": false,
+    "photo_url": null
+   },
+   {
+    "id": "70e6d604-5848-4649-9ee1-c540c835f26d",
+    "name": "Marcos Vidal",
+    "alias": null,
+    "dorsal": 10,
+    "position": "field",
+    "status": "available",
+    "is_active": true,
+    "has_account": false,
+    "photo_url": null
+   },
+   {
+    "id": "0526012e-4a26-48b5-b348-37830782ef4c",
+    "name": "Adrián Cano",
+    "alias": null,
+    "dorsal": 11,
+    "position": "field",
+    "status": "available",
+    "is_active": true,
+    "has_account": false,
+    "photo_url": null
+   },
+   {
+    "id": "22d670dd-0708-4316-b95f-faac175c981c",
+    "name": "Sergio Lozano",
+    "alias": "Lozi",
+    "dorsal": 13,
+    "position": "goalkeeper",
+    "status": "available",
+    "is_active": true,
+    "has_account": false,
+    "photo_url": null
+   },
+   {
+    "id": "2490973d-1b39-41c9-b0fe-33d453ce1313",
+    "name": "Óscar Méndez",
+    "alias": null,
+    "dorsal": 14,
+    "position": "field",
+    "status": "available",
+    "is_active": true,
+    "has_account": false,
+    "photo_url": null
+   },
+   {
+    "id": "19ea74eb-096b-45be-985f-4ca53b986ea4",
+    "name": "Raúl Fuentes",
+    "alias": null,
+    "dorsal": 17,
+    "position": "field",
+    "status": "available",
+    "is_active": true,
+    "has_account": false,
+    "photo_url": null
+   }
+  ],
+  "GET /matches": [
+   {
+    "id": "643da131-13cb-4bb9-ad47-388c19554d82",
+    "session_id": "0bdd601b-713a-4b0f-a2dd-7a8cfdd40226",
+    "held_on": "2026-12-28",
+    "opponent": "Albaicín F.S.",
+    "is_official": true,
+    "mvp_player_id": null
+   },
+   {
+    "id": "94f984a1-77c3-4633-9c9e-80478fc846d0",
+    "session_id": "32c87d13-5e2e-45df-951e-eef4736713b0",
+    "held_on": "2026-12-14",
+    "opponent": "Genil Futsal",
+    "is_official": true,
+    "mvp_player_id": null
+   },
+   {
+    "id": "6e68c32c-5d07-470c-8838-c24038446849",
+    "session_id": "6827fc72-1710-4c10-9a9e-39221966cc0b",
+    "held_on": "2026-12-10",
+    "opponent": "Genil Futsal B",
+    "is_official": true,
+    "mvp_player_id": null
+   },
+   {
+    "id": "7697554a-1bd2-4f2a-bebc-fa56647f6418",
+    "session_id": "786088b0-10ac-4645-9d39-333ce24845b5",
+    "held_on": "2026-11-30",
+    "opponent": "Vega Alta C.D.",
+    "is_official": true,
+    "mvp_player_id": "b33720f9-bfe9-4b97-95eb-51b58406dad2"
+   },
+   {
+    "id": "eca9d390-0893-48dc-8256-9aba77a1029d",
+    "session_id": "23a7d00c-849d-4ee3-adcc-9025526f266c",
+    "held_on": "2026-11-16",
+    "opponent": "Real Darro",
+    "is_official": true,
+    "mvp_player_id": "19ea74eb-096b-45be-985f-4ca53b986ea4"
+   },
+   {
+    "id": "893a457b-0f62-464e-a1ba-47ad610f90e3",
+    "session_id": "32a24fc2-41ff-4942-914d-fc6b3c7f8e5f",
+    "held_on": "2026-11-02",
+    "opponent": "Sierra Nevada F.S.",
+    "is_official": true,
+    "mvp_player_id": "a892d1a1-5640-4179-9cee-52f7fa225f96"
+   },
+   {
+    "id": "ca25a21b-44dc-4f8b-8d77-c5bf076157c9",
+    "session_id": "3d5823f2-7989-4076-92f1-801f8939781c",
+    "held_on": "2026-10-19",
+    "opponent": "Atlético Alhambra",
+    "is_official": true,
+    "mvp_player_id": "610c153a-a751-488a-91aa-36db71d568dc"
+   }
+  ],
+  "GET /stats/players": {
+   "matches": 4,
+   "players": [
+    {
+     "player_id": "19ea74eb-096b-45be-985f-4ca53b986ea4",
+     "name": "Raúl Fuentes",
+     "dorsal": 17,
+     "seconds": 5550,
+     "goals": 2,
+     "assists": 3,
+     "shots": 3,
+     "turnovers": 4,
+     "steals": 3,
+     "key_actions": 3,
+     "fouls": 4,
+     "yellows": 0,
+     "reds": 0,
+     "saves": 0,
+     "matches_played": 4
+    },
+    {
+     "player_id": "610c153a-a751-488a-91aa-36db71d568dc",
+     "name": "Hugo Serrano",
+     "dorsal": 9,
+     "seconds": 5400,
+     "goals": 2,
+     "assists": 2,
+     "shots": 9,
+     "turnovers": 4,
+     "steals": 8,
+     "key_actions": 0,
+     "fouls": 1,
+     "yellows": 0,
+     "reds": 0,
+     "saves": 0,
+     "matches_played": 4
+    },
+    {
+     "player_id": "df83ba68-43af-443c-a0ad-83d213e983dc",
+     "name": "Álvaro Prieto",
+     "dorsal": 1,
+     "seconds": 4800,
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "turnovers": 0,
+     "steals": 0,
+     "key_actions": 0,
+     "fouls": 0,
+     "yellows": 0,
+     "reds": 0,
+     "saves": 32,
+     "matches_played": 4
+    },
+    {
+     "player_id": "22d670dd-0708-4316-b95f-faac175c981c",
+     "name": "Sergio Lozano",
+     "dorsal": 13,
+     "seconds": 4800,
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "turnovers": 0,
+     "steals": 0,
+     "key_actions": 0,
+     "fouls": 0,
+     "yellows": 0,
+     "reds": 0,
+     "saves": 32,
+     "matches_played": 4
+    },
+    {
+     "player_id": "2490973d-1b39-41c9-b0fe-33d453ce1313",
+     "name": "Óscar Méndez",
+     "dorsal": 14,
+     "seconds": 4800,
+     "goals": 1,
+     "assists": 1,
+     "shots": 3,
+     "turnovers": 3,
+     "steals": 6,
+     "key_actions": 0,
+     "fouls": 6,
+     "yellows": 0,
+     "reds": 0,
+     "saves": 0,
+     "matches_played": 3
+    },
+    {
+     "player_id": "0526012e-4a26-48b5-b348-37830782ef4c",
+     "name": "Adrián Cano",
+     "dorsal": 11,
+     "seconds": 4500,
+     "goals": 1,
+     "assists": 4,
+     "shots": 9,
+     "turnovers": 4,
+     "steals": 1,
+     "key_actions": 3,
+     "fouls": 2,
+     "yellows": 0,
+     "reds": 0,
+     "saves": 0,
+     "matches_played": 4
+    },
+    {
+     "player_id": "0ceff148-dd7f-4645-a989-3e013e96244a",
+     "name": "Javier Molina",
+     "dorsal": 7,
+     "seconds": 3600,
+     "goals": 0,
+     "assists": 1,
+     "shots": 1,
+     "turnovers": 1,
+     "steals": 1,
+     "key_actions": 1,
+     "fouls": 2,
+     "yellows": 0,
+     "reds": 0,
+     "saves": 0,
+     "matches_played": 4
+    },
+    {
+     "player_id": "70e6d604-5848-4649-9ee1-c540c835f26d",
+     "name": "Marcos Vidal",
+     "dorsal": 10,
+     "seconds": 3450,
+     "goals": 1,
+     "assists": 0,
+     "shots": 6,
+     "turnovers": 0,
+     "steals": 4,
+     "key_actions": 2,
+     "fouls": 1,
+     "yellows": 0,
+     "reds": 0,
+     "saves": 0,
+     "matches_played": 4
+    },
+    {
+     "player_id": "b33720f9-bfe9-4b97-95eb-51b58406dad2",
+     "name": "Iván Robles",
+     "dorsal": 4,
+     "seconds": 3300,
+     "goals": 1,
+     "assists": 0,
+     "shots": 4,
+     "turnovers": 3,
+     "steals": 1,
+     "key_actions": 0,
+     "fouls": 1,
+     "yellows": 0,
+     "reds": 0,
+     "saves": 0,
+     "matches_played": 4
+    },
+    {
+     "player_id": "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c",
+     "name": "Daniel Ortega",
+     "dorsal": 5,
+     "seconds": 3150,
+     "goals": 1,
+     "assists": 0,
+     "shots": 4,
+     "turnovers": 0,
+     "steals": 2,
+     "key_actions": 1,
+     "fouls": 1,
+     "yellows": 0,
+     "reds": 0,
+     "saves": 0,
+     "matches_played": 4
+    },
+    {
+     "player_id": "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7",
+     "name": "Pablo Navas",
+     "dorsal": 6,
+     "seconds": 2400,
+     "goals": 2,
+     "assists": 0,
+     "shots": 2,
+     "turnovers": 1,
+     "steals": 7,
+     "key_actions": 1,
+     "fouls": 1,
+     "yellows": 0,
+     "reds": 0,
+     "saves": 0,
+     "matches_played": 4
+    },
+    {
+     "player_id": "a892d1a1-5640-4179-9cee-52f7fa225f96",
+     "name": "Rubén Castillo",
+     "dorsal": 8,
+     "seconds": 2250,
+     "goals": 1,
+     "assists": 1,
+     "shots": 3,
+     "turnovers": 0,
+     "steals": 0,
+     "key_actions": 1,
+     "fouls": 0,
+     "yellows": 0,
+     "reds": 0,
+     "saves": 0,
+     "matches_played": 4
+    }
+   ],
+   "warnings": [],
+   "goals": [
+    {
+     "event_id": "b80c0925-fc92-4126-87cc-41db95319397",
+     "for_team": true,
+     "part": 1,
+     "t": 407,
+     "player_id": "610c153a-a751-488a-91aa-36db71d568dc",
+     "tags": [],
+     "x": null,
+     "y": null
+    },
+    {
+     "event_id": "d7616184-daa6-4087-bb66-1e66fc31de60",
+     "for_team": true,
+     "part": 1,
+     "t": 710,
+     "player_id": "0526012e-4a26-48b5-b348-37830782ef4c",
+     "tags": [],
+     "x": null,
+     "y": null
+    },
+    {
+     "event_id": "69618b56-cb96-4dee-bb88-82f4f0466747",
+     "for_team": true,
+     "part": 1,
+     "t": 756,
+     "player_id": "19ea74eb-096b-45be-985f-4ca53b986ea4",
+     "tags": [],
+     "x": null,
+     "y": null
+    },
+    {
+     "event_id": "d1d21737-68e0-4fe4-806c-41d8c5c42105",
+     "for_team": false,
+     "part": 2,
+     "t": 481,
+     "player_id": null,
+     "tags": [],
+     "x": null,
+     "y": null
+    },
+    {
+     "event_id": "e9f9d6c6-0053-4354-a618-9ee2d90405e5",
+     "for_team": false,
+     "part": 2,
+     "t": 504,
+     "player_id": null,
+     "tags": [],
+     "x": null,
+     "y": null
+    },
+    {
+     "event_id": "e703a85d-06c7-4142-8e01-7b8f36cd0acf",
+     "for_team": true,
+     "part": 2,
+     "t": 757,
+     "player_id": "2490973d-1b39-41c9-b0fe-33d453ce1313",
+     "tags": [],
+     "x": null,
+     "y": null
+    },
+    {
+     "event_id": "5424d773-8981-4049-a40e-d6d886bd8d74",
+     "for_team": true,
+     "part": 1,
+     "t": 589,
+     "player_id": "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c",
+     "tags": [],
+     "x": null,
+     "y": null
+    },
+    {
+     "event_id": "f56b6fd3-c831-4c29-8fdd-97bc6de5673d",
+     "for_team": false,
+     "part": 1,
+     "t": 1157,
+     "player_id": null,
+     "tags": [],
+     "x": null,
+     "y": null
+    },
+    {
+     "event_id": "470860ea-b9bd-4811-a56c-3d9f25c6f817",
+     "for_team": true,
+     "part": 2,
+     "t": 571,
+     "player_id": "19ea74eb-096b-45be-985f-4ca53b986ea4",
+     "tags": [],
+     "x": null,
+     "y": null
+    },
+    {
+     "event_id": "0701793f-b0e3-4084-985b-0ebd21a9080d",
+     "for_team": false,
+     "part": 2,
+     "t": 1125,
+     "player_id": null,
+     "tags": [],
+     "x": null,
+     "y": null
+    },
+    {
+     "event_id": "819b0db8-1d1f-4240-8854-ffca92e0ba6f",
+     "for_team": true,
+     "part": 1,
+     "t": 364,
+     "player_id": "b33720f9-bfe9-4b97-95eb-51b58406dad2",
+     "tags": [],
+     "x": null,
+     "y": null
+    },
+    {
+     "event_id": "919d6cc8-1b38-4ee3-9458-fe64067f598b",
+     "for_team": true,
+     "part": 1,
+     "t": 900,
+     "player_id": "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7",
+     "tags": [],
+     "x": null,
+     "y": null
+    },
+    {
+     "event_id": "e2d7d087-6fb3-4b19-b009-cbd9962eef01",
+     "for_team": true,
+     "part": 1,
+     "t": 1005,
+     "player_id": "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7",
+     "tags": [],
+     "x": null,
+     "y": null
+    },
+    {
+     "event_id": "3e4490eb-ee80-4c7f-959e-db54fd1710b8",
+     "for_team": true,
+     "part": 1,
+     "t": 1021,
+     "player_id": "70e6d604-5848-4649-9ee1-c540c835f26d",
+     "tags": [],
+     "x": null,
+     "y": null
+    },
+    {
+     "event_id": "531f0ae7-111c-4af5-9596-419aa313580e",
+     "for_team": false,
+     "part": 1,
+     "t": 1147,
+     "player_id": null,
+     "tags": [],
+     "x": null,
+     "y": null
+    },
+    {
+     "event_id": "ad8e1d52-eb78-4e4a-8d1e-a3e8b63cef2c",
+     "for_team": true,
+     "part": 2,
+     "t": 426,
+     "player_id": "610c153a-a751-488a-91aa-36db71d568dc",
+     "tags": [],
+     "x": null,
+     "y": null
+    },
+    {
+     "event_id": "b9aac039-ef39-4fbf-9400-cf8d33e82d8d",
+     "for_team": false,
+     "part": 2,
+     "t": 745,
+     "player_id": null,
+     "tags": [],
+     "x": null,
+     "y": null
+    },
+    {
+     "event_id": "dd3822e4-2bbb-4aa3-89ff-8b74797454bc",
+     "for_team": false,
+     "part": 2,
+     "t": 883,
+     "player_id": null,
+     "tags": [],
+     "x": null,
+     "y": null
+    },
+    {
+     "event_id": "dc2811fe-65e0-4b52-99b5-a6ec9b7279b9",
+     "for_team": false,
+     "part": 1,
+     "t": 142,
+     "player_id": null,
+     "tags": [],
+     "x": null,
+     "y": null
+    },
+    {
+     "event_id": "75c2d7a2-9b8a-4d61-b112-2c70b80fc6f4",
+     "for_team": false,
+     "part": 1,
+     "t": 887,
+     "player_id": null,
+     "tags": [],
+     "x": null,
+     "y": null
+    },
+    {
+     "event_id": "bcccb6da-e014-446b-91a2-101a78c799d1",
+     "for_team": false,
+     "part": 2,
+     "t": 428,
+     "player_id": null,
+     "tags": [],
+     "x": null,
+     "y": null
+    },
+    {
+     "event_id": "734fdfad-5dcd-42b2-9605-db1c93cecd6b",
+     "for_team": true,
+     "part": 2,
+     "t": 550,
+     "player_id": "a892d1a1-5640-4179-9cee-52f7fa225f96",
+     "tags": [],
+     "x": null,
+     "y": null
+    }
+   ]
+  },
+  "GET /fantasy/me": {
+   "league": null
+  },
+  "GET /catalog/infractions": [
+   {
+    "code": "G-a",
+    "severity": "serious",
+    "points": -5,
+    "description": "No asistir a un entrenamiento por causa no justificada, aunque sea con aviso",
+    "deferral": "none",
+    "sanction": null,
+    "in_pdf_letter": true
+   },
+   {
+    "code": "G-b",
+    "severity": "serious",
+    "points": -5,
+    "description": "Llegar más de 10 minutos tarde a la convocatoria de partido sin aviso",
+    "deferral": "none",
+    "sanction": null,
+    "in_pdf_letter": true
+   },
+   {
+    "code": "G-c",
+    "severity": "serious",
+    "points": -5,
+    "description": "Llegar más de 15 minutos tarde a un entrenamiento sin aviso",
+    "deferral": "none",
+    "sanction": null,
+    "in_pdf_letter": true
+   },
+   {
+    "code": "G-d",
+    "severity": "serious",
+    "points": -5,
+    "description": "Conversaciones o distracciones mientras el cuerpo técnico explica",
+    "deferral": "none",
+    "sanction": null,
+    "in_pdf_letter": true
+   },
+   {
+    "code": "G-e",
+    "severity": "serious",
+    "points": -5,
+    "description": "No traer los petos en buenas condiciones al entrenamiento cuando toca",
+    "deferral": "none",
+    "sanction": null,
+    "in_pdf_letter": true
+   },
+   {
+    "code": "G-f",
+    "severity": "serious",
+    "points": -5,
+    "description": "No recoger el material siendo el encargado",
+    "deferral": "none",
+    "sanction": null,
+    "in_pdf_letter": true
+   },
+   {
+    "code": "G-g",
+    "severity": "serious",
+    "points": -5,
+    "description": "Reincidencia en falta de atención en dos ejercicios de una sesión",
+    "deferral": "none",
+    "sanction": null,
+    "in_pdf_letter": true
+   },
+   {
+    "code": "G-h",
+    "severity": "serious",
+    "points": -5,
+    "description": "Reincidencia en faltas leves: 4 en una semana",
+    "deferral": "none",
+    "sanction": null,
+    "in_pdf_letter": true
+   },
+   {
+    "code": "L-a",
+    "severity": "light",
+    "points": -3,
+    "description": "Falta de atención e implicación en las tareas",
+    "deferral": "none",
+    "sanction": null,
+    "in_pdf_letter": true
+   },
+   {
+    "code": "L-b",
+    "severity": "light",
+    "points": -3,
+    "description": "Tono o actitud inadecuados hacia un compañero",
+    "deferral": "none",
+    "sanction": null,
+    "in_pdf_letter": true
+   },
+   {
+    "code": "L-c",
+    "severity": "light",
+    "points": -3,
+    "description": "Dejar objetos personales en zonas comunes",
+    "deferral": "none",
+    "sanction": null,
+    "in_pdf_letter": true
+   },
+   {
+    "code": "L-d",
+    "severity": "light",
+    "points": -3,
+    "description": "Broma inoportuna que pueda molestar a un compañero",
+    "deferral": "none",
+    "sanction": null,
+    "in_pdf_letter": true
+   },
+   {
+    "code": "MG-a",
+    "severity": "very_serious",
+    "points": -10,
+    "description": "No asistir a un entrenamiento, partido u otra sesión sin previo aviso",
+    "deferral": "none",
+    "sanction": null,
+    "in_pdf_letter": true
+   },
+   {
+    "code": "MG-b",
+    "severity": "very_serious",
+    "points": -10,
+    "description": "Llegar más de 20 minutos tarde a un entrenamiento sin aviso",
+    "deferral": "none",
+    "sanction": null,
+    "in_pdf_letter": true
+   },
+   {
+    "code": "MG-c",
+    "severity": "very_serious",
+    "points": -10,
+    "description": "Llegar más de 20 minutos tarde a la convocatoria sin aviso",
+    "deferral": "next_week",
+    "sanction": {
+     "kind": "no_play",
+     "min_matches": 1,
+     "max_matches": 1
+    },
+    "in_pdf_letter": true
+   },
+   {
+    "code": "MG-d",
+    "severity": "very_serious",
+    "points": -10,
+    "description": "No asistir a una sesión de fisioterapeuta sin aviso",
+    "deferral": "none",
+    "sanction": null,
+    "in_pdf_letter": true
+   },
+   {
+    "code": "MG-e",
+    "severity": "very_serious",
+    "points": -10,
+    "description": "Abandonar el terreno de juego sin autorización del cuerpo técnico",
+    "deferral": "none",
+    "sanction": null,
+    "in_pdf_letter": true
+   },
+   {
+    "code": "MG-f",
+    "severity": "very_serious",
+    "points": -10,
+    "description": "Falta de respeto grave a rival, instalación, cuerpo técnico o compañero",
+    "deferral": "none",
+    "sanction": null,
+    "in_pdf_letter": true
+   },
+   {
+    "code": "MG-g",
+    "severity": "very_serious",
+    "points": -10,
+    "description": "No traer lo adecuado para un partido de liga",
+    "deferral": "next_week",
+    "sanction": null,
+    "in_pdf_letter": true
+   },
+   {
+    "code": "MG-h",
+    "severity": "very_serious",
+    "points": -10,
+    "description": "No traer el material (petos y agua) a un partido siendo el encargado",
+    "deferral": "none",
+    "sanction": null,
+    "in_pdf_letter": true
+   },
+   {
+    "code": "MG-i",
+    "severity": "very_serious",
+    "points": -10,
+    "description": "Rebatir una decisión del cuerpo técnico a viva voz y con malas formas",
+    "deferral": "next_week_if_in_match",
+    "sanction": null,
+    "in_pdf_letter": true
+   },
+   {
+    "code": "MG-j",
+    "severity": "very_serious",
+    "points": -10,
+    "description": "Difusión de vídeos o información del vestuario por redes sociales",
+    "deferral": "none",
+    "sanction": null,
+    "in_pdf_letter": true
+   },
+   {
+    "code": "MG-k",
+    "severity": "very_serious",
+    "points": -10,
+    "description": "Faltas de respeto a un equipo rival por redes sociales",
+    "deferral": "none",
+    "sanction": null,
+    "in_pdf_letter": true
+   },
+   {
+    "code": "MG-l",
+    "severity": "very_serious",
+    "points": -10,
+    "description": "Uso del móvil sin autorización en charla, pista o prepartido",
+    "deferral": "none",
+    "sanction": null,
+    "in_pdf_letter": true
+   },
+   {
+    "code": "MG-m",
+    "severity": "very_serious",
+    "points": -10,
+    "description": "Fumar o vapear en la puerta de la instalación antes de un partido",
+    "deferral": "none",
+    "sanction": null,
+    "in_pdf_letter": true
+   },
+   {
+    "code": "MG-n",
+    "severity": "very_serious",
+    "points": -10,
+    "description": "Fumar o vapear dentro de la instalación",
+    "deferral": "none",
+    "sanction": null,
+    "in_pdf_letter": true
+   },
+   {
+    "code": "MG-o",
+    "severity": "very_serious",
+    "points": -10,
+    "description": "Roja en un partido que perjudique al equipo",
+    "deferral": "none",
+    "sanction": null,
+    "in_pdf_letter": true
+   },
+   {
+    "code": "MG-x1",
+    "severity": "very_serious",
+    "points": -10,
+    "description": "No respetar las indicaciones del cuerpo técnico",
+    "deferral": "none",
+    "sanction": null,
+    "in_pdf_letter": false
+   },
+   {
+    "code": "MG-x2",
+    "severity": "very_serious",
+    "points": -10,
+    "description": "No contar los balones al inicio o no devolverlos a la bolsa al terminar",
+    "deferral": "none",
+    "sanction": null,
+    "in_pdf_letter": false
+   },
+   {
+    "code": "MG-x3",
+    "severity": "very_serious",
+    "points": -10,
+    "description": "No asistir al partido sin estar convocado",
+    "deferral": "none",
+    "sanction": {
+     "kind": "no_callup",
+     "min_matches": 1,
+     "max_matches": 2
+    },
+    "in_pdf_letter": false
+   },
+   {
+    "code": "MG-x4",
+    "severity": "very_serious",
+    "points": -10,
+    "description": "Irse sin que el cuerpo técnico disuelva el grupo",
+    "deferral": "none",
+    "sanction": {
+     "kind": "no_callup",
+     "min_matches": 1,
+     "max_matches": 2
+    },
+    "in_pdf_letter": false
+   },
+   {
+    "code": "MG-x5",
+    "severity": "very_serious",
+    "points": -10,
+    "description": "Falta de responsabilidad en el día previo o los momentos previos al partido",
+    "deferral": "none",
+    "sanction": {
+     "kind": "no_callup",
+     "min_matches": 2,
+     "max_matches": 2
+    },
+    "in_pdf_letter": false
+   }
+  ],
+  "GET /fantasy/standings": {
+   "rounds": [],
+   "rows": []
+  },
+  "GET /callup?week=2026-12-07": {
+   "week": "2026-12-07",
+   "ranking": [
+    {
+     "player_id": "df83ba68-43af-443c-a0ad-83d213e983dc",
+     "name": "Álvaro Prieto",
+     "dorsal": 1,
+     "position": "goalkeeper",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c",
+     "name": "Daniel Ortega",
+     "dorsal": 5,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "0ceff148-dd7f-4645-a989-3e013e96244a",
+     "name": "Javier Molina",
+     "dorsal": 7,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "a892d1a1-5640-4179-9cee-52f7fa225f96",
+     "name": "Rubén Castillo",
+     "dorsal": 8,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "0526012e-4a26-48b5-b348-37830782ef4c",
+     "name": "Adrián Cano",
+     "dorsal": 11,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "22d670dd-0708-4316-b95f-faac175c981c",
+     "name": "Sergio Lozano",
+     "dorsal": 13,
+     "position": "goalkeeper",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "2490973d-1b39-41c9-b0fe-33d453ce1313",
+     "name": "Óscar Méndez",
+     "dorsal": 14,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "19ea74eb-096b-45be-985f-4ca53b986ea4",
+     "name": "Raúl Fuentes",
+     "dorsal": 17,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "b33720f9-bfe9-4b97-95eb-51b58406dad2",
+     "name": "Iván Robles",
+     "dorsal": 4,
+     "position": "field",
+     "points": 17,
+     "excluded": null
+    },
+    {
+     "player_id": "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7",
+     "name": "Pablo Navas",
+     "dorsal": 6,
+     "position": "field",
+     "points": 17,
+     "excluded": null
+    },
+    {
+     "player_id": "70e6d604-5848-4649-9ee1-c540c835f26d",
+     "name": "Marcos Vidal",
+     "dorsal": 10,
+     "position": "field",
+     "points": 17,
+     "excluded": null
+    },
+    {
+     "player_id": "610c153a-a751-488a-91aa-36db71d568dc",
+     "name": "Hugo Serrano",
+     "dorsal": 9,
+     "position": "field",
+     "points": 15,
+     "excluded": null
+    }
+   ],
+   "field": {
+    "guaranteed": [
+     "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c",
+     "0ceff148-dd7f-4645-a989-3e013e96244a",
+     "a892d1a1-5640-4179-9cee-52f7fa225f96",
+     "0526012e-4a26-48b5-b348-37830782ef4c",
+     "2490973d-1b39-41c9-b0fe-33d453ce1313",
+     "19ea74eb-096b-45be-985f-4ca53b986ea4",
+     "b33720f9-bfe9-4b97-95eb-51b58406dad2",
+     "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7",
+     "70e6d604-5848-4649-9ee1-c540c835f26d",
+     "610c153a-a751-488a-91aa-36db71d568dc"
+    ],
+    "tied": [],
+    "open_slots": 0
+   },
+   "goalkeepers": {
+    "guaranteed": [
+     "df83ba68-43af-443c-a0ad-83d213e983dc",
+     "22d670dd-0708-4316-b95f-faac175c981c"
+    ],
+    "tied": [],
+    "open_slots": 0
+   },
+   "starters": {
+    "guaranteed": [],
+    "tied": [
+     "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c",
+     "0ceff148-dd7f-4645-a989-3e013e96244a",
+     "a892d1a1-5640-4179-9cee-52f7fa225f96",
+     "0526012e-4a26-48b5-b348-37830782ef4c",
+     "2490973d-1b39-41c9-b0fe-33d453ce1313",
+     "19ea74eb-096b-45be-985f-4ca53b986ea4"
+    ],
+    "open_slots": 4
+   },
+   "breakdowns": {
+    "df83ba68-43af-443c-a0ad-83d213e983dc": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "b33720f9-bfe9-4b97-95eb-51b58406dad2": {
+     "base": 20,
+     "total": 17,
+     "items": [
+      {
+       "occurred_on": "2026-12-10",
+       "points": -3,
+       "reason": "Falta de atención e implicación en las tareas",
+       "infraction_code": "L-a",
+       "session_id": null
+      }
+     ]
+    },
+    "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7": {
+     "base": 20,
+     "total": 17,
+     "items": [
+      {
+       "occurred_on": "2026-12-10",
+       "points": -3,
+       "reason": "Falta de atención e implicación en las tareas",
+       "infraction_code": "L-a",
+       "session_id": null
+      }
+     ]
+    },
+    "0ceff148-dd7f-4645-a989-3e013e96244a": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "a892d1a1-5640-4179-9cee-52f7fa225f96": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "610c153a-a751-488a-91aa-36db71d568dc": {
+     "base": 20,
+     "total": 15,
+     "items": [
+      {
+       "occurred_on": "2026-12-10",
+       "points": -5,
+       "reason": "Conversaciones o distracciones mientras el cuerpo técnico explica",
+       "infraction_code": "G-d",
+       "session_id": null
+      }
+     ]
+    },
+    "70e6d604-5848-4649-9ee1-c540c835f26d": {
+     "base": 20,
+     "total": 17,
+     "items": [
+      {
+       "occurred_on": "2026-12-10",
+       "points": -3,
+       "reason": "Dejar objetos personales en zonas comunes",
+       "infraction_code": "L-c",
+       "session_id": null
+      }
+     ]
+    },
+    "0526012e-4a26-48b5-b348-37830782ef4c": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "22d670dd-0708-4316-b95f-faac175c981c": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "2490973d-1b39-41c9-b0fe-33d453ce1313": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "19ea74eb-096b-45be-985f-4ca53b986ea4": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    }
+   }
+  },
+  "GET /players?include_inactive=true": [
+   {
+    "id": "df83ba68-43af-443c-a0ad-83d213e983dc",
+    "name": "Álvaro Prieto",
+    "alias": null,
+    "dorsal": 1,
+    "position": "goalkeeper",
+    "status": "available",
+    "is_active": true,
+    "has_account": false,
+    "photo_url": null
+   },
+   {
+    "id": "b33720f9-bfe9-4b97-95eb-51b58406dad2",
+    "name": "Iván Robles",
+    "alias": null,
+    "dorsal": 4,
+    "position": "field",
+    "status": "available",
+    "is_active": true,
+    "has_account": false,
+    "photo_url": null
+   },
+   {
+    "id": "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c",
+    "name": "Daniel Ortega",
+    "alias": "Dani",
+    "dorsal": 5,
+    "position": "field",
+    "status": "available",
+    "is_active": true,
+    "has_account": false,
+    "photo_url": null
+   },
+   {
+    "id": "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7",
+    "name": "Pablo Navas",
+    "alias": null,
+    "dorsal": 6,
+    "position": "field",
+    "status": "available",
+    "is_active": true,
+    "has_account": false,
+    "photo_url": null
+   },
+   {
+    "id": "0ceff148-dd7f-4645-a989-3e013e96244a",
+    "name": "Javier Molina",
+    "alias": "Javi",
+    "dorsal": 7,
+    "position": "field",
+    "status": "available",
+    "is_active": true,
+    "has_account": false,
+    "photo_url": null
+   },
+   {
+    "id": "a892d1a1-5640-4179-9cee-52f7fa225f96",
+    "name": "Rubén Castillo",
+    "alias": null,
+    "dorsal": 8,
+    "position": "field",
+    "status": "available",
+    "is_active": true,
+    "has_account": false,
+    "photo_url": null
+   },
+   {
+    "id": "610c153a-a751-488a-91aa-36db71d568dc",
+    "name": "Hugo Serrano",
+    "alias": null,
+    "dorsal": 9,
+    "position": "field",
+    "status": "available",
+    "is_active": true,
+    "has_account": false,
+    "photo_url": null
+   },
+   {
+    "id": "70e6d604-5848-4649-9ee1-c540c835f26d",
+    "name": "Marcos Vidal",
+    "alias": null,
+    "dorsal": 10,
+    "position": "field",
+    "status": "available",
+    "is_active": true,
+    "has_account": false,
+    "photo_url": null
+   },
+   {
+    "id": "0526012e-4a26-48b5-b348-37830782ef4c",
+    "name": "Adrián Cano",
+    "alias": null,
+    "dorsal": 11,
+    "position": "field",
+    "status": "available",
+    "is_active": true,
+    "has_account": false,
+    "photo_url": null
+   },
+   {
+    "id": "22d670dd-0708-4316-b95f-faac175c981c",
+    "name": "Sergio Lozano",
+    "alias": "Lozi",
+    "dorsal": 13,
+    "position": "goalkeeper",
+    "status": "available",
+    "is_active": true,
+    "has_account": false,
+    "photo_url": null
+   },
+   {
+    "id": "2490973d-1b39-41c9-b0fe-33d453ce1313",
+    "name": "Óscar Méndez",
+    "alias": null,
+    "dorsal": 14,
+    "position": "field",
+    "status": "available",
+    "is_active": true,
+    "has_account": false,
+    "photo_url": null
+   },
+   {
+    "id": "19ea74eb-096b-45be-985f-4ca53b986ea4",
+    "name": "Raúl Fuentes",
+    "alias": null,
+    "dorsal": 17,
+    "position": "field",
+    "status": "available",
+    "is_active": true,
+    "has_account": false,
+    "photo_url": null
+   }
+  ],
+  "GET /sessions?week=2026-12-07": [
+   {
+    "id": "6827fc72-1710-4c10-9a9e-39221966cc0b",
+    "kind": "match",
+    "held_on": "2026-12-10",
+    "notes": null
+   }
+  ],
+  "GET /movements?week=2026-12-07": [
+   {
+    "id": "edd461a5-d407-4f62-afe4-2e1d8c983bed",
+    "player_id": "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7",
+    "occurred_on": "2026-12-10",
+    "points": -3,
+    "reason": "Falta de atención e implicación en las tareas",
+    "applies_week": "2026-12-07",
+    "session_id": null,
+    "infraction_code": "L-a"
+   },
+   {
+    "id": "23e5613b-379f-4ea3-b07b-2c410d957b7d",
+    "player_id": "70e6d604-5848-4649-9ee1-c540c835f26d",
+    "occurred_on": "2026-12-10",
+    "points": -3,
+    "reason": "Dejar objetos personales en zonas comunes",
+    "applies_week": "2026-12-07",
+    "session_id": null,
+    "infraction_code": "L-c"
+   },
+   {
+    "id": "308a815f-3fb5-4ddc-9992-030851c6c841",
+    "player_id": "610c153a-a751-488a-91aa-36db71d568dc",
+    "occurred_on": "2026-12-10",
+    "points": -5,
+    "reason": "Conversaciones o distracciones mientras el cuerpo técnico explica",
+    "applies_week": "2026-12-07",
+    "session_id": null,
+    "infraction_code": "G-d"
+   },
+   {
+    "id": "abbd514e-d02a-43ba-ae35-84b4929a8932",
+    "player_id": "b33720f9-bfe9-4b97-95eb-51b58406dad2",
+    "occurred_on": "2026-12-10",
+    "points": -3,
+    "reason": "Falta de atención e implicación en las tareas",
+    "applies_week": "2026-12-07",
+    "session_id": null,
+    "infraction_code": "L-a"
+   }
+  ],
+  "POST /auth/refresh": {
+   "access_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI4ZTE5NzljMy1jNGIyLTRkMmMtYTNhNy04NWEwZDdjN2E4NGQiLCJyb2xlIjoiaGVhZF9jb2FjaCIsInR5cGUiOiJhY2Nlc3MiLCJpc3MiOiJmdXRzYWwtc3RhdHMiLCJhdWQiOiJmdXRzYWwtc3RhdHMtYXBwIiwiaWF0IjoxNzk2OTAxMTk1LCJleHAiOjE3OTY5MDIwOTV9.fWdSjwothi9QsqDUsYA6CHvnpV8Nnh_kjemy9fsWB9c",
+   "token_type": "bearer",
+   "expires_in": 900
+  },
+  "GET /auth/me": {
+   "id": "8e1979c3-c4b2-4d2c-a3a7-85a0d7c7a84d",
+   "email": "mister@example.com",
+   "role": "head_coach",
+   "player_id": null,
+   "display_name": null
+  },
+  "GET /fantasy-accounts": [],
+  "GET /matches/643da131-13cb-4bb9-ad47-388c19554d82/lineup-events": [],
+  "GET /matches/643da131-13cb-4bb9-ad47-388c19554d82/stints": [],
+  "GET /matches/643da131-13cb-4bb9-ad47-388c19554d82/events": [],
+  "GET /callup?week=2026-12-28&match_id=643da131-13cb-4bb9-ad47-388c19554d82": {
+   "week": "2026-12-28",
+   "ranking": [
+    {
+     "player_id": "df83ba68-43af-443c-a0ad-83d213e983dc",
+     "name": "Álvaro Prieto",
+     "dorsal": 1,
+     "position": "goalkeeper",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "b33720f9-bfe9-4b97-95eb-51b58406dad2",
+     "name": "Iván Robles",
+     "dorsal": 4,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c",
+     "name": "Daniel Ortega",
+     "dorsal": 5,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7",
+     "name": "Pablo Navas",
+     "dorsal": 6,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "0ceff148-dd7f-4645-a989-3e013e96244a",
+     "name": "Javier Molina",
+     "dorsal": 7,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "a892d1a1-5640-4179-9cee-52f7fa225f96",
+     "name": "Rubén Castillo",
+     "dorsal": 8,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "610c153a-a751-488a-91aa-36db71d568dc",
+     "name": "Hugo Serrano",
+     "dorsal": 9,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "70e6d604-5848-4649-9ee1-c540c835f26d",
+     "name": "Marcos Vidal",
+     "dorsal": 10,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "0526012e-4a26-48b5-b348-37830782ef4c",
+     "name": "Adrián Cano",
+     "dorsal": 11,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "22d670dd-0708-4316-b95f-faac175c981c",
+     "name": "Sergio Lozano",
+     "dorsal": 13,
+     "position": "goalkeeper",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "2490973d-1b39-41c9-b0fe-33d453ce1313",
+     "name": "Óscar Méndez",
+     "dorsal": 14,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "19ea74eb-096b-45be-985f-4ca53b986ea4",
+     "name": "Raúl Fuentes",
+     "dorsal": 17,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    }
+   ],
+   "field": {
+    "guaranteed": [
+     "b33720f9-bfe9-4b97-95eb-51b58406dad2",
+     "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c",
+     "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7",
+     "0ceff148-dd7f-4645-a989-3e013e96244a",
+     "a892d1a1-5640-4179-9cee-52f7fa225f96",
+     "610c153a-a751-488a-91aa-36db71d568dc",
+     "70e6d604-5848-4649-9ee1-c540c835f26d",
+     "0526012e-4a26-48b5-b348-37830782ef4c",
+     "2490973d-1b39-41c9-b0fe-33d453ce1313",
+     "19ea74eb-096b-45be-985f-4ca53b986ea4"
+    ],
+    "tied": [],
+    "open_slots": 0
+   },
+   "goalkeepers": {
+    "guaranteed": [
+     "df83ba68-43af-443c-a0ad-83d213e983dc",
+     "22d670dd-0708-4316-b95f-faac175c981c"
+    ],
+    "tied": [],
+    "open_slots": 0
+   },
+   "starters": {
+    "guaranteed": [],
+    "tied": [
+     "b33720f9-bfe9-4b97-95eb-51b58406dad2",
+     "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c",
+     "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7",
+     "0ceff148-dd7f-4645-a989-3e013e96244a",
+     "a892d1a1-5640-4179-9cee-52f7fa225f96",
+     "610c153a-a751-488a-91aa-36db71d568dc",
+     "70e6d604-5848-4649-9ee1-c540c835f26d",
+     "0526012e-4a26-48b5-b348-37830782ef4c",
+     "2490973d-1b39-41c9-b0fe-33d453ce1313",
+     "19ea74eb-096b-45be-985f-4ca53b986ea4"
+    ],
+    "open_slots": 4
+   },
+   "breakdowns": {
+    "df83ba68-43af-443c-a0ad-83d213e983dc": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "b33720f9-bfe9-4b97-95eb-51b58406dad2": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "0ceff148-dd7f-4645-a989-3e013e96244a": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "a892d1a1-5640-4179-9cee-52f7fa225f96": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "610c153a-a751-488a-91aa-36db71d568dc": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "70e6d604-5848-4649-9ee1-c540c835f26d": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "0526012e-4a26-48b5-b348-37830782ef4c": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "22d670dd-0708-4316-b95f-faac175c981c": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "2490973d-1b39-41c9-b0fe-33d453ce1313": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "19ea74eb-096b-45be-985f-4ca53b986ea4": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    }
+   }
+  },
+  "GET /matches/94f984a1-77c3-4633-9c9e-80478fc846d0/lineup-events": [],
+  "GET /matches/94f984a1-77c3-4633-9c9e-80478fc846d0/events": [],
+  "GET /matches/94f984a1-77c3-4633-9c9e-80478fc846d0/stints": [],
+  "GET /callup?week=2026-12-14&match_id=94f984a1-77c3-4633-9c9e-80478fc846d0": {
+   "week": "2026-12-14",
+   "ranking": [
+    {
+     "player_id": "df83ba68-43af-443c-a0ad-83d213e983dc",
+     "name": "Álvaro Prieto",
+     "dorsal": 1,
+     "position": "goalkeeper",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "b33720f9-bfe9-4b97-95eb-51b58406dad2",
+     "name": "Iván Robles",
+     "dorsal": 4,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c",
+     "name": "Daniel Ortega",
+     "dorsal": 5,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7",
+     "name": "Pablo Navas",
+     "dorsal": 6,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "0ceff148-dd7f-4645-a989-3e013e96244a",
+     "name": "Javier Molina",
+     "dorsal": 7,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "a892d1a1-5640-4179-9cee-52f7fa225f96",
+     "name": "Rubén Castillo",
+     "dorsal": 8,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "610c153a-a751-488a-91aa-36db71d568dc",
+     "name": "Hugo Serrano",
+     "dorsal": 9,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "70e6d604-5848-4649-9ee1-c540c835f26d",
+     "name": "Marcos Vidal",
+     "dorsal": 10,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "0526012e-4a26-48b5-b348-37830782ef4c",
+     "name": "Adrián Cano",
+     "dorsal": 11,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "22d670dd-0708-4316-b95f-faac175c981c",
+     "name": "Sergio Lozano",
+     "dorsal": 13,
+     "position": "goalkeeper",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "2490973d-1b39-41c9-b0fe-33d453ce1313",
+     "name": "Óscar Méndez",
+     "dorsal": 14,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "19ea74eb-096b-45be-985f-4ca53b986ea4",
+     "name": "Raúl Fuentes",
+     "dorsal": 17,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    }
+   ],
+   "field": {
+    "guaranteed": [
+     "b33720f9-bfe9-4b97-95eb-51b58406dad2",
+     "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c",
+     "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7",
+     "0ceff148-dd7f-4645-a989-3e013e96244a",
+     "a892d1a1-5640-4179-9cee-52f7fa225f96",
+     "610c153a-a751-488a-91aa-36db71d568dc",
+     "70e6d604-5848-4649-9ee1-c540c835f26d",
+     "0526012e-4a26-48b5-b348-37830782ef4c",
+     "2490973d-1b39-41c9-b0fe-33d453ce1313",
+     "19ea74eb-096b-45be-985f-4ca53b986ea4"
+    ],
+    "tied": [],
+    "open_slots": 0
+   },
+   "goalkeepers": {
+    "guaranteed": [
+     "df83ba68-43af-443c-a0ad-83d213e983dc",
+     "22d670dd-0708-4316-b95f-faac175c981c"
+    ],
+    "tied": [],
+    "open_slots": 0
+   },
+   "starters": {
+    "guaranteed": [],
+    "tied": [
+     "b33720f9-bfe9-4b97-95eb-51b58406dad2",
+     "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c",
+     "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7",
+     "0ceff148-dd7f-4645-a989-3e013e96244a",
+     "a892d1a1-5640-4179-9cee-52f7fa225f96",
+     "610c153a-a751-488a-91aa-36db71d568dc",
+     "70e6d604-5848-4649-9ee1-c540c835f26d",
+     "0526012e-4a26-48b5-b348-37830782ef4c",
+     "2490973d-1b39-41c9-b0fe-33d453ce1313",
+     "19ea74eb-096b-45be-985f-4ca53b986ea4"
+    ],
+    "open_slots": 4
+   },
+   "breakdowns": {
+    "df83ba68-43af-443c-a0ad-83d213e983dc": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "b33720f9-bfe9-4b97-95eb-51b58406dad2": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "0ceff148-dd7f-4645-a989-3e013e96244a": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "a892d1a1-5640-4179-9cee-52f7fa225f96": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "610c153a-a751-488a-91aa-36db71d568dc": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "70e6d604-5848-4649-9ee1-c540c835f26d": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "0526012e-4a26-48b5-b348-37830782ef4c": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "22d670dd-0708-4316-b95f-faac175c981c": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "2490973d-1b39-41c9-b0fe-33d453ce1313": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "19ea74eb-096b-45be-985f-4ca53b986ea4": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    }
+   }
+  },
+  "GET /matches/6e68c32c-5d07-470c-8838-c24038446849/lineup-events": [
+   {
+    "id": "b7869138-2b1f-40b2-94d0-9ba18d7e0829",
+    "seq": 1,
+    "payload": {
+     "part": 1,
+     "type": "part_started",
+     "starters": [
+      "df83ba68-43af-443c-a0ad-83d213e983dc",
+      "b33720f9-bfe9-4b97-95eb-51b58406dad2",
+      "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c",
+      "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7",
+      "0ceff148-dd7f-4645-a989-3e013e96244a"
+     ]
+    }
+   },
+   {
+    "id": "cba1d04e-f4cf-4e05-add9-ad2f804517c7",
+    "seq": 8,
+    "payload": {
+     "t": 300,
+     "type": "substituted",
+     "player_in": "610c153a-a751-488a-91aa-36db71d568dc",
+     "player_out": "0ceff148-dd7f-4645-a989-3e013e96244a"
+    }
+   }
+  ],
+  "GET /matches/6e68c32c-5d07-470c-8838-c24038446849/stints": [],
+  "GET /matches/6e68c32c-5d07-470c-8838-c24038446849/events": [
+   {
+    "id": "12ee0732-c330-4b4d-9195-74acd760c1fa",
+    "seq": 2,
+    "kind": "shot",
+    "part": 1,
+    "t": 40,
+    "player_id": "b33720f9-bfe9-4b97-95eb-51b58406dad2",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "bc4a0876-b636-4a08-9048-b29a9201ced9",
+    "seq": 3,
+    "kind": "steal",
+    "part": 1,
+    "t": 95,
+    "player_id": "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "0a3a7a56-7d43-4bce-8e88-668c946306f3",
+    "seq": 4,
+    "kind": "goal",
+    "part": 1,
+    "t": 130,
+    "player_id": "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "3e6de596-49cf-42e3-9835-d2455646ed0f",
+    "seq": 5,
+    "kind": "assist",
+    "part": 1,
+    "t": 130,
+    "player_id": "b33720f9-bfe9-4b97-95eb-51b58406dad2",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "054bacfb-3331-44e7-add6-0cc1b026e2b5",
+    "seq": 6,
+    "kind": "save",
+    "part": 1,
+    "t": 200,
+    "player_id": "df83ba68-43af-443c-a0ad-83d213e983dc",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "babe3600-365f-4695-8aef-4cab43cacc73",
+    "seq": 7,
+    "kind": "foul",
+    "part": 1,
+    "t": 260,
+    "player_id": "0ceff148-dd7f-4645-a989-3e013e96244a",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "dd2cb715-38f0-4e0d-a556-200e5c734079",
+    "seq": 9,
+    "kind": "shot",
+    "part": 1,
+    "t": 340,
+    "player_id": "610c153a-a751-488a-91aa-36db71d568dc",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "f6c1da05-4ded-4db4-bbaf-6d223e8cf19b",
+    "seq": 10,
+    "kind": "goal",
+    "part": 1,
+    "t": 410,
+    "player_id": "610c153a-a751-488a-91aa-36db71d568dc",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "03eea0a2-6236-4ded-a914-65260e6c065b",
+    "seq": 11,
+    "kind": "rival_goal",
+    "part": 1,
+    "t": 480,
+    "player_id": null,
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   }
+  ],
+  "GET /callup?week=2026-12-07&match_id=6e68c32c-5d07-470c-8838-c24038446849": {
+   "week": "2026-12-07",
+   "ranking": [
+    {
+     "player_id": "df83ba68-43af-443c-a0ad-83d213e983dc",
+     "name": "Álvaro Prieto",
+     "dorsal": 1,
+     "position": "goalkeeper",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c",
+     "name": "Daniel Ortega",
+     "dorsal": 5,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "0ceff148-dd7f-4645-a989-3e013e96244a",
+     "name": "Javier Molina",
+     "dorsal": 7,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "a892d1a1-5640-4179-9cee-52f7fa225f96",
+     "name": "Rubén Castillo",
+     "dorsal": 8,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "0526012e-4a26-48b5-b348-37830782ef4c",
+     "name": "Adrián Cano",
+     "dorsal": 11,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "22d670dd-0708-4316-b95f-faac175c981c",
+     "name": "Sergio Lozano",
+     "dorsal": 13,
+     "position": "goalkeeper",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "2490973d-1b39-41c9-b0fe-33d453ce1313",
+     "name": "Óscar Méndez",
+     "dorsal": 14,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "19ea74eb-096b-45be-985f-4ca53b986ea4",
+     "name": "Raúl Fuentes",
+     "dorsal": 17,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "b33720f9-bfe9-4b97-95eb-51b58406dad2",
+     "name": "Iván Robles",
+     "dorsal": 4,
+     "position": "field",
+     "points": 17,
+     "excluded": null
+    },
+    {
+     "player_id": "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7",
+     "name": "Pablo Navas",
+     "dorsal": 6,
+     "position": "field",
+     "points": 17,
+     "excluded": null
+    },
+    {
+     "player_id": "70e6d604-5848-4649-9ee1-c540c835f26d",
+     "name": "Marcos Vidal",
+     "dorsal": 10,
+     "position": "field",
+     "points": 17,
+     "excluded": null
+    },
+    {
+     "player_id": "610c153a-a751-488a-91aa-36db71d568dc",
+     "name": "Hugo Serrano",
+     "dorsal": 9,
+     "position": "field",
+     "points": 15,
+     "excluded": null
+    }
+   ],
+   "field": {
+    "guaranteed": [
+     "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c",
+     "0ceff148-dd7f-4645-a989-3e013e96244a",
+     "a892d1a1-5640-4179-9cee-52f7fa225f96",
+     "0526012e-4a26-48b5-b348-37830782ef4c",
+     "2490973d-1b39-41c9-b0fe-33d453ce1313",
+     "19ea74eb-096b-45be-985f-4ca53b986ea4",
+     "b33720f9-bfe9-4b97-95eb-51b58406dad2",
+     "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7",
+     "70e6d604-5848-4649-9ee1-c540c835f26d",
+     "610c153a-a751-488a-91aa-36db71d568dc"
+    ],
+    "tied": [],
+    "open_slots": 0
+   },
+   "goalkeepers": {
+    "guaranteed": [
+     "df83ba68-43af-443c-a0ad-83d213e983dc",
+     "22d670dd-0708-4316-b95f-faac175c981c"
+    ],
+    "tied": [],
+    "open_slots": 0
+   },
+   "starters": {
+    "guaranteed": [],
+    "tied": [
+     "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c",
+     "0ceff148-dd7f-4645-a989-3e013e96244a",
+     "a892d1a1-5640-4179-9cee-52f7fa225f96",
+     "0526012e-4a26-48b5-b348-37830782ef4c",
+     "2490973d-1b39-41c9-b0fe-33d453ce1313",
+     "19ea74eb-096b-45be-985f-4ca53b986ea4"
+    ],
+    "open_slots": 4
+   },
+   "breakdowns": {
+    "df83ba68-43af-443c-a0ad-83d213e983dc": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "b33720f9-bfe9-4b97-95eb-51b58406dad2": {
+     "base": 20,
+     "total": 17,
+     "items": [
+      {
+       "occurred_on": "2026-12-10",
+       "points": -3,
+       "reason": "Falta de atención e implicación en las tareas",
+       "infraction_code": "L-a",
+       "session_id": null
+      }
+     ]
+    },
+    "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7": {
+     "base": 20,
+     "total": 17,
+     "items": [
+      {
+       "occurred_on": "2026-12-10",
+       "points": -3,
+       "reason": "Falta de atención e implicación en las tareas",
+       "infraction_code": "L-a",
+       "session_id": null
+      }
+     ]
+    },
+    "0ceff148-dd7f-4645-a989-3e013e96244a": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "a892d1a1-5640-4179-9cee-52f7fa225f96": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "610c153a-a751-488a-91aa-36db71d568dc": {
+     "base": 20,
+     "total": 15,
+     "items": [
+      {
+       "occurred_on": "2026-12-10",
+       "points": -5,
+       "reason": "Conversaciones o distracciones mientras el cuerpo técnico explica",
+       "infraction_code": "G-d",
+       "session_id": null
+      }
+     ]
+    },
+    "70e6d604-5848-4649-9ee1-c540c835f26d": {
+     "base": 20,
+     "total": 17,
+     "items": [
+      {
+       "occurred_on": "2026-12-10",
+       "points": -3,
+       "reason": "Dejar objetos personales en zonas comunes",
+       "infraction_code": "L-c",
+       "session_id": null
+      }
+     ]
+    },
+    "0526012e-4a26-48b5-b348-37830782ef4c": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "22d670dd-0708-4316-b95f-faac175c981c": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "2490973d-1b39-41c9-b0fe-33d453ce1313": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "19ea74eb-096b-45be-985f-4ca53b986ea4": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    }
+   }
+  },
+  "GET /matches/7697554a-1bd2-4f2a-bebc-fa56647f6418/lineup-events": [
+   {
+    "id": "ebfb8222-ebd7-4cd2-8256-1c73d33d49e1",
+    "seq": 1,
+    "payload": {
+     "part": 1,
+     "type": "part_started",
+     "starters": [
+      "df83ba68-43af-443c-a0ad-83d213e983dc",
+      "2490973d-1b39-41c9-b0fe-33d453ce1313",
+      "0ceff148-dd7f-4645-a989-3e013e96244a",
+      "70e6d604-5848-4649-9ee1-c540c835f26d",
+      "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7"
+     ]
+    }
+   },
+   {
+    "id": "ceb6cd68-a9a8-4a98-874d-97df1ff34a0a",
+    "seq": 6,
+    "payload": {
+     "t": 150,
+     "type": "substituted",
+     "player_in": "b33720f9-bfe9-4b97-95eb-51b58406dad2",
+     "player_out": "0ceff148-dd7f-4645-a989-3e013e96244a"
+    }
+   },
+   {
+    "id": "f39bac07-8075-4f9d-a7a5-e3dbc9dbc95d",
+    "seq": 10,
+    "payload": {
+     "t": 300,
+     "type": "substituted",
+     "player_in": "0ceff148-dd7f-4645-a989-3e013e96244a",
+     "player_out": "2490973d-1b39-41c9-b0fe-33d453ce1313"
+    }
+   },
+   {
+    "id": "1bd32409-c507-45f7-9774-57603d48bc11",
+    "seq": 14,
+    "payload": {
+     "t": 450,
+     "type": "substituted",
+     "player_in": "2490973d-1b39-41c9-b0fe-33d453ce1313",
+     "player_out": "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7"
+    }
+   },
+   {
+    "id": "60e7c8c0-211c-423f-a26c-73f85fcdcb95",
+    "seq": 18,
+    "payload": {
+     "t": 600,
+     "type": "substituted",
+     "player_in": "19ea74eb-096b-45be-985f-4ca53b986ea4",
+     "player_out": "0ceff148-dd7f-4645-a989-3e013e96244a"
+    }
+   },
+   {
+    "id": "e9a604b0-6f67-4ff3-8e89-89c3756135a6",
+    "seq": 22,
+    "payload": {
+     "t": 750,
+     "type": "substituted",
+     "player_in": "610c153a-a751-488a-91aa-36db71d568dc",
+     "player_out": "b33720f9-bfe9-4b97-95eb-51b58406dad2"
+    }
+   },
+   {
+    "id": "61f26eb2-af29-4d71-9856-e8819150d6cd",
+    "seq": 27,
+    "payload": {
+     "t": 900,
+     "type": "substituted",
+     "player_in": "b33720f9-bfe9-4b97-95eb-51b58406dad2",
+     "player_out": "19ea74eb-096b-45be-985f-4ca53b986ea4"
+    }
+   },
+   {
+    "id": "4581d64a-e626-4174-b887-88c533b67e20",
+    "seq": 31,
+    "payload": {
+     "t": 1050,
+     "type": "substituted",
+     "player_in": "0526012e-4a26-48b5-b348-37830782ef4c",
+     "player_out": "b33720f9-bfe9-4b97-95eb-51b58406dad2"
+    }
+   },
+   {
+    "id": "0c18cf25-754a-42d4-b260-e04a407ea757",
+    "seq": 35,
+    "payload": {
+     "t": 1200,
+     "type": "part_ended"
+    }
+   },
+   {
+    "id": "d9664083-3d0e-4896-95a6-644a3de6ebad",
+    "seq": 36,
+    "payload": {
+     "part": 2,
+     "type": "part_started",
+     "starters": [
+      "22d670dd-0708-4316-b95f-faac175c981c",
+      "0ceff148-dd7f-4645-a989-3e013e96244a",
+      "2490973d-1b39-41c9-b0fe-33d453ce1313",
+      "19ea74eb-096b-45be-985f-4ca53b986ea4",
+      "b33720f9-bfe9-4b97-95eb-51b58406dad2"
+     ]
+    }
+   },
+   {
+    "id": "140dc7da-e5d5-42bb-8c5f-285183905c33",
+    "seq": 40,
+    "payload": {
+     "t": 150,
+     "type": "substituted",
+     "player_in": "a892d1a1-5640-4179-9cee-52f7fa225f96",
+     "player_out": "0ceff148-dd7f-4645-a989-3e013e96244a"
+    }
+   },
+   {
+    "id": "9892e71d-ff91-4e3d-994f-015b21f21e86",
+    "seq": 44,
+    "payload": {
+     "t": 300,
+     "type": "substituted",
+     "player_in": "0ceff148-dd7f-4645-a989-3e013e96244a",
+     "player_out": "b33720f9-bfe9-4b97-95eb-51b58406dad2"
+    }
+   },
+   {
+    "id": "ed111bf0-5257-46e2-a492-445620da4af8",
+    "seq": 49,
+    "payload": {
+     "t": 450,
+     "type": "substituted",
+     "player_in": "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c",
+     "player_out": "0ceff148-dd7f-4645-a989-3e013e96244a"
+    }
+   },
+   {
+    "id": "869a47ac-c52c-4919-90c2-d87ba5d40dea",
+    "seq": 55,
+    "payload": {
+     "t": 600,
+     "type": "substituted",
+     "player_in": "70e6d604-5848-4649-9ee1-c540c835f26d",
+     "player_out": "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c"
+    }
+   },
+   {
+    "id": "24ff1207-f3e2-4273-ac1b-89f0d71d856a",
+    "seq": 59,
+    "payload": {
+     "t": 750,
+     "type": "substituted",
+     "player_in": "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c",
+     "player_out": "a892d1a1-5640-4179-9cee-52f7fa225f96"
+    }
+   },
+   {
+    "id": "b43b2a6f-1c8b-48f6-9d2a-b06254875c6d",
+    "seq": 63,
+    "payload": {
+     "t": 900,
+     "type": "substituted",
+     "player_in": "0526012e-4a26-48b5-b348-37830782ef4c",
+     "player_out": "70e6d604-5848-4649-9ee1-c540c835f26d"
+    }
+   },
+   {
+    "id": "69f036b2-05e4-4ed1-a8ee-3877ddb69b8b",
+    "seq": 67,
+    "payload": {
+     "t": 1050,
+     "type": "substituted",
+     "player_in": "b33720f9-bfe9-4b97-95eb-51b58406dad2",
+     "player_out": "0526012e-4a26-48b5-b348-37830782ef4c"
+    }
+   },
+   {
+    "id": "c840a616-552d-4b87-9734-bed7565db3b8",
+    "seq": 71,
+    "payload": {
+     "t": 1200,
+     "type": "part_ended"
+    }
+   }
+  ],
+  "GET /matches/7697554a-1bd2-4f2a-bebc-fa56647f6418/stints": [
+   {
+    "id": "ef6d8ae1-eb0b-408f-b06b-2722db21cbba",
+    "match_id": "7697554a-1bd2-4f2a-bebc-fa56647f6418",
+    "player_id": "0ceff148-dd7f-4645-a989-3e013e96244a",
+    "part": 1,
+    "start_s": 0,
+    "end_s": 150
+   },
+   {
+    "id": "fbe97472-41ce-4bf2-a867-9799957ebf28",
+    "match_id": "7697554a-1bd2-4f2a-bebc-fa56647f6418",
+    "player_id": "2490973d-1b39-41c9-b0fe-33d453ce1313",
+    "part": 1,
+    "start_s": 0,
+    "end_s": 300
+   },
+   {
+    "id": "96261509-0d29-4ce0-985a-7946f86607a4",
+    "match_id": "7697554a-1bd2-4f2a-bebc-fa56647f6418",
+    "player_id": "70e6d604-5848-4649-9ee1-c540c835f26d",
+    "part": 1,
+    "start_s": 0,
+    "end_s": 1200
+   },
+   {
+    "id": "90e08a13-c8aa-46f5-933e-edc54ac3e3fe",
+    "match_id": "7697554a-1bd2-4f2a-bebc-fa56647f6418",
+    "player_id": "df83ba68-43af-443c-a0ad-83d213e983dc",
+    "part": 1,
+    "start_s": 0,
+    "end_s": 1200
+   },
+   {
+    "id": "6ef04a9a-05ad-46a3-a0a5-b28a8824db42",
+    "match_id": "7697554a-1bd2-4f2a-bebc-fa56647f6418",
+    "player_id": "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7",
+    "part": 1,
+    "start_s": 0,
+    "end_s": 450
+   },
+   {
+    "id": "0b7daaa4-22a5-44bc-9469-11971ab13ba3",
+    "match_id": "7697554a-1bd2-4f2a-bebc-fa56647f6418",
+    "player_id": "b33720f9-bfe9-4b97-95eb-51b58406dad2",
+    "part": 1,
+    "start_s": 150,
+    "end_s": 750
+   },
+   {
+    "id": "4d90277f-23b2-4379-8d93-63e83a9c8890",
+    "match_id": "7697554a-1bd2-4f2a-bebc-fa56647f6418",
+    "player_id": "0ceff148-dd7f-4645-a989-3e013e96244a",
+    "part": 1,
+    "start_s": 300,
+    "end_s": 600
+   },
+   {
+    "id": "d6b1cd78-f97c-434d-ac63-fe54a850d8f9",
+    "match_id": "7697554a-1bd2-4f2a-bebc-fa56647f6418",
+    "player_id": "2490973d-1b39-41c9-b0fe-33d453ce1313",
+    "part": 1,
+    "start_s": 450,
+    "end_s": 1200
+   },
+   {
+    "id": "53a7fd66-9a2b-4fd6-bb0b-13bac4ac8aa9",
+    "match_id": "7697554a-1bd2-4f2a-bebc-fa56647f6418",
+    "player_id": "19ea74eb-096b-45be-985f-4ca53b986ea4",
+    "part": 1,
+    "start_s": 600,
+    "end_s": 900
+   },
+   {
+    "id": "3f288885-db54-4914-b578-31f546d852ea",
+    "match_id": "7697554a-1bd2-4f2a-bebc-fa56647f6418",
+    "player_id": "610c153a-a751-488a-91aa-36db71d568dc",
+    "part": 1,
+    "start_s": 750,
+    "end_s": 1200
+   },
+   {
+    "id": "6cc7873a-2f0d-4170-a7e5-d3073c4d4f6a",
+    "match_id": "7697554a-1bd2-4f2a-bebc-fa56647f6418",
+    "player_id": "b33720f9-bfe9-4b97-95eb-51b58406dad2",
+    "part": 1,
+    "start_s": 900,
+    "end_s": 1050
+   },
+   {
+    "id": "e4ca550f-8669-49df-8fd4-98df77fbca14",
+    "match_id": "7697554a-1bd2-4f2a-bebc-fa56647f6418",
+    "player_id": "0526012e-4a26-48b5-b348-37830782ef4c",
+    "part": 1,
+    "start_s": 1050,
+    "end_s": 1200
+   },
+   {
+    "id": "1b59e06a-9efb-4a2f-b925-c48df77f4afc",
+    "match_id": "7697554a-1bd2-4f2a-bebc-fa56647f6418",
+    "player_id": "0ceff148-dd7f-4645-a989-3e013e96244a",
+    "part": 2,
+    "start_s": 0,
+    "end_s": 150
+   },
+   {
+    "id": "9ad94881-9ae3-4342-95e2-d60baac4018a",
+    "match_id": "7697554a-1bd2-4f2a-bebc-fa56647f6418",
+    "player_id": "19ea74eb-096b-45be-985f-4ca53b986ea4",
+    "part": 2,
+    "start_s": 0,
+    "end_s": 1200
+   },
+   {
+    "id": "df9b43cd-d4d1-446d-a15d-3bd1a7f60787",
+    "match_id": "7697554a-1bd2-4f2a-bebc-fa56647f6418",
+    "player_id": "22d670dd-0708-4316-b95f-faac175c981c",
+    "part": 2,
+    "start_s": 0,
+    "end_s": 1200
+   },
+   {
+    "id": "cacec867-a096-4d74-afa0-c6dc4661d31d",
+    "match_id": "7697554a-1bd2-4f2a-bebc-fa56647f6418",
+    "player_id": "2490973d-1b39-41c9-b0fe-33d453ce1313",
+    "part": 2,
+    "start_s": 0,
+    "end_s": 1200
+   },
+   {
+    "id": "6b35f46b-ac2a-4f47-96d1-5e743eb7bcb9",
+    "match_id": "7697554a-1bd2-4f2a-bebc-fa56647f6418",
+    "player_id": "b33720f9-bfe9-4b97-95eb-51b58406dad2",
+    "part": 2,
+    "start_s": 0,
+    "end_s": 300
+   },
+   {
+    "id": "8da48a8b-79d0-41bf-a5d5-2224f927c367",
+    "match_id": "7697554a-1bd2-4f2a-bebc-fa56647f6418",
+    "player_id": "a892d1a1-5640-4179-9cee-52f7fa225f96",
+    "part": 2,
+    "start_s": 150,
+    "end_s": 750
+   },
+   {
+    "id": "28e0067f-f238-4156-92f0-b5cd48fd86ed",
+    "match_id": "7697554a-1bd2-4f2a-bebc-fa56647f6418",
+    "player_id": "0ceff148-dd7f-4645-a989-3e013e96244a",
+    "part": 2,
+    "start_s": 300,
+    "end_s": 450
+   },
+   {
+    "id": "dfa91975-fdd8-432c-9b17-a90b1d6a1bc6",
+    "match_id": "7697554a-1bd2-4f2a-bebc-fa56647f6418",
+    "player_id": "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c",
+    "part": 2,
+    "start_s": 450,
+    "end_s": 600
+   },
+   {
+    "id": "9c2608cc-3c1a-48dd-92fe-1e9c85b16fbd",
+    "match_id": "7697554a-1bd2-4f2a-bebc-fa56647f6418",
+    "player_id": "70e6d604-5848-4649-9ee1-c540c835f26d",
+    "part": 2,
+    "start_s": 600,
+    "end_s": 900
+   },
+   {
+    "id": "d536fd52-c36a-4eba-a49d-356d72cbb250",
+    "match_id": "7697554a-1bd2-4f2a-bebc-fa56647f6418",
+    "player_id": "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c",
+    "part": 2,
+    "start_s": 750,
+    "end_s": 1200
+   },
+   {
+    "id": "8fa412e0-5d5c-4505-bbce-aaf669109960",
+    "match_id": "7697554a-1bd2-4f2a-bebc-fa56647f6418",
+    "player_id": "0526012e-4a26-48b5-b348-37830782ef4c",
+    "part": 2,
+    "start_s": 900,
+    "end_s": 1050
+   },
+   {
+    "id": "1cf58226-2e2b-496f-bb18-a9e5d865ba0d",
+    "match_id": "7697554a-1bd2-4f2a-bebc-fa56647f6418",
+    "player_id": "b33720f9-bfe9-4b97-95eb-51b58406dad2",
+    "part": 2,
+    "start_s": 1050,
+    "end_s": 1200
+   }
+  ],
+  "GET /matches/7697554a-1bd2-4f2a-bebc-fa56647f6418/events": [
+   {
+    "id": "7b30b389-2550-4308-ae58-e9133dbf7b69",
+    "seq": 2,
+    "kind": "steal",
+    "part": 1,
+    "t": 16,
+    "player_id": "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "f368311c-25cf-40fc-a400-b34110e58031",
+    "seq": 3,
+    "kind": "steal",
+    "part": 1,
+    "t": 148,
+    "player_id": "70e6d604-5848-4649-9ee1-c540c835f26d",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "a2b985ce-41c5-4b6c-9c2d-e3395abd9d21",
+    "seq": 4,
+    "kind": "save",
+    "part": 1,
+    "t": 33,
+    "player_id": "df83ba68-43af-443c-a0ad-83d213e983dc",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "dc2811fe-65e0-4b52-99b5-a6ec9b7279b9",
+    "seq": 5,
+    "kind": "rival_goal",
+    "part": 1,
+    "t": 142,
+    "player_id": null,
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "14153417-022b-4c9d-b856-244281527ae2",
+    "seq": 7,
+    "kind": "steal",
+    "part": 1,
+    "t": 214,
+    "player_id": "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "905f43aa-7fd7-4c54-8f8c-0ad3b94f9b35",
+    "seq": 8,
+    "kind": "turnover",
+    "part": 1,
+    "t": 265,
+    "player_id": "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "19262230-93c1-42d7-ab8e-c7ca2b1c175d",
+    "seq": 9,
+    "kind": "save",
+    "part": 1,
+    "t": 230,
+    "player_id": "df83ba68-43af-443c-a0ad-83d213e983dc",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "d2563210-19b4-481d-aefd-6ed4d9394fb6",
+    "seq": 11,
+    "kind": "shot",
+    "part": 1,
+    "t": 409,
+    "player_id": "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "cba8b2c3-bebd-4c85-a122-4dd0f9ad5d18",
+    "seq": 12,
+    "kind": "key_action",
+    "part": 1,
+    "t": 426,
+    "player_id": "0ceff148-dd7f-4645-a989-3e013e96244a",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "15760865-82c1-4d34-a8e0-380a85191bcb",
+    "seq": 13,
+    "kind": "save",
+    "part": 1,
+    "t": 319,
+    "player_id": "df83ba68-43af-443c-a0ad-83d213e983dc",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "cce6b0bd-3b21-4f24-8b77-10ef355a0e95",
+    "seq": 15,
+    "kind": "turnover",
+    "part": 1,
+    "t": 565,
+    "player_id": "b33720f9-bfe9-4b97-95eb-51b58406dad2",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "da39de20-0864-4b90-83cb-24b49da11e1f",
+    "seq": 16,
+    "kind": "shot",
+    "part": 1,
+    "t": 508,
+    "player_id": "b33720f9-bfe9-4b97-95eb-51b58406dad2",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "ef88cf25-2254-4fb4-9c13-3d1ad8b28116",
+    "seq": 17,
+    "kind": "save",
+    "part": 1,
+    "t": 489,
+    "player_id": "df83ba68-43af-443c-a0ad-83d213e983dc",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "f329fe3d-890e-4ca9-8df4-d372ee411a39",
+    "seq": 19,
+    "kind": "foul",
+    "part": 1,
+    "t": 718,
+    "player_id": "19ea74eb-096b-45be-985f-4ca53b986ea4",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "41eb9a68-b273-4e80-a52c-1169da00a60f",
+    "seq": 20,
+    "kind": "key_action",
+    "part": 1,
+    "t": 611,
+    "player_id": "19ea74eb-096b-45be-985f-4ca53b986ea4",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "8ad3d8ce-33dd-43e1-9ab1-c25c41da7194",
+    "seq": 21,
+    "kind": "save",
+    "part": 1,
+    "t": 633,
+    "player_id": "df83ba68-43af-443c-a0ad-83d213e983dc",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "0ed272ff-a8d3-4cf2-ae90-56a31e35b2c3",
+    "seq": 23,
+    "kind": "shot",
+    "part": 1,
+    "t": 828,
+    "player_id": "610c153a-a751-488a-91aa-36db71d568dc",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "4cd30c0e-6af9-476e-9857-881af95ab6ca",
+    "seq": 24,
+    "kind": "foul",
+    "part": 1,
+    "t": 815,
+    "player_id": "2490973d-1b39-41c9-b0fe-33d453ce1313",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "f67d263a-6a75-4afb-afa4-d160ef02c2c5",
+    "seq": 25,
+    "kind": "save",
+    "part": 1,
+    "t": 779,
+    "player_id": "df83ba68-43af-443c-a0ad-83d213e983dc",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "75c2d7a2-9b8a-4d61-b112-2c70b80fc6f4",
+    "seq": 26,
+    "kind": "rival_goal",
+    "part": 1,
+    "t": 887,
+    "player_id": null,
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "3ab59a95-0e9b-4a98-b422-1e0fdefddaa6",
+    "seq": 28,
+    "kind": "steal",
+    "part": 1,
+    "t": 1035,
+    "player_id": "610c153a-a751-488a-91aa-36db71d568dc",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "1fb8ce19-cccc-4f6c-aa87-42c00b053f93",
+    "seq": 29,
+    "kind": "turnover",
+    "part": 1,
+    "t": 967,
+    "player_id": "610c153a-a751-488a-91aa-36db71d568dc",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "8f359a7e-8321-4d44-bf1c-940dceda375b",
+    "seq": 30,
+    "kind": "save",
+    "part": 1,
+    "t": 901,
+    "player_id": "df83ba68-43af-443c-a0ad-83d213e983dc",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "0596757f-178a-4eba-ad64-ff89f2082e83",
+    "seq": 32,
+    "kind": "steal",
+    "part": 1,
+    "t": 1168,
+    "player_id": "70e6d604-5848-4649-9ee1-c540c835f26d",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "a3d909cf-b383-436a-a411-c35ef25b32b9",
+    "seq": 33,
+    "kind": "steal",
+    "part": 1,
+    "t": 1113,
+    "player_id": "2490973d-1b39-41c9-b0fe-33d453ce1313",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "ebfb7644-64b1-420c-a415-ffb933f90a7f",
+    "seq": 34,
+    "kind": "save",
+    "part": 1,
+    "t": 1185,
+    "player_id": "df83ba68-43af-443c-a0ad-83d213e983dc",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "f34ffced-ef84-4ed5-ba0d-bc82c6b497fc",
+    "seq": 37,
+    "kind": "turnover",
+    "part": 2,
+    "t": 79,
+    "player_id": "0ceff148-dd7f-4645-a989-3e013e96244a",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "0936e350-8cf9-45f1-9473-907076c8f622",
+    "seq": 38,
+    "kind": "shot",
+    "part": 2,
+    "t": 50,
+    "player_id": "b33720f9-bfe9-4b97-95eb-51b58406dad2",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "b6073755-e10d-464e-a37a-43135afd26f4",
+    "seq": 39,
+    "kind": "save",
+    "part": 2,
+    "t": 108,
+    "player_id": "22d670dd-0708-4316-b95f-faac175c981c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "edba94dd-4ae3-410a-ab18-f67201ed331c",
+    "seq": 41,
+    "kind": "shot",
+    "part": 2,
+    "t": 259,
+    "player_id": "19ea74eb-096b-45be-985f-4ca53b986ea4",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "1cbdd3c6-6114-41e7-9356-e906cc40331e",
+    "seq": 42,
+    "kind": "shot",
+    "part": 2,
+    "t": 277,
+    "player_id": "a892d1a1-5640-4179-9cee-52f7fa225f96",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "c4273f09-66f9-4b78-b6a9-b0d39c225a88",
+    "seq": 43,
+    "kind": "save",
+    "part": 2,
+    "t": 237,
+    "player_id": "22d670dd-0708-4316-b95f-faac175c981c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "d2e8b1fb-15ee-47b0-b6c7-f08cfdaf1a95",
+    "seq": 45,
+    "kind": "foul",
+    "part": 2,
+    "t": 402,
+    "player_id": "2490973d-1b39-41c9-b0fe-33d453ce1313",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "9db746e2-45b6-49d5-b1a4-36f152b8641a",
+    "seq": 46,
+    "kind": "shot",
+    "part": 2,
+    "t": 375,
+    "player_id": "a892d1a1-5640-4179-9cee-52f7fa225f96",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "1589108a-e2f1-42ea-91a8-764df7d0b746",
+    "seq": 47,
+    "kind": "save",
+    "part": 2,
+    "t": 353,
+    "player_id": "22d670dd-0708-4316-b95f-faac175c981c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "bcccb6da-e014-446b-91a2-101a78c799d1",
+    "seq": 48,
+    "kind": "rival_goal",
+    "part": 2,
+    "t": 428,
+    "player_id": null,
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "ffef8f94-399a-422a-a96c-8dcc2c65bf1f",
+    "seq": 50,
+    "kind": "steal",
+    "part": 2,
+    "t": 500,
+    "player_id": "2490973d-1b39-41c9-b0fe-33d453ce1313",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "a447fb3a-f3a9-4aa2-9792-c01eedd6093a",
+    "seq": 51,
+    "kind": "turnover",
+    "part": 2,
+    "t": 507,
+    "player_id": "19ea74eb-096b-45be-985f-4ca53b986ea4",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "a0343456-a30e-4bc0-8b50-cf010018694c",
+    "seq": 52,
+    "kind": "save",
+    "part": 2,
+    "t": 526,
+    "player_id": "22d670dd-0708-4316-b95f-faac175c981c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "734fdfad-5dcd-42b2-9605-db1c93cecd6b",
+    "seq": 53,
+    "kind": "goal",
+    "part": 2,
+    "t": 550,
+    "player_id": "a892d1a1-5640-4179-9cee-52f7fa225f96",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "fbd9a6c1-8280-4d1e-aabe-00bbf3eb61b1",
+    "seq": 54,
+    "kind": "assist",
+    "part": 2,
+    "t": 550,
+    "player_id": "19ea74eb-096b-45be-985f-4ca53b986ea4",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "d2bec1de-2fb0-4967-a638-9556f486a24d",
+    "seq": 56,
+    "kind": "shot",
+    "part": 2,
+    "t": 658,
+    "player_id": "70e6d604-5848-4649-9ee1-c540c835f26d",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "da761471-8359-4137-bd31-a9fbf242078e",
+    "seq": 57,
+    "kind": "turnover",
+    "part": 2,
+    "t": 615,
+    "player_id": "2490973d-1b39-41c9-b0fe-33d453ce1313",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "ae92b8b6-febc-4c03-8b66-b80ee39a2aea",
+    "seq": 58,
+    "kind": "save",
+    "part": 2,
+    "t": 701,
+    "player_id": "22d670dd-0708-4316-b95f-faac175c981c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "dc0e93f0-a28c-46bc-b991-208f0d32d8ab",
+    "seq": 60,
+    "kind": "shot",
+    "part": 2,
+    "t": 787,
+    "player_id": "70e6d604-5848-4649-9ee1-c540c835f26d",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "4ff63291-a3eb-4c9a-88c9-68aefeaddf02",
+    "seq": 61,
+    "kind": "shot",
+    "part": 2,
+    "t": 766,
+    "player_id": "2490973d-1b39-41c9-b0fe-33d453ce1313",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "9208cc00-5d83-4b06-9b68-3db9fe12695d",
+    "seq": 62,
+    "kind": "save",
+    "part": 2,
+    "t": 851,
+    "player_id": "22d670dd-0708-4316-b95f-faac175c981c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "8e873f88-604a-4a7b-b691-ab09307aa642",
+    "seq": 64,
+    "kind": "steal",
+    "part": 2,
+    "t": 929,
+    "player_id": "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "2ffe559d-ad1c-43ff-8012-8365e625fca5",
+    "seq": 65,
+    "kind": "shot",
+    "part": 2,
+    "t": 985,
+    "player_id": "2490973d-1b39-41c9-b0fe-33d453ce1313",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "ee12a040-fa47-4bed-93a6-b20adcfb67bc",
+    "seq": 66,
+    "kind": "save",
+    "part": 2,
+    "t": 948,
+    "player_id": "22d670dd-0708-4316-b95f-faac175c981c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "1dadfda9-deb8-40f6-854a-e96e3f8469b2",
+    "seq": 68,
+    "kind": "steal",
+    "part": 2,
+    "t": 1147,
+    "player_id": "19ea74eb-096b-45be-985f-4ca53b986ea4",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "3410b6be-387a-4757-a083-8451db9c47c1",
+    "seq": 69,
+    "kind": "steal",
+    "part": 2,
+    "t": 1164,
+    "player_id": "2490973d-1b39-41c9-b0fe-33d453ce1313",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "b3281e0b-cc61-4c0d-b2b6-174264132436",
+    "seq": 70,
+    "kind": "save",
+    "part": 2,
+    "t": 1078,
+    "player_id": "22d670dd-0708-4316-b95f-faac175c981c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   }
+  ],
+  "GET /callup?week=2026-11-30&match_id=7697554a-1bd2-4f2a-bebc-fa56647f6418": {
+   "week": "2026-11-30",
+   "ranking": [
+    {
+     "player_id": "df83ba68-43af-443c-a0ad-83d213e983dc",
+     "name": "Álvaro Prieto",
+     "dorsal": 1,
+     "position": "goalkeeper",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "b33720f9-bfe9-4b97-95eb-51b58406dad2",
+     "name": "Iván Robles",
+     "dorsal": 4,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c",
+     "name": "Daniel Ortega",
+     "dorsal": 5,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7",
+     "name": "Pablo Navas",
+     "dorsal": 6,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "0ceff148-dd7f-4645-a989-3e013e96244a",
+     "name": "Javier Molina",
+     "dorsal": 7,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "a892d1a1-5640-4179-9cee-52f7fa225f96",
+     "name": "Rubén Castillo",
+     "dorsal": 8,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "610c153a-a751-488a-91aa-36db71d568dc",
+     "name": "Hugo Serrano",
+     "dorsal": 9,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "70e6d604-5848-4649-9ee1-c540c835f26d",
+     "name": "Marcos Vidal",
+     "dorsal": 10,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "0526012e-4a26-48b5-b348-37830782ef4c",
+     "name": "Adrián Cano",
+     "dorsal": 11,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "22d670dd-0708-4316-b95f-faac175c981c",
+     "name": "Sergio Lozano",
+     "dorsal": 13,
+     "position": "goalkeeper",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "2490973d-1b39-41c9-b0fe-33d453ce1313",
+     "name": "Óscar Méndez",
+     "dorsal": 14,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "19ea74eb-096b-45be-985f-4ca53b986ea4",
+     "name": "Raúl Fuentes",
+     "dorsal": 17,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    }
+   ],
+   "field": {
+    "guaranteed": [
+     "b33720f9-bfe9-4b97-95eb-51b58406dad2",
+     "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c",
+     "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7",
+     "0ceff148-dd7f-4645-a989-3e013e96244a",
+     "a892d1a1-5640-4179-9cee-52f7fa225f96",
+     "610c153a-a751-488a-91aa-36db71d568dc",
+     "70e6d604-5848-4649-9ee1-c540c835f26d",
+     "0526012e-4a26-48b5-b348-37830782ef4c",
+     "2490973d-1b39-41c9-b0fe-33d453ce1313",
+     "19ea74eb-096b-45be-985f-4ca53b986ea4"
+    ],
+    "tied": [],
+    "open_slots": 0
+   },
+   "goalkeepers": {
+    "guaranteed": [
+     "df83ba68-43af-443c-a0ad-83d213e983dc",
+     "22d670dd-0708-4316-b95f-faac175c981c"
+    ],
+    "tied": [],
+    "open_slots": 0
+   },
+   "starters": {
+    "guaranteed": [],
+    "tied": [
+     "b33720f9-bfe9-4b97-95eb-51b58406dad2",
+     "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c",
+     "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7",
+     "0ceff148-dd7f-4645-a989-3e013e96244a",
+     "a892d1a1-5640-4179-9cee-52f7fa225f96",
+     "610c153a-a751-488a-91aa-36db71d568dc",
+     "70e6d604-5848-4649-9ee1-c540c835f26d",
+     "0526012e-4a26-48b5-b348-37830782ef4c",
+     "2490973d-1b39-41c9-b0fe-33d453ce1313",
+     "19ea74eb-096b-45be-985f-4ca53b986ea4"
+    ],
+    "open_slots": 4
+   },
+   "breakdowns": {
+    "df83ba68-43af-443c-a0ad-83d213e983dc": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "b33720f9-bfe9-4b97-95eb-51b58406dad2": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "0ceff148-dd7f-4645-a989-3e013e96244a": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "a892d1a1-5640-4179-9cee-52f7fa225f96": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "610c153a-a751-488a-91aa-36db71d568dc": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "70e6d604-5848-4649-9ee1-c540c835f26d": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "0526012e-4a26-48b5-b348-37830782ef4c": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "22d670dd-0708-4316-b95f-faac175c981c": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "2490973d-1b39-41c9-b0fe-33d453ce1313": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "19ea74eb-096b-45be-985f-4ca53b986ea4": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    }
+   }
+  },
+  "GET /matches/eca9d390-0893-48dc-8256-9aba77a1029d/lineup-events": [
+   {
+    "id": "5fe6636d-ca79-4b73-827d-f4d785ffa6b6",
+    "seq": 1,
+    "payload": {
+     "part": 1,
+     "type": "part_started",
+     "starters": [
+      "df83ba68-43af-443c-a0ad-83d213e983dc",
+      "19ea74eb-096b-45be-985f-4ca53b986ea4",
+      "0ceff148-dd7f-4645-a989-3e013e96244a",
+      "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c",
+      "a892d1a1-5640-4179-9cee-52f7fa225f96"
+     ]
+    }
+   },
+   {
+    "id": "6384c300-c446-4c9d-854d-7f4d360c9610",
+    "seq": 5,
+    "payload": {
+     "t": 150,
+     "type": "substituted",
+     "player_in": "b33720f9-bfe9-4b97-95eb-51b58406dad2",
+     "player_out": "a892d1a1-5640-4179-9cee-52f7fa225f96"
+    }
+   },
+   {
+    "id": "5a311989-9c39-4164-ae52-d35da2a65c9c",
+    "seq": 9,
+    "payload": {
+     "t": 300,
+     "type": "substituted",
+     "player_in": "70e6d604-5848-4649-9ee1-c540c835f26d",
+     "player_out": "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c"
+    }
+   },
+   {
+    "id": "6e6708ce-f017-4d36-9650-865feceea18c",
+    "seq": 15,
+    "payload": {
+     "t": 450,
+     "type": "substituted",
+     "player_in": "610c153a-a751-488a-91aa-36db71d568dc",
+     "player_out": "70e6d604-5848-4649-9ee1-c540c835f26d"
+    }
+   },
+   {
+    "id": "cc205351-71f8-44a1-8fc0-d4bf3d43a0f4",
+    "seq": 19,
+    "payload": {
+     "t": 600,
+     "type": "substituted",
+     "player_in": "0526012e-4a26-48b5-b348-37830782ef4c",
+     "player_out": "19ea74eb-096b-45be-985f-4ca53b986ea4"
+    }
+   },
+   {
+    "id": "bf9cc5f9-736b-479e-aa41-5820154d6aa6",
+    "seq": 23,
+    "payload": {
+     "t": 750,
+     "type": "substituted",
+     "player_in": "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7",
+     "player_out": "610c153a-a751-488a-91aa-36db71d568dc"
+    }
+   },
+   {
+    "id": "2362148e-ace4-4263-b1b0-2bb981c7eb76",
+    "seq": 27,
+    "payload": {
+     "t": 900,
+     "type": "substituted",
+     "player_in": "70e6d604-5848-4649-9ee1-c540c835f26d",
+     "player_out": "b33720f9-bfe9-4b97-95eb-51b58406dad2"
+    }
+   },
+   {
+    "id": "119209eb-8951-44bc-87f8-742c3b01d720",
+    "seq": 37,
+    "payload": {
+     "t": 1050,
+     "type": "substituted",
+     "player_in": "19ea74eb-096b-45be-985f-4ca53b986ea4",
+     "player_out": "0ceff148-dd7f-4645-a989-3e013e96244a"
+    }
+   },
+   {
+    "id": "bfd3af37-e9aa-4466-b8d8-905ff3620905",
+    "seq": 42,
+    "payload": {
+     "t": 1200,
+     "type": "part_ended"
+    }
+   },
+   {
+    "id": "2fa5641a-087d-41bd-862f-2c0dd001f4af",
+    "seq": 43,
+    "payload": {
+     "part": 2,
+     "type": "part_started",
+     "starters": [
+      "22d670dd-0708-4316-b95f-faac175c981c",
+      "19ea74eb-096b-45be-985f-4ca53b986ea4",
+      "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c",
+      "610c153a-a751-488a-91aa-36db71d568dc",
+      "0ceff148-dd7f-4645-a989-3e013e96244a"
+     ]
+    }
+   },
+   {
+    "id": "9db09c87-b431-4f0c-9a95-d4e8218e4ce8",
+    "seq": 47,
+    "payload": {
+     "t": 150,
+     "type": "substituted",
+     "player_in": "a892d1a1-5640-4179-9cee-52f7fa225f96",
+     "player_out": "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c"
+    }
+   },
+   {
+    "id": "39025b89-8cc0-4be5-bc53-d1b079f8f2ba",
+    "seq": 51,
+    "payload": {
+     "t": 300,
+     "type": "substituted",
+     "player_in": "0526012e-4a26-48b5-b348-37830782ef4c",
+     "player_out": "0ceff148-dd7f-4645-a989-3e013e96244a"
+    }
+   },
+   {
+    "id": "e6b70702-3fa2-4b13-8b3b-fb0d60f72555",
+    "seq": 57,
+    "payload": {
+     "t": 450,
+     "type": "substituted",
+     "player_in": "70e6d604-5848-4649-9ee1-c540c835f26d",
+     "player_out": "19ea74eb-096b-45be-985f-4ca53b986ea4"
+    }
+   },
+   {
+    "id": "2f84fce6-4cee-4342-bb35-26a97ae721b4",
+    "seq": 61,
+    "payload": {
+     "t": 600,
+     "type": "substituted",
+     "player_in": "19ea74eb-096b-45be-985f-4ca53b986ea4",
+     "player_out": "610c153a-a751-488a-91aa-36db71d568dc"
+    }
+   },
+   {
+    "id": "5b7d55f9-69a9-4f76-b6d3-f45a8f3fafe9",
+    "seq": 66,
+    "payload": {
+     "t": 750,
+     "type": "substituted",
+     "player_in": "b33720f9-bfe9-4b97-95eb-51b58406dad2",
+     "player_out": "0526012e-4a26-48b5-b348-37830782ef4c"
+    }
+   },
+   {
+    "id": "12b22da8-937e-4661-bc4b-7482226ecd3f",
+    "seq": 71,
+    "payload": {
+     "t": 900,
+     "type": "substituted",
+     "player_in": "610c153a-a751-488a-91aa-36db71d568dc",
+     "player_out": "a892d1a1-5640-4179-9cee-52f7fa225f96"
+    }
+   },
+   {
+    "id": "3126d6ed-af9f-4227-81c1-80452f2d2688",
+    "seq": 75,
+    "payload": {
+     "t": 1050,
+     "type": "substituted",
+     "player_in": "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7",
+     "player_out": "70e6d604-5848-4649-9ee1-c540c835f26d"
+    }
+   },
+   {
+    "id": "2e48ee6d-0af3-4852-8740-338a901784db",
+    "seq": 79,
+    "payload": {
+     "t": 1200,
+     "type": "part_ended"
+    }
+   }
+  ],
+  "GET /matches/eca9d390-0893-48dc-8256-9aba77a1029d/stints": [
+   {
+    "id": "ce3ec3f2-8793-4f04-b8e8-850d48d0a7fc",
+    "match_id": "eca9d390-0893-48dc-8256-9aba77a1029d",
+    "player_id": "0ceff148-dd7f-4645-a989-3e013e96244a",
+    "part": 1,
+    "start_s": 0,
+    "end_s": 1050
+   },
+   {
+    "id": "69153a74-5229-4aa9-a8f0-a4f0ce99d4c3",
+    "match_id": "eca9d390-0893-48dc-8256-9aba77a1029d",
+    "player_id": "19ea74eb-096b-45be-985f-4ca53b986ea4",
+    "part": 1,
+    "start_s": 0,
+    "end_s": 600
+   },
+   {
+    "id": "28352c56-daac-4de3-8843-cd73c90e96ab",
+    "match_id": "eca9d390-0893-48dc-8256-9aba77a1029d",
+    "player_id": "a892d1a1-5640-4179-9cee-52f7fa225f96",
+    "part": 1,
+    "start_s": 0,
+    "end_s": 150
+   },
+   {
+    "id": "53e960d0-30ad-4101-a9c1-71bda4bcb9b4",
+    "match_id": "eca9d390-0893-48dc-8256-9aba77a1029d",
+    "player_id": "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c",
+    "part": 1,
+    "start_s": 0,
+    "end_s": 300
+   },
+   {
+    "id": "3e58c816-aa6b-4eb5-aaea-b0a1174a30ec",
+    "match_id": "eca9d390-0893-48dc-8256-9aba77a1029d",
+    "player_id": "df83ba68-43af-443c-a0ad-83d213e983dc",
+    "part": 1,
+    "start_s": 0,
+    "end_s": 1200
+   },
+   {
+    "id": "7b17a2a4-cf7f-494b-a950-d0a692fcd791",
+    "match_id": "eca9d390-0893-48dc-8256-9aba77a1029d",
+    "player_id": "b33720f9-bfe9-4b97-95eb-51b58406dad2",
+    "part": 1,
+    "start_s": 150,
+    "end_s": 900
+   },
+   {
+    "id": "611b8864-47e5-422b-8d70-14a578f0b7d2",
+    "match_id": "eca9d390-0893-48dc-8256-9aba77a1029d",
+    "player_id": "70e6d604-5848-4649-9ee1-c540c835f26d",
+    "part": 1,
+    "start_s": 300,
+    "end_s": 450
+   },
+   {
+    "id": "e58b0265-2ac4-4004-9b8c-82890f4bf117",
+    "match_id": "eca9d390-0893-48dc-8256-9aba77a1029d",
+    "player_id": "610c153a-a751-488a-91aa-36db71d568dc",
+    "part": 1,
+    "start_s": 450,
+    "end_s": 750
+   },
+   {
+    "id": "6092a45a-3549-4867-aabf-2f6112cc0083",
+    "match_id": "eca9d390-0893-48dc-8256-9aba77a1029d",
+    "player_id": "0526012e-4a26-48b5-b348-37830782ef4c",
+    "part": 1,
+    "start_s": 600,
+    "end_s": 1200
+   },
+   {
+    "id": "bdde424a-72f9-4456-a44b-085480c68177",
+    "match_id": "eca9d390-0893-48dc-8256-9aba77a1029d",
+    "player_id": "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7",
+    "part": 1,
+    "start_s": 750,
+    "end_s": 1200
+   },
+   {
+    "id": "371d85af-9fcb-457e-b126-6d64e7dc32f6",
+    "match_id": "eca9d390-0893-48dc-8256-9aba77a1029d",
+    "player_id": "70e6d604-5848-4649-9ee1-c540c835f26d",
+    "part": 1,
+    "start_s": 900,
+    "end_s": 1200
+   },
+   {
+    "id": "8acf0cc4-05ed-4502-bc62-3ad20eb20067",
+    "match_id": "eca9d390-0893-48dc-8256-9aba77a1029d",
+    "player_id": "19ea74eb-096b-45be-985f-4ca53b986ea4",
+    "part": 1,
+    "start_s": 1050,
+    "end_s": 1200
+   },
+   {
+    "id": "9638cf4b-0d60-4873-9a2b-190f1af520b1",
+    "match_id": "eca9d390-0893-48dc-8256-9aba77a1029d",
+    "player_id": "0ceff148-dd7f-4645-a989-3e013e96244a",
+    "part": 2,
+    "start_s": 0,
+    "end_s": 300
+   },
+   {
+    "id": "49788ae5-79a6-4be6-81e8-dd8f89fa36cb",
+    "match_id": "eca9d390-0893-48dc-8256-9aba77a1029d",
+    "player_id": "19ea74eb-096b-45be-985f-4ca53b986ea4",
+    "part": 2,
+    "start_s": 0,
+    "end_s": 450
+   },
+   {
+    "id": "087ff8c5-dbf5-4949-a1fc-8434fe37df47",
+    "match_id": "eca9d390-0893-48dc-8256-9aba77a1029d",
+    "player_id": "22d670dd-0708-4316-b95f-faac175c981c",
+    "part": 2,
+    "start_s": 0,
+    "end_s": 1200
+   },
+   {
+    "id": "8e13b42b-28e1-4ab2-a3f5-525bb90e02e1",
+    "match_id": "eca9d390-0893-48dc-8256-9aba77a1029d",
+    "player_id": "610c153a-a751-488a-91aa-36db71d568dc",
+    "part": 2,
+    "start_s": 0,
+    "end_s": 600
+   },
+   {
+    "id": "ef71bcf4-4687-47dd-9df0-e753a17a33eb",
+    "match_id": "eca9d390-0893-48dc-8256-9aba77a1029d",
+    "player_id": "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c",
+    "part": 2,
+    "start_s": 0,
+    "end_s": 150
+   },
+   {
+    "id": "1fb91092-fbf2-4ccb-9624-8fc2448a46a0",
+    "match_id": "eca9d390-0893-48dc-8256-9aba77a1029d",
+    "player_id": "a892d1a1-5640-4179-9cee-52f7fa225f96",
+    "part": 2,
+    "start_s": 150,
+    "end_s": 900
+   },
+   {
+    "id": "56954851-5885-4249-b798-66b62d9aafa6",
+    "match_id": "eca9d390-0893-48dc-8256-9aba77a1029d",
+    "player_id": "0526012e-4a26-48b5-b348-37830782ef4c",
+    "part": 2,
+    "start_s": 300,
+    "end_s": 750
+   },
+   {
+    "id": "7bddf744-3277-4d77-a7c3-91c10f8b392a",
+    "match_id": "eca9d390-0893-48dc-8256-9aba77a1029d",
+    "player_id": "70e6d604-5848-4649-9ee1-c540c835f26d",
+    "part": 2,
+    "start_s": 450,
+    "end_s": 1050
+   },
+   {
+    "id": "129c6451-8c09-4c29-b0fe-f51cf6f35890",
+    "match_id": "eca9d390-0893-48dc-8256-9aba77a1029d",
+    "player_id": "19ea74eb-096b-45be-985f-4ca53b986ea4",
+    "part": 2,
+    "start_s": 600,
+    "end_s": 1200
+   },
+   {
+    "id": "257e3462-2ea5-4a0e-92fb-e3be42b82832",
+    "match_id": "eca9d390-0893-48dc-8256-9aba77a1029d",
+    "player_id": "b33720f9-bfe9-4b97-95eb-51b58406dad2",
+    "part": 2,
+    "start_s": 750,
+    "end_s": 1200
+   },
+   {
+    "id": "168f4e1e-5a55-4abc-9e04-911d7ee628f2",
+    "match_id": "eca9d390-0893-48dc-8256-9aba77a1029d",
+    "player_id": "610c153a-a751-488a-91aa-36db71d568dc",
+    "part": 2,
+    "start_s": 900,
+    "end_s": 1200
+   },
+   {
+    "id": "eb62d3fb-414c-457d-8acd-d167aa4302bb",
+    "match_id": "eca9d390-0893-48dc-8256-9aba77a1029d",
+    "player_id": "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7",
+    "part": 2,
+    "start_s": 1050,
+    "end_s": 1200
+   }
+  ],
+  "GET /matches/eca9d390-0893-48dc-8256-9aba77a1029d/events": [
+   {
+    "id": "b429a16c-d61b-4e9e-ae1c-d823b2b16c39",
+    "seq": 2,
+    "kind": "shot",
+    "part": 1,
+    "t": 85,
+    "player_id": "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "d7dd6292-b0c6-4517-8ae6-1427aac57083",
+    "seq": 3,
+    "kind": "foul",
+    "part": 1,
+    "t": 78,
+    "player_id": "0ceff148-dd7f-4645-a989-3e013e96244a",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "743d9f2b-8364-435a-af0e-53b57a34753c",
+    "seq": 4,
+    "kind": "save",
+    "part": 1,
+    "t": 4,
+    "player_id": "df83ba68-43af-443c-a0ad-83d213e983dc",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "24a6f0f3-f42b-4d4d-b4b0-711c1d4c512a",
+    "seq": 6,
+    "kind": "turnover",
+    "part": 1,
+    "t": 219,
+    "player_id": "19ea74eb-096b-45be-985f-4ca53b986ea4",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "41e50d3c-5ab9-4e29-a0d5-887332730fb9",
+    "seq": 7,
+    "kind": "foul",
+    "part": 1,
+    "t": 206,
+    "player_id": "b33720f9-bfe9-4b97-95eb-51b58406dad2",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "5859064f-ec65-4ae8-8d63-0742f3a5748c",
+    "seq": 8,
+    "kind": "save",
+    "part": 1,
+    "t": 225,
+    "player_id": "df83ba68-43af-443c-a0ad-83d213e983dc",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "a4748524-2209-412c-b627-61b01b4820f2",
+    "seq": 10,
+    "kind": "turnover",
+    "part": 1,
+    "t": 420,
+    "player_id": "19ea74eb-096b-45be-985f-4ca53b986ea4",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "065ae1b5-c0f0-4812-9925-cb7c31238cbc",
+    "seq": 11,
+    "kind": "key_action",
+    "part": 1,
+    "t": 352,
+    "player_id": "70e6d604-5848-4649-9ee1-c540c835f26d",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "e18bbf4c-2c3f-4819-902e-a50f71e49123",
+    "seq": 12,
+    "kind": "save",
+    "part": 1,
+    "t": 322,
+    "player_id": "df83ba68-43af-443c-a0ad-83d213e983dc",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "819b0db8-1d1f-4240-8854-ffca92e0ba6f",
+    "seq": 13,
+    "kind": "goal",
+    "part": 1,
+    "t": 364,
+    "player_id": "b33720f9-bfe9-4b97-95eb-51b58406dad2",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "e1b327b9-e10e-411d-880a-df730823e993",
+    "seq": 14,
+    "kind": "assist",
+    "part": 1,
+    "t": 364,
+    "player_id": "19ea74eb-096b-45be-985f-4ca53b986ea4",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "33c702a2-df32-4555-a980-15b1e8d472cb",
+    "seq": 16,
+    "kind": "shot",
+    "part": 1,
+    "t": 580,
+    "player_id": "b33720f9-bfe9-4b97-95eb-51b58406dad2",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "0e97818b-6be2-4057-9b71-218735c5dcd8",
+    "seq": 17,
+    "kind": "steal",
+    "part": 1,
+    "t": 550,
+    "player_id": "0ceff148-dd7f-4645-a989-3e013e96244a",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "d3cdbb0c-1503-4044-9415-ef890669c53d",
+    "seq": 18,
+    "kind": "save",
+    "part": 1,
+    "t": 504,
+    "player_id": "df83ba68-43af-443c-a0ad-83d213e983dc",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "dfb74ddf-c2cc-43f8-b273-93c989a34d8a",
+    "seq": 20,
+    "kind": "shot",
+    "part": 1,
+    "t": 637,
+    "player_id": "610c153a-a751-488a-91aa-36db71d568dc",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "aca47fe2-a7c6-4eae-8d68-5b5045936d48",
+    "seq": 21,
+    "kind": "steal",
+    "part": 1,
+    "t": 634,
+    "player_id": "610c153a-a751-488a-91aa-36db71d568dc",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "da490188-de80-4156-9701-f34f289c8dbf",
+    "seq": 22,
+    "kind": "save",
+    "part": 1,
+    "t": 629,
+    "player_id": "df83ba68-43af-443c-a0ad-83d213e983dc",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "d2c3580a-43a5-4194-be63-4d154ca47bc2",
+    "seq": 24,
+    "kind": "turnover",
+    "part": 1,
+    "t": 875,
+    "player_id": "b33720f9-bfe9-4b97-95eb-51b58406dad2",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "fa9bbfe9-3738-4344-90e9-e8e911614a85",
+    "seq": 25,
+    "kind": "shot",
+    "part": 1,
+    "t": 791,
+    "player_id": "0526012e-4a26-48b5-b348-37830782ef4c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "6d66949f-91cd-478c-b66e-f8dcd9066f04",
+    "seq": 26,
+    "kind": "save",
+    "part": 1,
+    "t": 876,
+    "player_id": "df83ba68-43af-443c-a0ad-83d213e983dc",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "e1756095-7323-4546-a83d-1f16ac35144c",
+    "seq": 28,
+    "kind": "steal",
+    "part": 1,
+    "t": 937,
+    "player_id": "70e6d604-5848-4649-9ee1-c540c835f26d",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "3c1a954f-4456-450a-a6d0-df163d3f4b16",
+    "seq": 29,
+    "kind": "steal",
+    "part": 1,
+    "t": 997,
+    "player_id": "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "d3dcb733-412e-4282-a42c-089150508766",
+    "seq": 30,
+    "kind": "save",
+    "part": 1,
+    "t": 931,
+    "player_id": "df83ba68-43af-443c-a0ad-83d213e983dc",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "919d6cc8-1b38-4ee3-9458-fe64067f598b",
+    "seq": 31,
+    "kind": "goal",
+    "part": 1,
+    "t": 900,
+    "player_id": "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "8b13610b-c92a-49d6-9a2d-7c62ce0e7b1f",
+    "seq": 32,
+    "kind": "assist",
+    "part": 1,
+    "t": 900,
+    "player_id": "0526012e-4a26-48b5-b348-37830782ef4c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "e2d7d087-6fb3-4b19-b009-cbd9962eef01",
+    "seq": 33,
+    "kind": "goal",
+    "part": 1,
+    "t": 1005,
+    "player_id": "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "84f39506-ebc8-4c9c-a4b0-6613f62fe819",
+    "seq": 34,
+    "kind": "assist",
+    "part": 1,
+    "t": 1005,
+    "player_id": "0ceff148-dd7f-4645-a989-3e013e96244a",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "3e4490eb-ee80-4c7f-959e-db54fd1710b8",
+    "seq": 35,
+    "kind": "goal",
+    "part": 1,
+    "t": 1021,
+    "player_id": "70e6d604-5848-4649-9ee1-c540c835f26d",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "9eaf1479-915b-436b-9a2b-c68cb08c4f8f",
+    "seq": 36,
+    "kind": "assist",
+    "part": 1,
+    "t": 1021,
+    "player_id": "0526012e-4a26-48b5-b348-37830782ef4c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "d8b4b405-b373-438e-b821-94dadf382f1a",
+    "seq": 38,
+    "kind": "shot",
+    "part": 1,
+    "t": 1125,
+    "player_id": "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "c612211e-464a-4b5f-bee8-e9fe81538400",
+    "seq": 39,
+    "kind": "steal",
+    "part": 1,
+    "t": 1067,
+    "player_id": "70e6d604-5848-4649-9ee1-c540c835f26d",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "ef487116-02af-403b-8b6d-f0b6b6ef0d00",
+    "seq": 40,
+    "kind": "save",
+    "part": 1,
+    "t": 1150,
+    "player_id": "df83ba68-43af-443c-a0ad-83d213e983dc",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "531f0ae7-111c-4af5-9596-419aa313580e",
+    "seq": 41,
+    "kind": "rival_goal",
+    "part": 1,
+    "t": 1147,
+    "player_id": null,
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "33cce736-5487-42f8-8b00-c16f61784341",
+    "seq": 44,
+    "kind": "steal",
+    "part": 2,
+    "t": 13,
+    "player_id": "610c153a-a751-488a-91aa-36db71d568dc",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "6bcb86a0-90b0-4128-93b5-fe724601dfc5",
+    "seq": 45,
+    "kind": "shot",
+    "part": 2,
+    "t": 14,
+    "player_id": "610c153a-a751-488a-91aa-36db71d568dc",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "5f66360a-114b-4445-a211-7cdad573cab4",
+    "seq": 46,
+    "kind": "save",
+    "part": 2,
+    "t": 39,
+    "player_id": "22d670dd-0708-4316-b95f-faac175c981c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "43acc24c-97d5-46dc-a278-9e4b0d6b7303",
+    "seq": 48,
+    "kind": "turnover",
+    "part": 2,
+    "t": 281,
+    "player_id": "610c153a-a751-488a-91aa-36db71d568dc",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "0f0080ca-6ce9-443c-a8c4-290ac07b9da5",
+    "seq": 49,
+    "kind": "shot",
+    "part": 2,
+    "t": 246,
+    "player_id": "0ceff148-dd7f-4645-a989-3e013e96244a",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "f9f8c903-9c15-46de-a819-215af5ce38d4",
+    "seq": 50,
+    "kind": "save",
+    "part": 2,
+    "t": 158,
+    "player_id": "22d670dd-0708-4316-b95f-faac175c981c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "6083b545-6b8d-4d65-ab72-4bf1a9ee0f32",
+    "seq": 52,
+    "kind": "key_action",
+    "part": 2,
+    "t": 353,
+    "player_id": "19ea74eb-096b-45be-985f-4ca53b986ea4",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "26deb89b-a12c-4e62-8b2d-441aed9f1eb1",
+    "seq": 53,
+    "kind": "shot",
+    "part": 2,
+    "t": 406,
+    "player_id": "0526012e-4a26-48b5-b348-37830782ef4c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "9320f2bc-bbaf-4a55-9bea-638f273b2275",
+    "seq": 54,
+    "kind": "save",
+    "part": 2,
+    "t": 336,
+    "player_id": "22d670dd-0708-4316-b95f-faac175c981c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "ad8e1d52-eb78-4e4a-8d1e-a3e8b63cef2c",
+    "seq": 55,
+    "kind": "goal",
+    "part": 2,
+    "t": 426,
+    "player_id": "610c153a-a751-488a-91aa-36db71d568dc",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "a7fdd7bc-d99f-42af-8d66-6f6fe3f23e44",
+    "seq": 56,
+    "kind": "assist",
+    "part": 2,
+    "t": 426,
+    "player_id": "a892d1a1-5640-4179-9cee-52f7fa225f96",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "59f9ef73-62e0-4172-b01a-ee4ac267b4db",
+    "seq": 58,
+    "kind": "shot",
+    "part": 2,
+    "t": 494,
+    "player_id": "0526012e-4a26-48b5-b348-37830782ef4c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "b8c29e68-06fd-45ae-8720-49128d766c9c",
+    "seq": 59,
+    "kind": "turnover",
+    "part": 2,
+    "t": 538,
+    "player_id": "610c153a-a751-488a-91aa-36db71d568dc",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "186a2d42-9db3-4118-b3e4-54ae4b69123e",
+    "seq": 60,
+    "kind": "save",
+    "part": 2,
+    "t": 527,
+    "player_id": "22d670dd-0708-4316-b95f-faac175c981c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "26e82d06-528f-4ff0-a7b8-8244d00b7ac2",
+    "seq": 62,
+    "kind": "foul",
+    "part": 2,
+    "t": 667,
+    "player_id": "0526012e-4a26-48b5-b348-37830782ef4c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "2cbe2bac-5158-4496-9568-de5c8f63f463",
+    "seq": 63,
+    "kind": "foul",
+    "part": 2,
+    "t": 662,
+    "player_id": "19ea74eb-096b-45be-985f-4ca53b986ea4",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "1245454c-e037-431a-af14-6cf47eaed1a3",
+    "seq": 64,
+    "kind": "save",
+    "part": 2,
+    "t": 724,
+    "player_id": "22d670dd-0708-4316-b95f-faac175c981c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "b9aac039-ef39-4fbf-9400-cf8d33e82d8d",
+    "seq": 65,
+    "kind": "rival_goal",
+    "part": 2,
+    "t": 745,
+    "player_id": null,
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "68eb70c5-ade4-4f5f-8818-15288dfa1ec2",
+    "seq": 67,
+    "kind": "shot",
+    "part": 2,
+    "t": 792,
+    "player_id": "70e6d604-5848-4649-9ee1-c540c835f26d",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "a2cf3071-56f3-47c6-8a15-d4fe604e4474",
+    "seq": 68,
+    "kind": "shot",
+    "part": 2,
+    "t": 879,
+    "player_id": "b33720f9-bfe9-4b97-95eb-51b58406dad2",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "1c1173f0-ba15-41f7-bee4-40b2da36ffe9",
+    "seq": 69,
+    "kind": "save",
+    "part": 2,
+    "t": 891,
+    "player_id": "22d670dd-0708-4316-b95f-faac175c981c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "dd3822e4-2bbb-4aa3-89ff-8b74797454bc",
+    "seq": 70,
+    "kind": "rival_goal",
+    "part": 2,
+    "t": 883,
+    "player_id": null,
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "fe7845b0-f755-4aa6-8dcf-3058a7df68ad",
+    "seq": 72,
+    "kind": "steal",
+    "part": 2,
+    "t": 1016,
+    "player_id": "b33720f9-bfe9-4b97-95eb-51b58406dad2",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "54303c41-9c84-471f-8d7a-58ab479a30ef",
+    "seq": 73,
+    "kind": "shot",
+    "part": 2,
+    "t": 1041,
+    "player_id": "610c153a-a751-488a-91aa-36db71d568dc",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "cc341737-a49b-41da-8a94-bbdec8dd6b5c",
+    "seq": 74,
+    "kind": "save",
+    "part": 2,
+    "t": 963,
+    "player_id": "22d670dd-0708-4316-b95f-faac175c981c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "654c42ad-6942-448c-b180-caab3c21b309",
+    "seq": 76,
+    "kind": "steal",
+    "part": 2,
+    "t": 1193,
+    "player_id": "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "eacb3978-e2fc-4f0e-8a7b-c62ffee7b0ba",
+    "seq": 77,
+    "kind": "steal",
+    "part": 2,
+    "t": 1112,
+    "player_id": "19ea74eb-096b-45be-985f-4ca53b986ea4",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "a04b9288-b76f-4bbd-9827-d596a0b9816b",
+    "seq": 78,
+    "kind": "save",
+    "part": 2,
+    "t": 1117,
+    "player_id": "22d670dd-0708-4316-b95f-faac175c981c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   }
+  ],
+  "GET /callup?week=2026-11-16&match_id=eca9d390-0893-48dc-8256-9aba77a1029d": {
+   "week": "2026-11-16",
+   "ranking": [
+    {
+     "player_id": "df83ba68-43af-443c-a0ad-83d213e983dc",
+     "name": "Álvaro Prieto",
+     "dorsal": 1,
+     "position": "goalkeeper",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "b33720f9-bfe9-4b97-95eb-51b58406dad2",
+     "name": "Iván Robles",
+     "dorsal": 4,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c",
+     "name": "Daniel Ortega",
+     "dorsal": 5,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7",
+     "name": "Pablo Navas",
+     "dorsal": 6,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "0ceff148-dd7f-4645-a989-3e013e96244a",
+     "name": "Javier Molina",
+     "dorsal": 7,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "a892d1a1-5640-4179-9cee-52f7fa225f96",
+     "name": "Rubén Castillo",
+     "dorsal": 8,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "610c153a-a751-488a-91aa-36db71d568dc",
+     "name": "Hugo Serrano",
+     "dorsal": 9,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "70e6d604-5848-4649-9ee1-c540c835f26d",
+     "name": "Marcos Vidal",
+     "dorsal": 10,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "0526012e-4a26-48b5-b348-37830782ef4c",
+     "name": "Adrián Cano",
+     "dorsal": 11,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "22d670dd-0708-4316-b95f-faac175c981c",
+     "name": "Sergio Lozano",
+     "dorsal": 13,
+     "position": "goalkeeper",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "2490973d-1b39-41c9-b0fe-33d453ce1313",
+     "name": "Óscar Méndez",
+     "dorsal": 14,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "19ea74eb-096b-45be-985f-4ca53b986ea4",
+     "name": "Raúl Fuentes",
+     "dorsal": 17,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    }
+   ],
+   "field": {
+    "guaranteed": [
+     "b33720f9-bfe9-4b97-95eb-51b58406dad2",
+     "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c",
+     "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7",
+     "0ceff148-dd7f-4645-a989-3e013e96244a",
+     "a892d1a1-5640-4179-9cee-52f7fa225f96",
+     "610c153a-a751-488a-91aa-36db71d568dc",
+     "70e6d604-5848-4649-9ee1-c540c835f26d",
+     "0526012e-4a26-48b5-b348-37830782ef4c",
+     "2490973d-1b39-41c9-b0fe-33d453ce1313",
+     "19ea74eb-096b-45be-985f-4ca53b986ea4"
+    ],
+    "tied": [],
+    "open_slots": 0
+   },
+   "goalkeepers": {
+    "guaranteed": [
+     "df83ba68-43af-443c-a0ad-83d213e983dc",
+     "22d670dd-0708-4316-b95f-faac175c981c"
+    ],
+    "tied": [],
+    "open_slots": 0
+   },
+   "starters": {
+    "guaranteed": [],
+    "tied": [
+     "b33720f9-bfe9-4b97-95eb-51b58406dad2",
+     "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c",
+     "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7",
+     "0ceff148-dd7f-4645-a989-3e013e96244a",
+     "a892d1a1-5640-4179-9cee-52f7fa225f96",
+     "610c153a-a751-488a-91aa-36db71d568dc",
+     "70e6d604-5848-4649-9ee1-c540c835f26d",
+     "0526012e-4a26-48b5-b348-37830782ef4c",
+     "2490973d-1b39-41c9-b0fe-33d453ce1313",
+     "19ea74eb-096b-45be-985f-4ca53b986ea4"
+    ],
+    "open_slots": 4
+   },
+   "breakdowns": {
+    "df83ba68-43af-443c-a0ad-83d213e983dc": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "b33720f9-bfe9-4b97-95eb-51b58406dad2": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "0ceff148-dd7f-4645-a989-3e013e96244a": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "a892d1a1-5640-4179-9cee-52f7fa225f96": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "610c153a-a751-488a-91aa-36db71d568dc": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "70e6d604-5848-4649-9ee1-c540c835f26d": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "0526012e-4a26-48b5-b348-37830782ef4c": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "22d670dd-0708-4316-b95f-faac175c981c": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "2490973d-1b39-41c9-b0fe-33d453ce1313": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "19ea74eb-096b-45be-985f-4ca53b986ea4": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    }
+   }
+  },
+  "GET /matches/893a457b-0f62-464e-a1ba-47ad610f90e3/events": [
+   {
+    "id": "897c91df-32c5-408f-b3c8-c94e1d2e65f1",
+    "seq": 2,
+    "kind": "shot",
+    "part": 1,
+    "t": 47,
+    "player_id": "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "093c9caa-1f64-4bd9-8523-c0ed5c5d8895",
+    "seq": 3,
+    "kind": "steal",
+    "part": 1,
+    "t": 79,
+    "player_id": "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "5831481d-385a-40e2-ae62-89f863fb7ee7",
+    "seq": 4,
+    "kind": "save",
+    "part": 1,
+    "t": 75,
+    "player_id": "df83ba68-43af-443c-a0ad-83d213e983dc",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "24e64242-a1c4-4e72-be4d-53910a919795",
+    "seq": 6,
+    "kind": "foul",
+    "part": 1,
+    "t": 196,
+    "player_id": "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "f10c4687-383a-4454-971e-3a6f3cb5f2e3",
+    "seq": 7,
+    "kind": "steal",
+    "part": 1,
+    "t": 155,
+    "player_id": "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "c2c710dd-7c6d-489f-9d16-74a51accb684",
+    "seq": 8,
+    "kind": "save",
+    "part": 1,
+    "t": 160,
+    "player_id": "df83ba68-43af-443c-a0ad-83d213e983dc",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "6f0ad43c-02e8-4dd1-a2b8-eace531a0b70",
+    "seq": 10,
+    "kind": "foul",
+    "part": 1,
+    "t": 430,
+    "player_id": "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "764dc3af-8ba4-4a69-954b-9128ca46a8e7",
+    "seq": 11,
+    "kind": "key_action",
+    "part": 1,
+    "t": 422,
+    "player_id": "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "e2bcf15c-71b8-4366-8683-ac9434c98dae",
+    "seq": 12,
+    "kind": "save",
+    "part": 1,
+    "t": 415,
+    "player_id": "df83ba68-43af-443c-a0ad-83d213e983dc",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "1e7e1cd6-bfbb-4961-a5dc-870ec1d564a3",
+    "seq": 14,
+    "kind": "foul",
+    "part": 1,
+    "t": 561,
+    "player_id": "2490973d-1b39-41c9-b0fe-33d453ce1313",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "f1e0cc36-6431-4a95-b38a-682d55f29557",
+    "seq": 15,
+    "kind": "key_action",
+    "part": 1,
+    "t": 551,
+    "player_id": "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "f623fa29-978a-4582-be08-532db4cc13e8",
+    "seq": 16,
+    "kind": "save",
+    "part": 1,
+    "t": 506,
+    "player_id": "df83ba68-43af-443c-a0ad-83d213e983dc",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "5424d773-8981-4049-a40e-d6d886bd8d74",
+    "seq": 17,
+    "kind": "goal",
+    "part": 1,
+    "t": 589,
+    "player_id": "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "b7431a6e-0c48-4314-91f5-f902c3a918ad",
+    "seq": 18,
+    "kind": "assist",
+    "part": 1,
+    "t": 589,
+    "player_id": "2490973d-1b39-41c9-b0fe-33d453ce1313",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "b7c27d00-f317-44ad-862d-a952afc34c7b",
+    "seq": 20,
+    "kind": "foul",
+    "part": 1,
+    "t": 636,
+    "player_id": "2490973d-1b39-41c9-b0fe-33d453ce1313",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "eb4af210-151b-451c-ad1e-f5b40d274ce6",
+    "seq": 21,
+    "kind": "steal",
+    "part": 1,
+    "t": 614,
+    "player_id": "0526012e-4a26-48b5-b348-37830782ef4c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "5e9c8fef-0c8b-40d8-bba2-b3abb7556309",
+    "seq": 22,
+    "kind": "save",
+    "part": 1,
+    "t": 604,
+    "player_id": "df83ba68-43af-443c-a0ad-83d213e983dc",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "21a375a5-980c-43d2-889a-dcedb326072b",
+    "seq": 24,
+    "kind": "foul",
+    "part": 1,
+    "t": 816,
+    "player_id": "2490973d-1b39-41c9-b0fe-33d453ce1313",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "4f5885b2-f4f1-4d36-88be-962cb7a61b53",
+    "seq": 25,
+    "kind": "shot",
+    "part": 1,
+    "t": 765,
+    "player_id": "70e6d604-5848-4649-9ee1-c540c835f26d",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "82e7b952-a317-4fef-99ee-8ebd51de15b4",
+    "seq": 26,
+    "kind": "save",
+    "part": 1,
+    "t": 848,
+    "player_id": "df83ba68-43af-443c-a0ad-83d213e983dc",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "35af78a2-26eb-4d78-8d4b-52690235a058",
+    "seq": 28,
+    "kind": "shot",
+    "part": 1,
+    "t": 976,
+    "player_id": "70e6d604-5848-4649-9ee1-c540c835f26d",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "db934f3c-27e7-41c7-a602-c2593e3e4bb2",
+    "seq": 29,
+    "kind": "turnover",
+    "part": 1,
+    "t": 948,
+    "player_id": "0526012e-4a26-48b5-b348-37830782ef4c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "a2523f24-e329-4a31-9cf5-661c85d840ed",
+    "seq": 30,
+    "kind": "save",
+    "part": 1,
+    "t": 969,
+    "player_id": "df83ba68-43af-443c-a0ad-83d213e983dc",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "f310dc03-1c04-4735-bded-efe15b4b9d2b",
+    "seq": 32,
+    "kind": "steal",
+    "part": 1,
+    "t": 1144,
+    "player_id": "610c153a-a751-488a-91aa-36db71d568dc",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "c1c796f7-0394-4aa5-8eb6-224f557a0545",
+    "seq": 33,
+    "kind": "key_action",
+    "part": 1,
+    "t": 1133,
+    "player_id": "0526012e-4a26-48b5-b348-37830782ef4c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "247422fc-7a1f-4d8b-a8fb-983250c5b7e1",
+    "seq": 34,
+    "kind": "save",
+    "part": 1,
+    "t": 1059,
+    "player_id": "df83ba68-43af-443c-a0ad-83d213e983dc",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "f56b6fd3-c831-4c29-8fdd-97bc6de5673d",
+    "seq": 35,
+    "kind": "rival_goal",
+    "part": 1,
+    "t": 1157,
+    "player_id": null,
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "b01f20d3-e876-44ad-922c-db1364ee328f",
+    "seq": 38,
+    "kind": "shot",
+    "part": 2,
+    "t": 86,
+    "player_id": "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "57042379-f5f4-4456-bf1d-cade87afda30",
+    "seq": 39,
+    "kind": "shot",
+    "part": 2,
+    "t": 122,
+    "player_id": "610c153a-a751-488a-91aa-36db71d568dc",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "ea7fdf14-e102-4ad1-8822-8a735639f26c",
+    "seq": 40,
+    "kind": "save",
+    "part": 2,
+    "t": 129,
+    "player_id": "22d670dd-0708-4316-b95f-faac175c981c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "0baa5e55-3758-4810-a3fe-69cfbcf55eb8",
+    "seq": 42,
+    "kind": "key_action",
+    "part": 2,
+    "t": 152,
+    "player_id": "a892d1a1-5640-4179-9cee-52f7fa225f96",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "90f99857-d2d2-4433-8dec-1971ee7695c5",
+    "seq": 43,
+    "kind": "steal",
+    "part": 2,
+    "t": 173,
+    "player_id": "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "fb16abe5-678e-4a83-b432-bf992e4dcbb2",
+    "seq": 44,
+    "kind": "save",
+    "part": 2,
+    "t": 253,
+    "player_id": "22d670dd-0708-4316-b95f-faac175c981c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "fd914b01-59d1-4d62-b192-104e0562da58",
+    "seq": 46,
+    "kind": "shot",
+    "part": 2,
+    "t": 377,
+    "player_id": "610c153a-a751-488a-91aa-36db71d568dc",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "b2c32c22-8de2-4ab0-905f-60dc32c87df9",
+    "seq": 47,
+    "kind": "foul",
+    "part": 2,
+    "t": 360,
+    "player_id": "0526012e-4a26-48b5-b348-37830782ef4c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "a1b3972a-cb6d-429f-90ac-06a42b113083",
+    "seq": 48,
+    "kind": "save",
+    "part": 2,
+    "t": 436,
+    "player_id": "22d670dd-0708-4316-b95f-faac175c981c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "5e733dfe-30fb-4fc9-80b4-612a796b1128",
+    "seq": 50,
+    "kind": "foul",
+    "part": 2,
+    "t": 550,
+    "player_id": "610c153a-a751-488a-91aa-36db71d568dc",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "30adae77-651c-4006-9b56-97e4f6e548da",
+    "seq": 51,
+    "kind": "foul",
+    "part": 2,
+    "t": 577,
+    "player_id": "19ea74eb-096b-45be-985f-4ca53b986ea4",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "51e5bfd5-ae69-4a7a-bd7c-54c3b318d4bd",
+    "seq": 52,
+    "kind": "save",
+    "part": 2,
+    "t": 523,
+    "player_id": "22d670dd-0708-4316-b95f-faac175c981c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "470860ea-b9bd-4811-a56c-3d9f25c6f817",
+    "seq": 53,
+    "kind": "goal",
+    "part": 2,
+    "t": 571,
+    "player_id": "19ea74eb-096b-45be-985f-4ca53b986ea4",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "35289938-6a2a-46cb-b4d1-96923b243c8c",
+    "seq": 54,
+    "kind": "assist",
+    "part": 2,
+    "t": 571,
+    "player_id": "0526012e-4a26-48b5-b348-37830782ef4c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "06550efe-712c-483c-931d-7e35b0af26e9",
+    "seq": 56,
+    "kind": "foul",
+    "part": 2,
+    "t": 730,
+    "player_id": "19ea74eb-096b-45be-985f-4ca53b986ea4",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "7eb0c8ed-914a-43a6-bcc4-fd7b7d88d193",
+    "seq": 57,
+    "kind": "key_action",
+    "part": 2,
+    "t": 730,
+    "player_id": "0526012e-4a26-48b5-b348-37830782ef4c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "71288139-5134-4f43-b44d-e0afc034fdf3",
+    "seq": 58,
+    "kind": "save",
+    "part": 2,
+    "t": 659,
+    "player_id": "22d670dd-0708-4316-b95f-faac175c981c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "8bcc1576-a031-41bc-a755-5e7bc5cd719e",
+    "seq": 60,
+    "kind": "shot",
+    "part": 2,
+    "t": 785,
+    "player_id": "610c153a-a751-488a-91aa-36db71d568dc",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "21a26922-c7c1-4417-a711-02d414500e16",
+    "seq": 61,
+    "kind": "shot",
+    "part": 2,
+    "t": 847,
+    "player_id": "2490973d-1b39-41c9-b0fe-33d453ce1313",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "5378395e-b161-4bd4-8ec5-cdf060d46580",
+    "seq": 62,
+    "kind": "save",
+    "part": 2,
+    "t": 893,
+    "player_id": "22d670dd-0708-4316-b95f-faac175c981c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "ad5db38b-19f6-438a-b5cb-9f3d6fa64cf3",
+    "seq": 64,
+    "kind": "shot",
+    "part": 2,
+    "t": 1037,
+    "player_id": "19ea74eb-096b-45be-985f-4ca53b986ea4",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "c1c515a9-1b92-4936-b1ad-fa815e151733",
+    "seq": 65,
+    "kind": "turnover",
+    "part": 2,
+    "t": 968,
+    "player_id": "0526012e-4a26-48b5-b348-37830782ef4c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "0c0246f2-b0c5-4c3f-9f6f-8dffa2864f55",
+    "seq": 66,
+    "kind": "save",
+    "part": 2,
+    "t": 1017,
+    "player_id": "22d670dd-0708-4316-b95f-faac175c981c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "7956c05d-8a4e-4c9a-8d98-c6be37281553",
+    "seq": 68,
+    "kind": "key_action",
+    "part": 2,
+    "t": 1188,
+    "player_id": "70e6d604-5848-4649-9ee1-c540c835f26d",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "1bd1217c-4f3b-48a2-8c27-fb5ee02bbc58",
+    "seq": 69,
+    "kind": "foul",
+    "part": 2,
+    "t": 1185,
+    "player_id": "70e6d604-5848-4649-9ee1-c540c835f26d",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "4cbf1b04-0404-465e-82b3-643468a6fbf7",
+    "seq": 70,
+    "kind": "save",
+    "part": 2,
+    "t": 1172,
+    "player_id": "22d670dd-0708-4316-b95f-faac175c981c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "0701793f-b0e3-4084-985b-0ebd21a9080d",
+    "seq": 71,
+    "kind": "rival_goal",
+    "part": 2,
+    "t": 1125,
+    "player_id": null,
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   }
+  ],
+  "GET /matches/893a457b-0f62-464e-a1ba-47ad610f90e3/lineup-events": [
+   {
+    "id": "c8ea3f26-83a1-4483-a322-0975f9e99337",
+    "seq": 1,
+    "payload": {
+     "part": 1,
+     "type": "part_started",
+     "starters": [
+      "df83ba68-43af-443c-a0ad-83d213e983dc",
+      "0ceff148-dd7f-4645-a989-3e013e96244a",
+      "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c",
+      "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7",
+      "0526012e-4a26-48b5-b348-37830782ef4c"
+     ]
+    }
+   },
+   {
+    "id": "5ef8d756-6af8-4ee9-b44e-3a50625ca44a",
+    "seq": 5,
+    "payload": {
+     "t": 150,
+     "type": "substituted",
+     "player_in": "2490973d-1b39-41c9-b0fe-33d453ce1313",
+     "player_out": "0526012e-4a26-48b5-b348-37830782ef4c"
+    }
+   },
+   {
+    "id": "0baf311a-8737-42f1-9531-d2d1b501cfb7",
+    "seq": 9,
+    "payload": {
+     "t": 300,
+     "type": "substituted",
+     "player_in": "b33720f9-bfe9-4b97-95eb-51b58406dad2",
+     "player_out": "0ceff148-dd7f-4645-a989-3e013e96244a"
+    }
+   },
+   {
+    "id": "6bd30d77-e7d3-4f2a-b2f8-cdb48ae90210",
+    "seq": 13,
+    "payload": {
+     "t": 450,
+     "type": "substituted",
+     "player_in": "19ea74eb-096b-45be-985f-4ca53b986ea4",
+     "player_out": "b33720f9-bfe9-4b97-95eb-51b58406dad2"
+    }
+   },
+   {
+    "id": "e2a7fec4-4ad7-4ad2-82ff-888b4a999ec0",
+    "seq": 19,
+    "payload": {
+     "t": 600,
+     "type": "substituted",
+     "player_in": "0526012e-4a26-48b5-b348-37830782ef4c",
+     "player_out": "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c"
+    }
+   },
+   {
+    "id": "07838168-8856-44d7-b1f1-574059882fbd",
+    "seq": 23,
+    "payload": {
+     "t": 750,
+     "type": "substituted",
+     "player_in": "70e6d604-5848-4649-9ee1-c540c835f26d",
+     "player_out": "19ea74eb-096b-45be-985f-4ca53b986ea4"
+    }
+   },
+   {
+    "id": "11a05654-87a1-416f-82b3-3d78792b50d4",
+    "seq": 27,
+    "payload": {
+     "t": 900,
+     "type": "substituted",
+     "player_in": "610c153a-a751-488a-91aa-36db71d568dc",
+     "player_out": "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7"
+    }
+   },
+   {
+    "id": "168be2a5-d238-48a0-af72-38b6f607292b",
+    "seq": 31,
+    "payload": {
+     "t": 1050,
+     "type": "substituted",
+     "player_in": "b33720f9-bfe9-4b97-95eb-51b58406dad2",
+     "player_out": "2490973d-1b39-41c9-b0fe-33d453ce1313"
+    }
+   },
+   {
+    "id": "fefad37b-fe55-4ae6-b59f-dc79c9968b35",
+    "seq": 36,
+    "payload": {
+     "t": 1200,
+     "type": "part_ended"
+    }
+   },
+   {
+    "id": "1a124ee0-1289-4fe5-9572-714b357bd6ea",
+    "seq": 37,
+    "payload": {
+     "part": 2,
+     "type": "part_started",
+     "starters": [
+      "22d670dd-0708-4316-b95f-faac175c981c",
+      "a892d1a1-5640-4179-9cee-52f7fa225f96",
+      "0ceff148-dd7f-4645-a989-3e013e96244a",
+      "610c153a-a751-488a-91aa-36db71d568dc",
+      "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c"
+     ]
+    }
+   },
+   {
+    "id": "123b5f34-40da-4bd9-8930-0619ee656cac",
+    "seq": 41,
+    "payload": {
+     "t": 150,
+     "type": "substituted",
+     "player_in": "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7",
+     "player_out": "0ceff148-dd7f-4645-a989-3e013e96244a"
+    }
+   },
+   {
+    "id": "8b02b4c4-e65d-409e-8633-15053588473c",
+    "seq": 45,
+    "payload": {
+     "t": 300,
+     "type": "substituted",
+     "player_in": "0526012e-4a26-48b5-b348-37830782ef4c",
+     "player_out": "a892d1a1-5640-4179-9cee-52f7fa225f96"
+    }
+   },
+   {
+    "id": "5c2ec7ac-5c32-412b-b635-5d22affb6c29",
+    "seq": 49,
+    "payload": {
+     "t": 450,
+     "type": "substituted",
+     "player_in": "19ea74eb-096b-45be-985f-4ca53b986ea4",
+     "player_out": "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7"
+    }
+   },
+   {
+    "id": "da6a670a-e6df-4115-af5b-a0ff260be4a1",
+    "seq": 55,
+    "payload": {
+     "t": 600,
+     "type": "substituted",
+     "player_in": "2490973d-1b39-41c9-b0fe-33d453ce1313",
+     "player_out": "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c"
+    }
+   },
+   {
+    "id": "b8f05a29-2e5e-405b-b22d-0025384ed784",
+    "seq": 59,
+    "payload": {
+     "t": 750,
+     "type": "substituted",
+     "player_in": "b33720f9-bfe9-4b97-95eb-51b58406dad2",
+     "player_out": "0526012e-4a26-48b5-b348-37830782ef4c"
+    }
+   },
+   {
+    "id": "2bcd6057-9882-4f8d-b747-243e06f47b43",
+    "seq": 63,
+    "payload": {
+     "t": 900,
+     "type": "substituted",
+     "player_in": "0526012e-4a26-48b5-b348-37830782ef4c",
+     "player_out": "b33720f9-bfe9-4b97-95eb-51b58406dad2"
+    }
+   },
+   {
+    "id": "07159f88-e134-418b-b4f4-2079a99f5460",
+    "seq": 67,
+    "payload": {
+     "t": 1050,
+     "type": "substituted",
+     "player_in": "70e6d604-5848-4649-9ee1-c540c835f26d",
+     "player_out": "0526012e-4a26-48b5-b348-37830782ef4c"
+    }
+   },
+   {
+    "id": "5c97d739-2b0a-44fe-b8d9-d69134b25e15",
+    "seq": 72,
+    "payload": {
+     "t": 1200,
+     "type": "part_ended"
+    }
+   }
+  ],
+  "GET /matches/893a457b-0f62-464e-a1ba-47ad610f90e3/stints": [
+   {
+    "id": "65d61933-29ba-40c4-ac60-6e5915f24af4",
+    "match_id": "893a457b-0f62-464e-a1ba-47ad610f90e3",
+    "player_id": "0526012e-4a26-48b5-b348-37830782ef4c",
+    "part": 1,
+    "start_s": 0,
+    "end_s": 150
+   },
+   {
+    "id": "7c76f8df-849f-4acc-a4df-f4f9fcfc8b44",
+    "match_id": "893a457b-0f62-464e-a1ba-47ad610f90e3",
+    "player_id": "0ceff148-dd7f-4645-a989-3e013e96244a",
+    "part": 1,
+    "start_s": 0,
+    "end_s": 300
+   },
+   {
+    "id": "39bf38b0-cf04-4d99-91eb-52dbbbc94e65",
+    "match_id": "893a457b-0f62-464e-a1ba-47ad610f90e3",
+    "player_id": "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c",
+    "part": 1,
+    "start_s": 0,
+    "end_s": 600
+   },
+   {
+    "id": "ed719451-346b-4466-98a8-17d38db55be3",
+    "match_id": "893a457b-0f62-464e-a1ba-47ad610f90e3",
+    "player_id": "df83ba68-43af-443c-a0ad-83d213e983dc",
+    "part": 1,
+    "start_s": 0,
+    "end_s": 1200
+   },
+   {
+    "id": "e62f1d2f-36e8-4d81-82ef-b1e0ac8dbcc5",
+    "match_id": "893a457b-0f62-464e-a1ba-47ad610f90e3",
+    "player_id": "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7",
+    "part": 1,
+    "start_s": 0,
+    "end_s": 900
+   },
+   {
+    "id": "fba95e87-37ca-44a9-af34-950c7599a4f4",
+    "match_id": "893a457b-0f62-464e-a1ba-47ad610f90e3",
+    "player_id": "2490973d-1b39-41c9-b0fe-33d453ce1313",
+    "part": 1,
+    "start_s": 150,
+    "end_s": 1050
+   },
+   {
+    "id": "7cad0cfa-6b53-4919-aa57-c1faa85c48e2",
+    "match_id": "893a457b-0f62-464e-a1ba-47ad610f90e3",
+    "player_id": "b33720f9-bfe9-4b97-95eb-51b58406dad2",
+    "part": 1,
+    "start_s": 300,
+    "end_s": 450
+   },
+   {
+    "id": "7a71c480-fa27-4596-b1b4-33140586b9b9",
+    "match_id": "893a457b-0f62-464e-a1ba-47ad610f90e3",
+    "player_id": "19ea74eb-096b-45be-985f-4ca53b986ea4",
+    "part": 1,
+    "start_s": 450,
+    "end_s": 750
+   },
+   {
+    "id": "7341d7bb-d0c7-43b3-841c-3363ad4d45bb",
+    "match_id": "893a457b-0f62-464e-a1ba-47ad610f90e3",
+    "player_id": "0526012e-4a26-48b5-b348-37830782ef4c",
+    "part": 1,
+    "start_s": 600,
+    "end_s": 1200
+   },
+   {
+    "id": "f763d3d9-0986-4e8e-94dc-4e177d98ed56",
+    "match_id": "893a457b-0f62-464e-a1ba-47ad610f90e3",
+    "player_id": "70e6d604-5848-4649-9ee1-c540c835f26d",
+    "part": 1,
+    "start_s": 750,
+    "end_s": 1200
+   },
+   {
+    "id": "caa519b0-2527-4edc-99b5-09ad6a02530d",
+    "match_id": "893a457b-0f62-464e-a1ba-47ad610f90e3",
+    "player_id": "610c153a-a751-488a-91aa-36db71d568dc",
+    "part": 1,
+    "start_s": 900,
+    "end_s": 1200
+   },
+   {
+    "id": "4e9f9ab1-2316-4e09-a3a8-2b45a0a1ce0e",
+    "match_id": "893a457b-0f62-464e-a1ba-47ad610f90e3",
+    "player_id": "b33720f9-bfe9-4b97-95eb-51b58406dad2",
+    "part": 1,
+    "start_s": 1050,
+    "end_s": 1200
+   },
+   {
+    "id": "97996bd3-5e02-4de5-8baf-e744c613d096",
+    "match_id": "893a457b-0f62-464e-a1ba-47ad610f90e3",
+    "player_id": "0ceff148-dd7f-4645-a989-3e013e96244a",
+    "part": 2,
+    "start_s": 0,
+    "end_s": 150
+   },
+   {
+    "id": "447fbfed-0fcf-40e5-90da-ddc74e0dd52e",
+    "match_id": "893a457b-0f62-464e-a1ba-47ad610f90e3",
+    "player_id": "22d670dd-0708-4316-b95f-faac175c981c",
+    "part": 2,
+    "start_s": 0,
+    "end_s": 1200
+   },
+   {
+    "id": "0ff5d2ba-7286-4d4a-b19a-870ad68bbd47",
+    "match_id": "893a457b-0f62-464e-a1ba-47ad610f90e3",
+    "player_id": "610c153a-a751-488a-91aa-36db71d568dc",
+    "part": 2,
+    "start_s": 0,
+    "end_s": 1200
+   },
+   {
+    "id": "a338ba56-532c-437b-99a6-4d9b474fce9c",
+    "match_id": "893a457b-0f62-464e-a1ba-47ad610f90e3",
+    "player_id": "a892d1a1-5640-4179-9cee-52f7fa225f96",
+    "part": 2,
+    "start_s": 0,
+    "end_s": 300
+   },
+   {
+    "id": "64a91e40-1313-4d88-97d5-8136d2c6493a",
+    "match_id": "893a457b-0f62-464e-a1ba-47ad610f90e3",
+    "player_id": "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c",
+    "part": 2,
+    "start_s": 0,
+    "end_s": 600
+   },
+   {
+    "id": "9420cfd3-3abf-4f8a-9931-c85d94d39ed2",
+    "match_id": "893a457b-0f62-464e-a1ba-47ad610f90e3",
+    "player_id": "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7",
+    "part": 2,
+    "start_s": 150,
+    "end_s": 450
+   },
+   {
+    "id": "b97322b8-c860-4023-bcef-0ee8ad3e61f4",
+    "match_id": "893a457b-0f62-464e-a1ba-47ad610f90e3",
+    "player_id": "0526012e-4a26-48b5-b348-37830782ef4c",
+    "part": 2,
+    "start_s": 300,
+    "end_s": 750
+   },
+   {
+    "id": "57da81e9-22be-46cd-8743-de5e5a46550c",
+    "match_id": "893a457b-0f62-464e-a1ba-47ad610f90e3",
+    "player_id": "19ea74eb-096b-45be-985f-4ca53b986ea4",
+    "part": 2,
+    "start_s": 450,
+    "end_s": 1200
+   },
+   {
+    "id": "077e3e09-563c-4525-b3e4-75ee9a518096",
+    "match_id": "893a457b-0f62-464e-a1ba-47ad610f90e3",
+    "player_id": "2490973d-1b39-41c9-b0fe-33d453ce1313",
+    "part": 2,
+    "start_s": 600,
+    "end_s": 1200
+   },
+   {
+    "id": "7a666820-1402-404b-b99e-19daba94300a",
+    "match_id": "893a457b-0f62-464e-a1ba-47ad610f90e3",
+    "player_id": "b33720f9-bfe9-4b97-95eb-51b58406dad2",
+    "part": 2,
+    "start_s": 750,
+    "end_s": 900
+   },
+   {
+    "id": "e11955ea-0911-4ae6-8b08-77b9f0a6e0ba",
+    "match_id": "893a457b-0f62-464e-a1ba-47ad610f90e3",
+    "player_id": "0526012e-4a26-48b5-b348-37830782ef4c",
+    "part": 2,
+    "start_s": 900,
+    "end_s": 1050
+   },
+   {
+    "id": "83f61acf-14cb-408f-aa33-bcbecb7844b8",
+    "match_id": "893a457b-0f62-464e-a1ba-47ad610f90e3",
+    "player_id": "70e6d604-5848-4649-9ee1-c540c835f26d",
+    "part": 2,
+    "start_s": 1050,
+    "end_s": 1200
+   }
+  ],
+  "GET /callup?week=2026-11-02&match_id=893a457b-0f62-464e-a1ba-47ad610f90e3": {
+   "week": "2026-11-02",
+   "ranking": [
+    {
+     "player_id": "df83ba68-43af-443c-a0ad-83d213e983dc",
+     "name": "Álvaro Prieto",
+     "dorsal": 1,
+     "position": "goalkeeper",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "b33720f9-bfe9-4b97-95eb-51b58406dad2",
+     "name": "Iván Robles",
+     "dorsal": 4,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c",
+     "name": "Daniel Ortega",
+     "dorsal": 5,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7",
+     "name": "Pablo Navas",
+     "dorsal": 6,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "0ceff148-dd7f-4645-a989-3e013e96244a",
+     "name": "Javier Molina",
+     "dorsal": 7,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "a892d1a1-5640-4179-9cee-52f7fa225f96",
+     "name": "Rubén Castillo",
+     "dorsal": 8,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "610c153a-a751-488a-91aa-36db71d568dc",
+     "name": "Hugo Serrano",
+     "dorsal": 9,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "70e6d604-5848-4649-9ee1-c540c835f26d",
+     "name": "Marcos Vidal",
+     "dorsal": 10,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "0526012e-4a26-48b5-b348-37830782ef4c",
+     "name": "Adrián Cano",
+     "dorsal": 11,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "22d670dd-0708-4316-b95f-faac175c981c",
+     "name": "Sergio Lozano",
+     "dorsal": 13,
+     "position": "goalkeeper",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "2490973d-1b39-41c9-b0fe-33d453ce1313",
+     "name": "Óscar Méndez",
+     "dorsal": 14,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "19ea74eb-096b-45be-985f-4ca53b986ea4",
+     "name": "Raúl Fuentes",
+     "dorsal": 17,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    }
+   ],
+   "field": {
+    "guaranteed": [
+     "b33720f9-bfe9-4b97-95eb-51b58406dad2",
+     "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c",
+     "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7",
+     "0ceff148-dd7f-4645-a989-3e013e96244a",
+     "a892d1a1-5640-4179-9cee-52f7fa225f96",
+     "610c153a-a751-488a-91aa-36db71d568dc",
+     "70e6d604-5848-4649-9ee1-c540c835f26d",
+     "0526012e-4a26-48b5-b348-37830782ef4c",
+     "2490973d-1b39-41c9-b0fe-33d453ce1313",
+     "19ea74eb-096b-45be-985f-4ca53b986ea4"
+    ],
+    "tied": [],
+    "open_slots": 0
+   },
+   "goalkeepers": {
+    "guaranteed": [
+     "df83ba68-43af-443c-a0ad-83d213e983dc",
+     "22d670dd-0708-4316-b95f-faac175c981c"
+    ],
+    "tied": [],
+    "open_slots": 0
+   },
+   "starters": {
+    "guaranteed": [],
+    "tied": [
+     "b33720f9-bfe9-4b97-95eb-51b58406dad2",
+     "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c",
+     "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7",
+     "0ceff148-dd7f-4645-a989-3e013e96244a",
+     "a892d1a1-5640-4179-9cee-52f7fa225f96",
+     "610c153a-a751-488a-91aa-36db71d568dc",
+     "70e6d604-5848-4649-9ee1-c540c835f26d",
+     "0526012e-4a26-48b5-b348-37830782ef4c",
+     "2490973d-1b39-41c9-b0fe-33d453ce1313",
+     "19ea74eb-096b-45be-985f-4ca53b986ea4"
+    ],
+    "open_slots": 4
+   },
+   "breakdowns": {
+    "df83ba68-43af-443c-a0ad-83d213e983dc": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "b33720f9-bfe9-4b97-95eb-51b58406dad2": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "0ceff148-dd7f-4645-a989-3e013e96244a": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "a892d1a1-5640-4179-9cee-52f7fa225f96": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "610c153a-a751-488a-91aa-36db71d568dc": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "70e6d604-5848-4649-9ee1-c540c835f26d": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "0526012e-4a26-48b5-b348-37830782ef4c": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "22d670dd-0708-4316-b95f-faac175c981c": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "2490973d-1b39-41c9-b0fe-33d453ce1313": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "19ea74eb-096b-45be-985f-4ca53b986ea4": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    }
+   }
+  },
+  "GET /matches/ca25a21b-44dc-4f8b-8d77-c5bf076157c9/lineup-events": [
+   {
+    "id": "e0fb5dcf-25b5-4587-97fb-736435ea5df0",
+    "seq": 1,
+    "payload": {
+     "part": 1,
+     "type": "part_started",
+     "starters": [
+      "df83ba68-43af-443c-a0ad-83d213e983dc",
+      "0526012e-4a26-48b5-b348-37830782ef4c",
+      "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7",
+      "19ea74eb-096b-45be-985f-4ca53b986ea4",
+      "610c153a-a751-488a-91aa-36db71d568dc"
+     ]
+    }
+   },
+   {
+    "id": "2b5a8fd5-3cc3-4759-869b-d6d8c388b8f1",
+    "seq": 5,
+    "payload": {
+     "t": 150,
+     "type": "substituted",
+     "player_in": "a892d1a1-5640-4179-9cee-52f7fa225f96",
+     "player_out": "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7"
+    }
+   },
+   {
+    "id": "dd7dca89-fe9f-4cc7-8349-e13d93f6c8b2",
+    "seq": 9,
+    "payload": {
+     "t": 300,
+     "type": "substituted",
+     "player_in": "70e6d604-5848-4649-9ee1-c540c835f26d",
+     "player_out": "a892d1a1-5640-4179-9cee-52f7fa225f96"
+    }
+   },
+   {
+    "id": "783cd1e5-a3f0-4fef-9885-04007b0767b9",
+    "seq": 15,
+    "payload": {
+     "t": 450,
+     "type": "substituted",
+     "player_in": "a892d1a1-5640-4179-9cee-52f7fa225f96",
+     "player_out": "70e6d604-5848-4649-9ee1-c540c835f26d"
+    }
+   },
+   {
+    "id": "826c7482-8fcf-47cc-a198-fe581af5c0dc",
+    "seq": 19,
+    "payload": {
+     "t": 600,
+     "type": "substituted",
+     "player_in": "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c",
+     "player_out": "a892d1a1-5640-4179-9cee-52f7fa225f96"
+    }
+   },
+   {
+    "id": "c3fa8182-e7ee-44b3-ba21-bbf0634123aa",
+    "seq": 25,
+    "payload": {
+     "t": 750,
+     "type": "substituted",
+     "player_in": "0ceff148-dd7f-4645-a989-3e013e96244a",
+     "player_out": "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c"
+    }
+   },
+   {
+    "id": "f43175db-3f5a-459a-a168-f383617c7343",
+    "seq": 31,
+    "payload": {
+     "t": 900,
+     "type": "substituted",
+     "player_in": "2490973d-1b39-41c9-b0fe-33d453ce1313",
+     "player_out": "0ceff148-dd7f-4645-a989-3e013e96244a"
+    }
+   },
+   {
+    "id": "a9e11b89-8483-463a-b4b3-00cc38fbfa39",
+    "seq": 35,
+    "payload": {
+     "t": 1050,
+     "type": "substituted",
+     "player_in": "0ceff148-dd7f-4645-a989-3e013e96244a",
+     "player_out": "2490973d-1b39-41c9-b0fe-33d453ce1313"
+    }
+   },
+   {
+    "id": "e237bb20-5438-42a0-b027-53e3701ca122",
+    "seq": 39,
+    "payload": {
+     "t": 1200,
+     "type": "part_ended"
+    }
+   },
+   {
+    "id": "217a06da-e48b-4a1b-91ec-b674aafcd95b",
+    "seq": 40,
+    "payload": {
+     "part": 2,
+     "type": "part_started",
+     "starters": [
+      "22d670dd-0708-4316-b95f-faac175c981c",
+      "0ceff148-dd7f-4645-a989-3e013e96244a",
+      "70e6d604-5848-4649-9ee1-c540c835f26d",
+      "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c",
+      "0526012e-4a26-48b5-b348-37830782ef4c"
+     ]
+    }
+   },
+   {
+    "id": "5493d7f4-2b3b-4725-a8d0-fbc043a37a03",
+    "seq": 44,
+    "payload": {
+     "t": 150,
+     "type": "substituted",
+     "player_in": "610c153a-a751-488a-91aa-36db71d568dc",
+     "player_out": "70e6d604-5848-4649-9ee1-c540c835f26d"
+    }
+   },
+   {
+    "id": "8929bad2-fed5-4313-acfb-4b5ae605a1e5",
+    "seq": 48,
+    "payload": {
+     "t": 300,
+     "type": "substituted",
+     "player_in": "2490973d-1b39-41c9-b0fe-33d453ce1313",
+     "player_out": "0526012e-4a26-48b5-b348-37830782ef4c"
+    }
+   },
+   {
+    "id": "c402ccc5-9826-403a-b97a-37e43d351237",
+    "seq": 52,
+    "payload": {
+     "t": 450,
+     "type": "substituted",
+     "player_in": "b33720f9-bfe9-4b97-95eb-51b58406dad2",
+     "player_out": "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c"
+    }
+   },
+   {
+    "id": "62d39350-dea0-4c27-997e-a4a6adde88e9",
+    "seq": 58,
+    "payload": {
+     "t": 600,
+     "type": "substituted",
+     "player_in": "0526012e-4a26-48b5-b348-37830782ef4c",
+     "player_out": "b33720f9-bfe9-4b97-95eb-51b58406dad2"
+    }
+   },
+   {
+    "id": "b1cee132-a179-458d-8bd0-a20fb36f21f1",
+    "seq": 62,
+    "payload": {
+     "t": 750,
+     "type": "substituted",
+     "player_in": "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c",
+     "player_out": "0ceff148-dd7f-4645-a989-3e013e96244a"
+    }
+   },
+   {
+    "id": "6b8c8405-acc3-4c02-a95a-236331c29142",
+    "seq": 68,
+    "payload": {
+     "t": 900,
+     "type": "substituted",
+     "player_in": "b33720f9-bfe9-4b97-95eb-51b58406dad2",
+     "player_out": "0526012e-4a26-48b5-b348-37830782ef4c"
+    }
+   },
+   {
+    "id": "5cfbbdb3-a94f-4b3f-a8e9-36ce0501e762",
+    "seq": 72,
+    "payload": {
+     "t": 1050,
+     "type": "substituted",
+     "player_in": "a892d1a1-5640-4179-9cee-52f7fa225f96",
+     "player_out": "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c"
+    }
+   },
+   {
+    "id": "a82eecdb-7ae8-49f8-824e-aa9920500c5e",
+    "seq": 76,
+    "payload": {
+     "t": 1200,
+     "type": "part_ended"
+    }
+   }
+  ],
+  "GET /matches/ca25a21b-44dc-4f8b-8d77-c5bf076157c9/events": [
+   {
+    "id": "32a55e0b-e85e-4f56-9b46-33f51881c297",
+    "seq": 2,
+    "kind": "steal",
+    "part": 1,
+    "t": 40,
+    "player_id": "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "0f3566b4-a6d4-4d3e-807b-c798c43bf363",
+    "seq": 3,
+    "kind": "shot",
+    "part": 1,
+    "t": 4,
+    "player_id": "0526012e-4a26-48b5-b348-37830782ef4c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "4374a15e-062c-4f8f-bf45-ff28b6e73ec3",
+    "seq": 4,
+    "kind": "save",
+    "part": 1,
+    "t": 135,
+    "player_id": "df83ba68-43af-443c-a0ad-83d213e983dc",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "7445f7a8-04d6-488f-8f55-2bf9664ab2e7",
+    "seq": 6,
+    "kind": "shot",
+    "part": 1,
+    "t": 205,
+    "player_id": "0526012e-4a26-48b5-b348-37830782ef4c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "48a078f4-b3a6-4404-afb8-bab41f108092",
+    "seq": 7,
+    "kind": "steal",
+    "part": 1,
+    "t": 205,
+    "player_id": "19ea74eb-096b-45be-985f-4ca53b986ea4",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "522786e5-236c-4cba-89db-ca0482c40f3e",
+    "seq": 8,
+    "kind": "save",
+    "part": 1,
+    "t": 279,
+    "player_id": "df83ba68-43af-443c-a0ad-83d213e983dc",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "3479f4c1-dce8-4981-9e32-6cc9789eac1c",
+    "seq": 10,
+    "kind": "steal",
+    "part": 1,
+    "t": 367,
+    "player_id": "610c153a-a751-488a-91aa-36db71d568dc",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "e965aa9a-ae4d-4c3f-92d3-dfeea62e84c1",
+    "seq": 11,
+    "kind": "shot",
+    "part": 1,
+    "t": 316,
+    "player_id": "19ea74eb-096b-45be-985f-4ca53b986ea4",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "7e240172-20bf-469f-a856-19332556041f",
+    "seq": 12,
+    "kind": "save",
+    "part": 1,
+    "t": 418,
+    "player_id": "df83ba68-43af-443c-a0ad-83d213e983dc",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "b80c0925-fc92-4126-87cc-41db95319397",
+    "seq": 13,
+    "kind": "goal",
+    "part": 1,
+    "t": 407,
+    "player_id": "610c153a-a751-488a-91aa-36db71d568dc",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "6fc87f93-bf07-4f52-8d2f-abefdbfb6a16",
+    "seq": 14,
+    "kind": "assist",
+    "part": 1,
+    "t": 407,
+    "player_id": "19ea74eb-096b-45be-985f-4ca53b986ea4",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "d8cea32f-9acd-43ae-8075-4dfea345972b",
+    "seq": 16,
+    "kind": "shot",
+    "part": 1,
+    "t": 585,
+    "player_id": "0526012e-4a26-48b5-b348-37830782ef4c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "93b99699-51bf-4034-b27a-6a2fbbe256a2",
+    "seq": 17,
+    "kind": "turnover",
+    "part": 1,
+    "t": 497,
+    "player_id": "0526012e-4a26-48b5-b348-37830782ef4c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "678ed1ec-56af-469f-ad49-aa9648e01c74",
+    "seq": 18,
+    "kind": "save",
+    "part": 1,
+    "t": 489,
+    "player_id": "df83ba68-43af-443c-a0ad-83d213e983dc",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "7427ebe1-40a1-479c-9f5a-2ef769b77260",
+    "seq": 20,
+    "kind": "turnover",
+    "part": 1,
+    "t": 631,
+    "player_id": "0526012e-4a26-48b5-b348-37830782ef4c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "2ef2dd7f-72cd-4bcc-8750-71eb0db7f568",
+    "seq": 21,
+    "kind": "steal",
+    "part": 1,
+    "t": 733,
+    "player_id": "610c153a-a751-488a-91aa-36db71d568dc",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "bc776baa-7cfa-4d60-b131-5587b466f356",
+    "seq": 22,
+    "kind": "save",
+    "part": 1,
+    "t": 628,
+    "player_id": "df83ba68-43af-443c-a0ad-83d213e983dc",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "d7616184-daa6-4087-bb66-1e66fc31de60",
+    "seq": 23,
+    "kind": "goal",
+    "part": 1,
+    "t": 710,
+    "player_id": "0526012e-4a26-48b5-b348-37830782ef4c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "09eac88a-40ac-4e88-b792-b37e590f8c04",
+    "seq": 24,
+    "kind": "assist",
+    "part": 1,
+    "t": 710,
+    "player_id": "610c153a-a751-488a-91aa-36db71d568dc",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "db5dc565-dd99-4e13-89dc-83cd2fb55a42",
+    "seq": 26,
+    "kind": "shot",
+    "part": 1,
+    "t": 776,
+    "player_id": "610c153a-a751-488a-91aa-36db71d568dc",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "93f2f714-9a01-4d7d-a613-c533789a2210",
+    "seq": 27,
+    "kind": "key_action",
+    "part": 1,
+    "t": 758,
+    "player_id": "0526012e-4a26-48b5-b348-37830782ef4c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "3ece2f21-fc42-45fb-a56d-b1526194e5af",
+    "seq": 28,
+    "kind": "save",
+    "part": 1,
+    "t": 864,
+    "player_id": "df83ba68-43af-443c-a0ad-83d213e983dc",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "69618b56-cb96-4dee-bb88-82f4f0466747",
+    "seq": 29,
+    "kind": "goal",
+    "part": 1,
+    "t": 756,
+    "player_id": "19ea74eb-096b-45be-985f-4ca53b986ea4",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "4192ec8b-6a12-49ef-a7d4-9f3202e90032",
+    "seq": 30,
+    "kind": "assist",
+    "part": 1,
+    "t": 756,
+    "player_id": "610c153a-a751-488a-91aa-36db71d568dc",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "9a1c2630-0bc2-4ee9-9765-30ca08aac438",
+    "seq": 32,
+    "kind": "steal",
+    "part": 1,
+    "t": 1016,
+    "player_id": "610c153a-a751-488a-91aa-36db71d568dc",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "fc886bbe-c828-48a4-8aad-da33376580c8",
+    "seq": 33,
+    "kind": "key_action",
+    "part": 1,
+    "t": 964,
+    "player_id": "19ea74eb-096b-45be-985f-4ca53b986ea4",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "368c6ea3-9d60-499b-84e7-9e2c09032926",
+    "seq": 34,
+    "kind": "save",
+    "part": 1,
+    "t": 1044,
+    "player_id": "df83ba68-43af-443c-a0ad-83d213e983dc",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "8fc89ff0-5a59-45ba-8c4f-cf11a8b31af1",
+    "seq": 36,
+    "kind": "shot",
+    "part": 1,
+    "t": 1157,
+    "player_id": "0526012e-4a26-48b5-b348-37830782ef4c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "d6020e4c-10ed-48a2-9ac3-a98204ce69c9",
+    "seq": 37,
+    "kind": "turnover",
+    "part": 1,
+    "t": 1164,
+    "player_id": "19ea74eb-096b-45be-985f-4ca53b986ea4",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "3966e468-1435-4808-8cd9-da86cabb570a",
+    "seq": 38,
+    "kind": "save",
+    "part": 1,
+    "t": 1069,
+    "player_id": "df83ba68-43af-443c-a0ad-83d213e983dc",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "614735f9-e5d8-4490-94fb-44c4b750e396",
+    "seq": 41,
+    "kind": "foul",
+    "part": 2,
+    "t": 78,
+    "player_id": "0ceff148-dd7f-4645-a989-3e013e96244a",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "a98f15d0-0ea2-4be7-b1ef-054edf0cf315",
+    "seq": 42,
+    "kind": "shot",
+    "part": 2,
+    "t": 94,
+    "player_id": "70e6d604-5848-4649-9ee1-c540c835f26d",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "b744b4ce-cf0c-4855-8c26-3440779fb244",
+    "seq": 43,
+    "kind": "save",
+    "part": 2,
+    "t": 65,
+    "player_id": "22d670dd-0708-4316-b95f-faac175c981c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "b35ccd8a-d6d9-4eb3-bd26-75e8f2efd3d2",
+    "seq": 45,
+    "kind": "shot",
+    "part": 2,
+    "t": 175,
+    "player_id": "0526012e-4a26-48b5-b348-37830782ef4c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "4d60de49-3e67-4c1c-b37c-640d3d4e9cd3",
+    "seq": 46,
+    "kind": "turnover",
+    "part": 2,
+    "t": 192,
+    "player_id": "610c153a-a751-488a-91aa-36db71d568dc",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "fa7681eb-6313-4b85-9375-59967c1686c9",
+    "seq": 47,
+    "kind": "save",
+    "part": 2,
+    "t": 192,
+    "player_id": "22d670dd-0708-4316-b95f-faac175c981c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "f2bcc292-4c61-4f35-9f47-a792bcdfcec8",
+    "seq": 49,
+    "kind": "turnover",
+    "part": 2,
+    "t": 387,
+    "player_id": "2490973d-1b39-41c9-b0fe-33d453ce1313",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "3d34e38f-6c95-4690-83eb-738642a30858",
+    "seq": 50,
+    "kind": "shot",
+    "part": 2,
+    "t": 392,
+    "player_id": "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "95decbf3-dea6-492c-b5dc-555ec73d3512",
+    "seq": 51,
+    "kind": "save",
+    "part": 2,
+    "t": 324,
+    "player_id": "22d670dd-0708-4316-b95f-faac175c981c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "662a84ba-f4dc-487c-8cfa-3b626daef7c5",
+    "seq": 53,
+    "kind": "steal",
+    "part": 2,
+    "t": 592,
+    "player_id": "2490973d-1b39-41c9-b0fe-33d453ce1313",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "66863ea5-151e-4c19-8135-669fec0b5bc6",
+    "seq": 54,
+    "kind": "turnover",
+    "part": 2,
+    "t": 455,
+    "player_id": "2490973d-1b39-41c9-b0fe-33d453ce1313",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "f0615f0d-c532-4b91-bce4-61f22fbc0744",
+    "seq": 55,
+    "kind": "save",
+    "part": 2,
+    "t": 535,
+    "player_id": "22d670dd-0708-4316-b95f-faac175c981c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "d1d21737-68e0-4fe4-806c-41d8c5c42105",
+    "seq": 56,
+    "kind": "rival_goal",
+    "part": 2,
+    "t": 481,
+    "player_id": null,
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "e9f9d6c6-0053-4354-a618-9ee2d90405e5",
+    "seq": 57,
+    "kind": "rival_goal",
+    "part": 2,
+    "t": 504,
+    "player_id": null,
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "11c9dde4-0292-402a-b679-6b38f5c1f1c9",
+    "seq": 59,
+    "kind": "shot",
+    "part": 2,
+    "t": 629,
+    "player_id": "610c153a-a751-488a-91aa-36db71d568dc",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "7f830c9a-affd-499c-8cdd-057e9593259c",
+    "seq": 60,
+    "kind": "shot",
+    "part": 2,
+    "t": 622,
+    "player_id": "0526012e-4a26-48b5-b348-37830782ef4c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "ef0d4db4-16fd-4c99-827b-cdc0305d7aae",
+    "seq": 61,
+    "kind": "save",
+    "part": 2,
+    "t": 670,
+    "player_id": "22d670dd-0708-4316-b95f-faac175c981c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "86fa4ff4-7139-4646-88b4-481d8cc0aa6a",
+    "seq": 63,
+    "kind": "steal",
+    "part": 2,
+    "t": 784,
+    "player_id": "2490973d-1b39-41c9-b0fe-33d453ce1313",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "1104d1d9-1034-43fe-b660-32bd6cef6b5a",
+    "seq": 64,
+    "kind": "foul",
+    "part": 2,
+    "t": 817,
+    "player_id": "2490973d-1b39-41c9-b0fe-33d453ce1313",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "e8ec65fc-08f9-4484-9342-536cb504e9c5",
+    "seq": 65,
+    "kind": "save",
+    "part": 2,
+    "t": 789,
+    "player_id": "22d670dd-0708-4316-b95f-faac175c981c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "e703a85d-06c7-4142-8e01-7b8f36cd0acf",
+    "seq": 66,
+    "kind": "goal",
+    "part": 2,
+    "t": 757,
+    "player_id": "2490973d-1b39-41c9-b0fe-33d453ce1313",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "529bbb31-d588-4991-8351-4080a1f02fe2",
+    "seq": 67,
+    "kind": "assist",
+    "part": 2,
+    "t": 757,
+    "player_id": "0526012e-4a26-48b5-b348-37830782ef4c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "51d8bb83-37e6-4b5e-8183-9f9530c4d86d",
+    "seq": 69,
+    "kind": "steal",
+    "part": 2,
+    "t": 915,
+    "player_id": "610c153a-a751-488a-91aa-36db71d568dc",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "08f64072-dc08-4f91-8b0c-5dad8646e1e4",
+    "seq": 70,
+    "kind": "turnover",
+    "part": 2,
+    "t": 919,
+    "player_id": "b33720f9-bfe9-4b97-95eb-51b58406dad2",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "9c3ad2eb-fa43-48d3-8766-7b6a4af8fdbc",
+    "seq": 71,
+    "kind": "save",
+    "part": 2,
+    "t": 905,
+    "player_id": "22d670dd-0708-4316-b95f-faac175c981c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "f38d9cef-a3c6-46d4-9871-825cda570f72",
+    "seq": 73,
+    "kind": "shot",
+    "part": 2,
+    "t": 1107,
+    "player_id": "a892d1a1-5640-4179-9cee-52f7fa225f96",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "6c425613-362e-47d6-9920-5b8c51008887",
+    "seq": 74,
+    "kind": "steal",
+    "part": 2,
+    "t": 1082,
+    "player_id": "2490973d-1b39-41c9-b0fe-33d453ce1313",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   },
+   {
+    "id": "722f2dcc-7405-483a-bee8-d86f2cab5322",
+    "seq": 75,
+    "kind": "save",
+    "part": 2,
+    "t": 1053,
+    "player_id": "22d670dd-0708-4316-b95f-faac175c981c",
+    "voids_event_id": null,
+    "goal_tags": null,
+    "goal_x": null,
+    "goal_y": null
+   }
+  ],
+  "GET /matches/ca25a21b-44dc-4f8b-8d77-c5bf076157c9/stints": [
+   {
+    "id": "3813fa5f-d2d7-466d-8c42-c0a338ae7067",
+    "match_id": "ca25a21b-44dc-4f8b-8d77-c5bf076157c9",
+    "player_id": "0526012e-4a26-48b5-b348-37830782ef4c",
+    "part": 1,
+    "start_s": 0,
+    "end_s": 1200
+   },
+   {
+    "id": "18222f53-e731-42c9-a6ec-3002a06bce09",
+    "match_id": "ca25a21b-44dc-4f8b-8d77-c5bf076157c9",
+    "player_id": "19ea74eb-096b-45be-985f-4ca53b986ea4",
+    "part": 1,
+    "start_s": 0,
+    "end_s": 1200
+   },
+   {
+    "id": "ed4f6aaf-ee54-49a3-bc7f-b9b77aedd190",
+    "match_id": "ca25a21b-44dc-4f8b-8d77-c5bf076157c9",
+    "player_id": "610c153a-a751-488a-91aa-36db71d568dc",
+    "part": 1,
+    "start_s": 0,
+    "end_s": 1200
+   },
+   {
+    "id": "7a5d66b8-dbcc-4633-9fcb-bbf14bd8e5e1",
+    "match_id": "ca25a21b-44dc-4f8b-8d77-c5bf076157c9",
+    "player_id": "df83ba68-43af-443c-a0ad-83d213e983dc",
+    "part": 1,
+    "start_s": 0,
+    "end_s": 1200
+   },
+   {
+    "id": "53df7042-770f-4b44-98e8-7bc83e0776cd",
+    "match_id": "ca25a21b-44dc-4f8b-8d77-c5bf076157c9",
+    "player_id": "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7",
+    "part": 1,
+    "start_s": 0,
+    "end_s": 150
+   },
+   {
+    "id": "23403076-390d-4813-a55c-ef48da6b326e",
+    "match_id": "ca25a21b-44dc-4f8b-8d77-c5bf076157c9",
+    "player_id": "a892d1a1-5640-4179-9cee-52f7fa225f96",
+    "part": 1,
+    "start_s": 150,
+    "end_s": 300
+   },
+   {
+    "id": "543fd332-b437-43d7-8268-c40e0020ad4a",
+    "match_id": "ca25a21b-44dc-4f8b-8d77-c5bf076157c9",
+    "player_id": "70e6d604-5848-4649-9ee1-c540c835f26d",
+    "part": 1,
+    "start_s": 300,
+    "end_s": 450
+   },
+   {
+    "id": "f0d75b71-f61b-46ba-af03-3d8b87e641a9",
+    "match_id": "ca25a21b-44dc-4f8b-8d77-c5bf076157c9",
+    "player_id": "a892d1a1-5640-4179-9cee-52f7fa225f96",
+    "part": 1,
+    "start_s": 450,
+    "end_s": 600
+   },
+   {
+    "id": "d5859724-85a5-40de-a54d-89e02bfe1cb0",
+    "match_id": "ca25a21b-44dc-4f8b-8d77-c5bf076157c9",
+    "player_id": "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c",
+    "part": 1,
+    "start_s": 600,
+    "end_s": 750
+   },
+   {
+    "id": "e037c291-fc44-481a-a7f5-812fffae1708",
+    "match_id": "ca25a21b-44dc-4f8b-8d77-c5bf076157c9",
+    "player_id": "0ceff148-dd7f-4645-a989-3e013e96244a",
+    "part": 1,
+    "start_s": 750,
+    "end_s": 900
+   },
+   {
+    "id": "fb388fa4-96dc-4867-8ccc-3f661facdf3c",
+    "match_id": "ca25a21b-44dc-4f8b-8d77-c5bf076157c9",
+    "player_id": "2490973d-1b39-41c9-b0fe-33d453ce1313",
+    "part": 1,
+    "start_s": 900,
+    "end_s": 1050
+   },
+   {
+    "id": "47d4f03e-0e07-4ad7-8250-624d0707552f",
+    "match_id": "ca25a21b-44dc-4f8b-8d77-c5bf076157c9",
+    "player_id": "0ceff148-dd7f-4645-a989-3e013e96244a",
+    "part": 1,
+    "start_s": 1050,
+    "end_s": 1200
+   },
+   {
+    "id": "e6794ebe-d28e-4f47-91ba-8d01b10aded9",
+    "match_id": "ca25a21b-44dc-4f8b-8d77-c5bf076157c9",
+    "player_id": "0526012e-4a26-48b5-b348-37830782ef4c",
+    "part": 2,
+    "start_s": 0,
+    "end_s": 300
+   },
+   {
+    "id": "24136d8f-c908-474c-9a45-33b5562cc85d",
+    "match_id": "ca25a21b-44dc-4f8b-8d77-c5bf076157c9",
+    "player_id": "0ceff148-dd7f-4645-a989-3e013e96244a",
+    "part": 2,
+    "start_s": 0,
+    "end_s": 750
+   },
+   {
+    "id": "c0341de4-53ff-4644-884f-4774f8713ae9",
+    "match_id": "ca25a21b-44dc-4f8b-8d77-c5bf076157c9",
+    "player_id": "22d670dd-0708-4316-b95f-faac175c981c",
+    "part": 2,
+    "start_s": 0,
+    "end_s": 1200
+   },
+   {
+    "id": "77b8421b-d4cd-4530-8f15-0ba3185be7f2",
+    "match_id": "ca25a21b-44dc-4f8b-8d77-c5bf076157c9",
+    "player_id": "70e6d604-5848-4649-9ee1-c540c835f26d",
+    "part": 2,
+    "start_s": 0,
+    "end_s": 150
+   },
+   {
+    "id": "0df6a5fe-6162-4f96-995b-24ade90ab0eb",
+    "match_id": "ca25a21b-44dc-4f8b-8d77-c5bf076157c9",
+    "player_id": "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c",
+    "part": 2,
+    "start_s": 0,
+    "end_s": 450
+   },
+   {
+    "id": "6230dd72-73a7-4a52-bc8f-cb136b28c1fd",
+    "match_id": "ca25a21b-44dc-4f8b-8d77-c5bf076157c9",
+    "player_id": "610c153a-a751-488a-91aa-36db71d568dc",
+    "part": 2,
+    "start_s": 150,
+    "end_s": 1200
+   },
+   {
+    "id": "d38e0a45-db9b-4ca0-ad6c-f7f77b84fc09",
+    "match_id": "ca25a21b-44dc-4f8b-8d77-c5bf076157c9",
+    "player_id": "2490973d-1b39-41c9-b0fe-33d453ce1313",
+    "part": 2,
+    "start_s": 300,
+    "end_s": 1200
+   },
+   {
+    "id": "6dc9a7ae-f318-4096-a7ad-e14598cfaf5b",
+    "match_id": "ca25a21b-44dc-4f8b-8d77-c5bf076157c9",
+    "player_id": "b33720f9-bfe9-4b97-95eb-51b58406dad2",
+    "part": 2,
+    "start_s": 450,
+    "end_s": 600
+   },
+   {
+    "id": "e14922dd-d0c4-4729-9069-410a9a080680",
+    "match_id": "ca25a21b-44dc-4f8b-8d77-c5bf076157c9",
+    "player_id": "0526012e-4a26-48b5-b348-37830782ef4c",
+    "part": 2,
+    "start_s": 600,
+    "end_s": 900
+   },
+   {
+    "id": "05c7a2b7-91ef-47e5-8232-08ee799d0ada",
+    "match_id": "ca25a21b-44dc-4f8b-8d77-c5bf076157c9",
+    "player_id": "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c",
+    "part": 2,
+    "start_s": 750,
+    "end_s": 1050
+   },
+   {
+    "id": "5a7a7ceb-a870-472a-8dcf-5c53aaa56aa1",
+    "match_id": "ca25a21b-44dc-4f8b-8d77-c5bf076157c9",
+    "player_id": "b33720f9-bfe9-4b97-95eb-51b58406dad2",
+    "part": 2,
+    "start_s": 900,
+    "end_s": 1200
+   },
+   {
+    "id": "8cc61c52-3732-4a87-82c1-bdc7dfe4e21b",
+    "match_id": "ca25a21b-44dc-4f8b-8d77-c5bf076157c9",
+    "player_id": "a892d1a1-5640-4179-9cee-52f7fa225f96",
+    "part": 2,
+    "start_s": 1050,
+    "end_s": 1200
+   }
+  ],
+  "GET /callup?week=2026-10-19&match_id=ca25a21b-44dc-4f8b-8d77-c5bf076157c9": {
+   "week": "2026-10-19",
+   "ranking": [
+    {
+     "player_id": "df83ba68-43af-443c-a0ad-83d213e983dc",
+     "name": "Álvaro Prieto",
+     "dorsal": 1,
+     "position": "goalkeeper",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "b33720f9-bfe9-4b97-95eb-51b58406dad2",
+     "name": "Iván Robles",
+     "dorsal": 4,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c",
+     "name": "Daniel Ortega",
+     "dorsal": 5,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7",
+     "name": "Pablo Navas",
+     "dorsal": 6,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "0ceff148-dd7f-4645-a989-3e013e96244a",
+     "name": "Javier Molina",
+     "dorsal": 7,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "a892d1a1-5640-4179-9cee-52f7fa225f96",
+     "name": "Rubén Castillo",
+     "dorsal": 8,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "610c153a-a751-488a-91aa-36db71d568dc",
+     "name": "Hugo Serrano",
+     "dorsal": 9,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "70e6d604-5848-4649-9ee1-c540c835f26d",
+     "name": "Marcos Vidal",
+     "dorsal": 10,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "0526012e-4a26-48b5-b348-37830782ef4c",
+     "name": "Adrián Cano",
+     "dorsal": 11,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "22d670dd-0708-4316-b95f-faac175c981c",
+     "name": "Sergio Lozano",
+     "dorsal": 13,
+     "position": "goalkeeper",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "2490973d-1b39-41c9-b0fe-33d453ce1313",
+     "name": "Óscar Méndez",
+     "dorsal": 14,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    },
+    {
+     "player_id": "19ea74eb-096b-45be-985f-4ca53b986ea4",
+     "name": "Raúl Fuentes",
+     "dorsal": 17,
+     "position": "field",
+     "points": 20,
+     "excluded": null
+    }
+   ],
+   "field": {
+    "guaranteed": [
+     "b33720f9-bfe9-4b97-95eb-51b58406dad2",
+     "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c",
+     "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7",
+     "0ceff148-dd7f-4645-a989-3e013e96244a",
+     "a892d1a1-5640-4179-9cee-52f7fa225f96",
+     "610c153a-a751-488a-91aa-36db71d568dc",
+     "70e6d604-5848-4649-9ee1-c540c835f26d",
+     "0526012e-4a26-48b5-b348-37830782ef4c",
+     "2490973d-1b39-41c9-b0fe-33d453ce1313",
+     "19ea74eb-096b-45be-985f-4ca53b986ea4"
+    ],
+    "tied": [],
+    "open_slots": 0
+   },
+   "goalkeepers": {
+    "guaranteed": [
+     "df83ba68-43af-443c-a0ad-83d213e983dc",
+     "22d670dd-0708-4316-b95f-faac175c981c"
+    ],
+    "tied": [],
+    "open_slots": 0
+   },
+   "starters": {
+    "guaranteed": [],
+    "tied": [
+     "b33720f9-bfe9-4b97-95eb-51b58406dad2",
+     "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c",
+     "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7",
+     "0ceff148-dd7f-4645-a989-3e013e96244a",
+     "a892d1a1-5640-4179-9cee-52f7fa225f96",
+     "610c153a-a751-488a-91aa-36db71d568dc",
+     "70e6d604-5848-4649-9ee1-c540c835f26d",
+     "0526012e-4a26-48b5-b348-37830782ef4c",
+     "2490973d-1b39-41c9-b0fe-33d453ce1313",
+     "19ea74eb-096b-45be-985f-4ca53b986ea4"
+    ],
+    "open_slots": 4
+   },
+   "breakdowns": {
+    "df83ba68-43af-443c-a0ad-83d213e983dc": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "b33720f9-bfe9-4b97-95eb-51b58406dad2": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "ce1084d5-4dfc-4d46-8ffa-0a1b5130a88c": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "e8e0d573-595e-4b3e-92e4-b64e0eaa0cc7": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "0ceff148-dd7f-4645-a989-3e013e96244a": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "a892d1a1-5640-4179-9cee-52f7fa225f96": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "610c153a-a751-488a-91aa-36db71d568dc": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "70e6d604-5848-4649-9ee1-c540c835f26d": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "0526012e-4a26-48b5-b348-37830782ef4c": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "22d670dd-0708-4316-b95f-faac175c981c": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "2490973d-1b39-41c9-b0fe-33d453ce1313": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    },
+    "19ea74eb-096b-45be-985f-4ca53b986ea4": {
+     "base": 20,
+     "total": 20,
+     "items": []
+    }
+   }
+  }
+ }
+}

@@ -3,6 +3,8 @@
 **A futsal team-management app built for real match days: live stats from the bench on an iPad,
 offline-first, plus the team's discipline points, call-ups and an in-house fantasy league.**
 
+**▶ [Try the live demo](https://sorianoom.github.io/futsal-stats/)** — a fictional team, no sign-up; changes are not saved.
+
 I built it for my own futsal team (Spanish regional league), where the coaching staff uses it during
 matches and the week's trainings. Everything is designed around one constraint: the assistant coach
 has to log a substitution or a goal with one tap, in a sports hall with bad coverage, without
@@ -82,10 +84,17 @@ IndexedDB, service worker, Vitest.
 
 ## Quality
 
-- ~880 backend tests and ~990 frontend tests; CI runs ruff, mypy, pytest, ESLint, type-checking,
+- ~880 backend tests and ~1,160 frontend tests; CI runs ruff, mypy, pytest, ESLint, type-checking,
   Vitest and the production build on every push.
 - Coverage target ≥ 80 % (≥ 95 % for the stint logic).
 - 17 Alembic migrations, applied to the production database.
+
+## Public demo
+
+The [demo](https://sorianoom.github.io/futsal-stats/) is the real frontend built with `NEXT_PUBLIC_DEMO=1`
+and served by GitHub Pages: instead of calling the API it replays responses recorded from a local
+stack with the fictional team (`scripts/record_demo_snapshot.py`), shifting their dates to the current
+week. Writes are not saved, except the live match, which lives on the device as it does offline.
 
 ## Run it locally with demo data
 

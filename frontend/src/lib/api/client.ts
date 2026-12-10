@@ -5,10 +5,13 @@
 
 import { queryCache } from "@/lib/query-cache";
 
+import { DEMO, demoRequest } from "./demo";
+
 const DEV_API_URL = "http://localhost:8000";
 
 /** En producción la URL es obligatoria y https: un export estático con localhost no sirve. */
 function resolveApiUrl(): string {
+  if (DEMO) return ""; // la demo no habla con ningún servidor
   const configured = process.env.NEXT_PUBLIC_API_URL;
   if (process.env.NODE_ENV !== "production") return configured || DEV_API_URL;
   if (!configured) throw new Error("Falta NEXT_PUBLIC_API_URL en el build de producción");
@@ -99,6 +102,7 @@ function isEnvelope(value: unknown): value is Envelope<unknown> {
 
 async function rawRequest<T>(path: string, options: RequestOptions): Promise<RawResult<T>> {
   const { method = "GET", body, auth = true, idempotencyKey, signal } = options;
+  if (DEMO) return (await demoRequest(path, method, body)) as RawResult<T>;
   const headers = new Headers();
   // Un Blob (una foto) va tal cual, con su tipo; lo demás, como JSON.
   const binary = body instanceof Blob;
