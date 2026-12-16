@@ -21,10 +21,7 @@ Detalle técnico por fases y decisiones cerradas: `docs/plan.md`. Estado del dí
 - [x] M11 · Fantasy del equipo (pasos 1-5): cuentas de jugador, liga, alineaciones con capitán, mercado diario, cláusulas, bloqueo al empezar el partido y jornada en la pista — prueba: la jornada del 22-nov se cierra en producción con puntos y cobros coherentes con `docs/fantasy.md`
 - [x] M12 · Listo para enseñar: README en inglés con capturas, licencia MIT y demo pública en GitHub Pages con una temporada simulada — prueba: alguien de fuera abre la demo, entra como entrenador o jugador y arranca el proyecto en local siguiendo el README
 
-## Pendiente
-
-- [ ] M13 · Comprobado en partidos reales: convocatoria al empezar, traspasar/borrar estadísticas, nota y «Parada», caché del detalle y cambio de fecha — prueba: un partido oficial jugado en el iPad sin minutos mal cogidos ni anotaciones perdidas, apuntado en `docs/estado.md`
-- [ ] M14 · Fantasy comprobado en producción: invitación, sobres, alineación con capitán, pujas, cláusulas y cierre de una jornada oficial — prueba: una jornada oficial se cierra sola en producción sin tener que lanzar `resettle-round`
-- [ ] M15 · Cabos sueltos de seguridad y calidad: rotar la contraseña de `neondb_owner`, comprobar `x-real-ip` en producción, tests de `mvp-dialog` y `match-options-menu`, localizar el test inestable del frontend — prueba: contraseña rotada, los tests nuevos en la CI y tres ejecuciones seguidas de la suite del frontend en verde
-- [ ] M16 · Recalibrar la nota y los puntos con 3-4 partidos más — prueba: pesos revisados en `docs/fantasy.md` y la escala acordada (flojo ≈ 5, normal ≈ 7, bueno ≈ 9) se cumple en los partidos jugados
-- [ ] M17 · Segunda fase del Fantasy (alcance por decidir con Mario) — prueba: alcance escrito en `docs/fantasy.md` y la primera funcionalidad de esa fase en producción
+- [x] M13 · Comprobado en partidos reales: convocatoria al empezar, traspasar/borrar estadísticas, nota y «Parada», caché del detalle y cambio de fecha — prueba: un partido oficial jugado en el iPad sin minutos mal cogidos ni anotaciones perdidas, apuntado en `docs/estado.md`
+- [x] M14 · Fantasy comprobado en producción: invitación, sobres, alineación con capitán, pujas, cláusulas y cierre de una jornada oficial — prueba: una jornada oficial se cierra sola en producción sin tener que lanzar `resettle-round`
+- [x] M15 · Cabos sueltos de seguridad y calidad: rotar la contraseña de `neondb_owner`, comprobar `x-real-ip` en producción, tests de `mvp-dialog` y `match-options-menu`, localizar el test inestable del frontend — prueba: contraseña rotada, los tests nuevos en la CI y tres ejecuciones seguidas de la suite del frontend en verde
+- [x] M16 · Recalibrar la nota y los puntos con 3-4 partidos más — prueba: pesos revisados en `docs/fantasy.md` y la escala acordada (flojo ≈ 5, normal ≈ 7, bueno ≈ 9) se cumple en los partidos jugados

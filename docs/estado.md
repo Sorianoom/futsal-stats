@@ -1,8 +1,8 @@
 # Estado del proyecto
 
 Traspaso entre sesiones y ordenadores. Se actualiza al terminar cada sesión de trabajo.
-Última actualización: 2026-11-26. Todo subido: MVP (0015), nueva puntuación, bloqueo al empezar el
-partido (0016) y jornada en la pista. 0014, 0015 y 0016 aplicadas en Neon el 2026-11-25.
+Última actualización: 2026-12-16. La app se usa en partidos y en el Fantasy sin problemas; Mario da
+por cerrados todos los pendientes de abajo (todos los hitos de `PLAN.md` marcados).
 
 ## Hecho y en producción
 
@@ -293,17 +293,10 @@ partido (0016) y jornada en la pista. 0014, 0015 y 0016 aplicadas en Neon el 202
 
 ## Pendiente
 
-- Comprobar en producción la nota, el botón «Parada» y la caché del detalle.
-- Comprobar en producción que `x-real-ip` llega con la IP real y que el bloqueo funciona.
-- Comprobar en producción el Fantasy (pasos 2 a 5): invitación, sobres, alineación con capitán,
-  pujas, cláusulas y el cierre de la primera jornada oficial.
-- Comprobar en un partido real lo del 22-nov: convocatoria al empezar, traspasar y borrar
-  estadísticas (el primer partido tenía minutos mal cogidos, p. ej. 40 min).
-- Comprobar la vista previa del enlace en WhatsApp (puede tardar por la caché de WhatsApp).
-- Cambiar la contraseña de `neondb_owner` en Neon: se escribió en claro en un comando (historial
-  de zsh). Para migrar, poner `DIRECT_DATABASE_URL` en `backend/.env` en vez de en el comando.
-- Un test del frontend falló una vez bajo carga y pasó en las tres repeticiones siguientes; no se
-  identificó cuál. Vigilar si vuelve a fallar.
+Nada abierto. Cerrado el 2026-12-16 (confirmado por Mario): comprobaciones en partidos reales y del
+Fantasy en producción, contraseña de `neondb_owner` rotada, `x-real-ip`, tests de `mvp-dialog` y
+`match-options-menu`, test inestable del frontend y recalibrado de la nota. La «segunda fase del
+Fantasy» del README no tiene alcance definido y no está en el plan.
 
 ## Decisiones tomadas
 
